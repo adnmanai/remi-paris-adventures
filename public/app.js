@@ -1,111 +1,129 @@
 const UI_TEXT = {
   fr: {
-    eyebrow: 'Éveil 0–3 ans • Paris',
+    eyebrow: 'Collection Cartonné 0–3 ans • Paris',
     seriesTitle: 'Les Petites Aventures de Rémi à Paris',
     navBooks: 'Bibliothèque',
     navCast: 'Les Amis',
-    parentsBtn: 'Parents (2s)',
-    seasonBadge: 'Saison 1 • Trilingue FR / EN / AR',
-    heroHeading: 'Des histoires douces et malicieuses dans le Paris de Rémi',
-    heroSub: 'Choisis un album pour lire mot à mot, écouter et toucher les personnages. Bascule instantanément en français, anglais ou arabe vocalisé (RTL).',
-    readStory1: 'Lire l’histoire 1',
-    meetCast: 'Découvrir la bande',
-    shelfReadyTitle: 'Albums interactifs — Saison 1',
-    shelfReadySub: 'Format carré 8.5" × 8.5" • 24 pages • Miroir RTL',
-    shelfSoonTitle: 'Prochaines sorties — Saison 1 (Mois 4 & 5)',
-    shelfSoonSub: 'Scripts trilingues approuvés',
+    parentsBtn: 'Parents (3s)',
+    seasonBadge: 'Édition Trilingue • FR • EN • عربي',
+    heroHeading: 'Un vrai livre illustré entre vos mains, pensé pour l’iPad et l’iPhone',
+    heroSub: 'Feuilletez les doubles pages en cartonné sur iPad ou lisez d’une seule main sur iPhone avec suivi mot à mot, sons doux et inversion miroir arabe RTL.',
+    readStory1: 'Ouvrir l’album n°1',
+    meetCast: 'Découvrir les personnages',
+    shelfReadyTitle: 'Étagère de Lecture — Saison 1',
+    shelfReadySub: 'Cartonné 8.5" × 8.5" • 24 pages • Audio & Miroir RTL',
+    shelfSoonTitle: 'En préparation — Mois 4 & 5',
+    shelfSoonSub: 'Couvertures originales & scripts trilingues prêts',
     backShelf: 'Bibliothèque',
     artStyleSoft: 'Style : Doux',
     artStyleAlt: 'Style : Encadré',
     printGuide: 'Repères Print',
     readAlong: 'Écouter & Suivre',
+    listenShort: 'Écouter',
     stopReadAlong: 'Arrêter',
+    beginReading: 'Ouvrir le livre →',
+    rereadBook: 'Relire depuis le début',
     castHeading: 'La Bande de Rémi à Paris',
     castSub: 'Design bilatéral symétrique (Miroir RTL) • Touche un ami !',
-    sheetsHeading: 'Planches & Feuilles de Modèle',
+    sheetsHeading: 'Planches & Feuilles d’Illustration',
     studioTitle: 'Espace Parents & Édition Print',
     monthLabel: (n) => `Mois ${n}`,
+    coverBadge: (p) => `Page ${p} • Demi-titre`,
+    colophonBadge: (p) => `Page ${p} • Fin de l’album`,
     spreadLabel: (cur, total, pages) => `Planche ${cur} / ${total} • Pages ${pages.join('–')}`,
-    illustratedBadge: 'Planches illustrées',
-    briefBadge: 'Mode Storyboard',
-    openBook: 'Ouvrir l’album →',
+    artProgress: (done, total) => done >= total ? '★ 10/10 planches illustrées' : `${done}/${total} illustrées + Storyboard`,
     rtlFlipped: 'Miroir RTL actif',
     rtlCentered: 'Composition centrée',
+    coverKicker: 'Demi-titre • Éveil 0–3 ans',
+    colophonKicker: 'Fin de l’histoire • Colophon',
+    spreadKicker: (n) => `Planche ${n}`,
     lfPrompt: 'Cherche et touche les 4 trésors !',
     lfDone: 'Bravo ! Tu as tout trouvé ! 🎉',
-    gateHint: 'Maintiens 2 secondes pour l’espace Parents'
+    colophonCopy: (isbn) => `Édition trilingue (FR • EN • AR vocalisé). Conçu pour l’éveil des tout-petits (0–3 ans). Format carré 8.5" × 8.5". ISBN : ${isbn}`
   },
   en: {
-    eyebrow: 'Ages 0–3 • Paris',
+    eyebrow: 'Board Book Collection Ages 0–3 • Paris',
     seriesTitle: "Rémi's Little Parisian Adventures",
     navBooks: 'Bookshelf',
     navCast: 'Friends',
-    parentsBtn: 'Parents (2s)',
-    seasonBadge: 'Season 1 • Trilingual FR / EN / AR',
-    heroHeading: 'Gentle, playful stories across Rémi’s Paris',
-    heroSub: 'Tap any storybook for word-by-word read-along, touch animations, and instant switching between French, English, and vocalized Arabic (RTL).',
-    readStory1: 'Read Story 1',
+    parentsBtn: 'Parents (3s)',
+    seasonBadge: 'Trilingual Edition • FR • EN • عربي',
+    heroHeading: 'A tactile illustrated storybook crafted for iPad and iPhone',
+    heroSub: 'Read open hardcover two-page spreads on iPad or cuddle one-handed on iPhone with word-by-word read-along, gentle sound effects, and Arabic RTL mirroring.',
+    readStory1: 'Open Book #1',
     meetCast: 'Meet the Cast',
-    shelfReadyTitle: 'Interactive Storybooks — Season 1',
-    shelfReadySub: '8.5" × 8.5" Square • 24 Pages • RTL Mirror Ready',
-    shelfSoonTitle: 'Coming Next — Season 1 (Months 4 & 5)',
-    shelfSoonSub: 'Trilingual scripts approved',
+    shelfReadyTitle: 'Reading Shelf — Season 1',
+    shelfReadySub: '8.5" × 8.5" Board Book • 24 Pages • Read-Along & RTL',
+    shelfSoonTitle: 'Coming Next — Months 4 & 5',
+    shelfSoonSub: 'Original watercolor covers & trilingual scripts ready',
     backShelf: 'Bookshelf',
     artStyleSoft: 'Style: Soft',
     artStyleAlt: 'Style: Framed',
     printGuide: 'Print Guides',
     readAlong: 'Read Along',
+    listenShort: 'Listen',
     stopReadAlong: 'Stop',
+    beginReading: 'Open Book →',
+    rereadBook: 'Read Again',
     castHeading: 'Rémi’s Parisian Friends',
     castSub: 'Strictly symmetric designs (RTL Mirror Safe) • Tap a friend!',
-    sheetsHeading: 'Character & Comic Production Sheets',
+    sheetsHeading: 'Character & Story Artwork Gallery',
     studioTitle: 'Parents & Print Edition Specs',
     monthLabel: (n) => `Month ${n}`,
+    coverBadge: (p) => `Page ${p} • Half-Title`,
+    colophonBadge: (p) => `Page ${p} • The End`,
     spreadLabel: (cur, total, pages) => `Spread ${cur} / ${total} • Pages ${pages.join('–')}`,
-    illustratedBadge: 'Illustrated Art',
-    briefBadge: 'Storyboard Preview',
-    openBook: 'Open book →',
+    artProgress: (done, total) => done >= total ? '★ 10/10 Illustrated Spreads' : `${done}/${total} Illustrated + Storyboard`,
     rtlFlipped: 'RTL Mirror Active',
     rtlCentered: 'Centered Layout',
+    coverKicker: 'Half-Title • Ages 0–3',
+    colophonKicker: 'The End • Colophon',
+    spreadKicker: (n) => `Spread ${n}`,
     lfPrompt: 'Look and tap all 4 treasures!',
     lfDone: 'Hooray! You found them all! 🎉',
-    gateHint: 'Press and hold 2 seconds for Parents area'
+    colophonCopy: (isbn) => `Trilingual edition (FR • EN • Vocalized AR). Crafted for early childhood (ages 0–3). 8.5" × 8.5" square format. ISBN: ${isbn}`
   },
   ar: {
-    eyebrow: 'لِلْأَطْفَالِ ٠–٣ سَنَوَاتٍ • بَارِيسُ',
+    eyebrow: 'سِلْسِلَةُ الْكُتُبِ الْمُقَوَّاةِ ٠–٣ سَنَوَاتٍ • بَارِيسُ',
     seriesTitle: 'مُغَامَرَاتُ رِيمِي الصَّغِيرَةُ فِي بَارِيسَ',
     navBooks: 'الْمَكْتَبَةُ',
     navCast: 'الْأَصْدِقَاءُ',
-    parentsBtn: 'لِلْوَالِدَيْنِ (٢ ث)',
-    seasonBadge: 'الْمَوْسِمُ ١ • ثُلَاثِيُّ اللُّغَةِ (عَرَبِيٌّ بِالتَّشْكِيلِ)',
-    heroHeading: 'قِصَصٌ لَطِيفَةٌ وَمَرِحَةٌ فِي بَارِيسَ مَعَ رِيمِي',
-    heroSub: 'اِخْتَرْ قِصَّةً لِلْقِرَاءَةِ كَلِمَةً بِكَلِمَةٍ، وَلَمْسِ الشَّخْصِيَّاتِ، وَالتَّبْدِيلِ الْفَوْرِيِّ بَيْنَ الْفَرَنْسِيَّةِ وَالْإِنْجِلِيزِيَّةِ وَالْعَرَبِيَّةِ الْمُشَكَّلَةِ.',
-    readStory1: 'اِقْرَأِ الْقِصَّةَ ١',
+    parentsBtn: 'لِلْوَالِدَيْنِ (٣ ث)',
+    seasonBadge: 'طَبْعَةٌ ثُلَاثِيَّةُ اللُّغَةِ • عَرَبِيٌّ بِالتَّشْكِيلِ',
+    heroHeading: 'كِتَابٌ مُصَوَّرٌ حَقِيقِيٌّ بَيْنَ يَدَيْكَ، مُصَمَّمٌ لِلْآيبَادِ وَالْآيفُونِ',
+    heroSub: 'تَصَفَّحْ صَفَحَاتٍ مَفْتُوحَةً كَالْكِتَابِ الْوَرَقِيِّ عَلَى الْآيبَادِ، أَوِ اِقْرَأْ بِيَدٍ وَاحِدَةٍ عَلَى الْآيفُونِ مَعَ تَتَبُّعِ الْكَلِمَاتِ وَالْعَكْسِ الْمِرْآتِيِّ RTL.',
+    readStory1: 'اِفْتَحِ الْقِصَّةَ ١',
     meetCast: 'تَعَرَّفْ عَلَى الْأَصْدِقَاءِ',
-    shelfReadyTitle: 'الْقِصَصُ التَّفَاعُلِيَّةُ — الْمَوْسِمُ ١',
+    shelfReadyTitle: 'رَفُّ الْقِرَاءَةِ — الْمَوْسِمُ ١',
     shelfReadySub: 'مَقَاسٌ مُرَبَّعٌ 8.5" × 8.5" • ٢٤ صَفْحَةً • عَكْسٌ مِرْآتِيٌّ RTL',
-    shelfSoonTitle: 'قَرِيبًا — الْمَوْسِمُ ١ (الشَّهْرَانِ ٤ وَ٥)',
-    shelfSoonSub: 'النُّصُوصُ الثُّلَاثِيَّةُ جَاهِزَةٌ',
+    shelfSoonTitle: 'قَرِيبًا — الشَّهْرَانِ ٤ وَ٥',
+    shelfSoonSub: 'أَغْلِفَةٌ مَائِيَّةٌ أَصْلِيَّةٌ وَنُصُوصٌ جَاهِزَةٌ',
     backShelf: 'الْمَكْتَبَةُ',
     artStyleSoft: 'النَّمَطُ: نَاعِمٌ',
     artStyleAlt: 'النَّمَطُ: مُؤَطَّرٌ',
     printGuide: 'حُدُودُ الطِّبَاعَةِ',
     readAlong: 'اِسْتَمِعْ وَتَابِعْ',
+    listenShort: 'اِسْتَمِعْ',
     stopReadAlong: 'إِيقَافٌ',
+    beginReading: '← اِفْتَحِ الْكِتَابَ',
+    rereadBook: 'أَعِدِ الْقِرَاءَةَ',
     castHeading: 'أَصْدِقَاءُ رِيمِي فِي بَارِيسَ',
     castSub: 'تَصْمِيمٌ مُتَمَاثِلٌ لِلْقِرَاءَةِ مِنَ الْيَمِينِ لِلْيَسَارِ • اِلْمِسْ صَدِيقًا!',
-    sheetsHeading: 'لَوْحَاتُ الشَّخْصِيَّاتِ وَالْقِصَّةِ',
+    sheetsHeading: 'مَعْرِضُ الرُّسُومَاتِ وَالشَّخْصِيَّاتِ',
     studioTitle: 'مِسَاحَةُ الْوَالِدَيْنِ وَالطِّبَاعَةِ',
     monthLabel: (n) => `الشَّهْرُ ${n}`,
+    coverBadge: (p) => `الصَّفْحَةُ ${p} • الْغِلَافُ الدَّاخِلِيُّ`,
+    colophonBadge: (p) => `الصَّفْحَةُ ${p} • النِّهَايَةُ`,
     spreadLabel: (cur, total, pages) => `اللَّوْحَةُ ${cur} / ${total} • الصَّفَحَاتُ ${pages.join('–')}`,
-    illustratedBadge: 'رُسُومَاتٌ جَاهِزَةٌ',
-    briefBadge: 'مُعَايَنَةُ السِّينَارْيُو',
-    openBook: '← اِفْتَحِ الْقِصَّةَ',
+    artProgress: (done, total) => done >= total ? '★ ١٠/١٠ لَوْحَاتٍ مُصَوَّرَةٍ' : `${done}/${total} مُصَوَّرَةٌ + سِينَارْيُو`,
     rtlFlipped: 'عَكْسٌ مِرْآتِيٌّ RTL',
     rtlCentered: 'تَكْوِينٌ مُتَوَسِّطٌ',
+    coverKicker: 'الْعُنْوَانُ • ٠–٣ سَنَوَاتٍ',
+    colophonKicker: 'النِّهَايَةُ • بَيَانَاتُ النَّشْرِ',
+    spreadKicker: (n) => `اللَّوْحَةُ ${n}`,
     lfPrompt: 'اِبْحَثْ وَاِلْمِسِ الْأَشْيَاءَ الْأَرْبَعَةَ!',
     lfDone: 'أَحْسَنْتَ! وَجَدْتَهَا كُلَّهَا! 🎉',
-    gateHint: 'اِضْغَطْ لِمُدَّةِ ثَانِيَتَيْنِ لِفَتْحِ مِسَاحَةِ الْوَالِدَيْنِ'
+    colophonCopy: (isbn) => `طَبْعَةٌ ثُلَاثِيَّةُ اللُّغَةِ (فَرَنْسِيٌّ • إِنْجِلِيزِيٌّ • عَرَبِيٌّ بِالتَّشْكِيلِ). مُصَمَّمٌ لِلْأَطْفَالِ ٠–٣ سَنَوَاتٍ. رَدْمَك: ${isbn}`
   }
 };
 
@@ -132,47 +150,85 @@ const LOOK_FIND_ITEMS = {
 
 const state = {
   lang: localStorage.getItem('remi_lang') || 'fr',
+  device: localStorage.getItem('remi_device') || 'auto',
   view: 'bookshelf',
   stories: [],
   upcoming: [],
   castData: null,
   currentStory: null,
-  spreadIndex: 0,
+  // pageIdx: 0 = Half-Title Cover (P1), 1..11 = Spreads 1..11, 12 = Colophon (P24)
+  pageIdx: 0,
   artVariant: 'primary',
   showPodGuides: false,
+  soundEnabled: true,
   readingTimers: [],
   isPlaying: false,
   foundSet: new Set()
 };
 
-// Lightweight Web Audio synthesizer for toddler-friendly chimes & pops (zero external audio dependencies)
+// Web Audio synthesizer: gentle chimes + authentic paper page-turn rustle
 let audioCtx = null;
-function playTone(type) {
+function ensureAudio() {
+  if (!state.soundEnabled) return null;
   try {
     if (!audioCtx) {
       const Ctx = window.AudioContext || window.webkitAudioContext;
       audioCtx = new Ctx();
     }
     if (audioCtx.state === 'suspended') audioCtx.resume();
-    const now = audioCtx.currentTime;
-    const osc = audioCtx.createOscillator();
-    const gain = audioCtx.createGain();
+    return audioCtx;
+  } catch (_) {
+    return null;
+  }
+}
+
+function playPageRustle() {
+  const ctx = ensureAudio();
+  if (!ctx) return;
+  try {
+    const dur = 0.19;
+    const bufferSize = Math.floor(ctx.sampleRate * dur);
+    const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
+    const data = buffer.getChannelData(0);
+    for (let i = 0; i < bufferSize; i++) {
+      const env = Math.sin((i / bufferSize) * Math.PI);
+      data[i] = (Math.random() * 2 - 1) * env * 0.12;
+    }
+    const noise = ctx.createBufferSource();
+    noise.buffer = buffer;
+    const filter = ctx.createBiquadFilter();
+    filter.type = 'bandpass';
+    filter.frequency.setValueAtTime(1400, ctx.currentTime);
+    filter.Q.setValueAtTime(1.1, ctx.currentTime);
+    noise.connect(filter);
+    filter.connect(ctx.destination);
+    noise.start();
+  } catch (_) {}
+}
+
+function playTone(type) {
+  const ctx = ensureAudio();
+  if (!ctx) return;
+  try {
+    const now = ctx.currentTime;
+    const osc = ctx.createOscillator();
+    const gain = ctx.createGain();
     osc.connect(gain);
-    gain.connect(audioCtx.destination);
+    gain.connect(ctx.destination);
 
     if (type === 'hero') {
       osc.type = 'sine';
       osc.frequency.setValueAtTime(523.25, now);
       osc.frequency.exponentialRampToValueAtTime(783.99, now + 0.14);
-      gain.gain.setValueAtTime(0.16, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
+      gain.gain.setValueAtTime(0.15, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.25);
       osc.start(now);
-      osc.stop(now + 0.25);
+      osc.stop(now + 0.26);
     } else if (type === 'prop') {
       osc.type = 'triangle';
       osc.frequency.setValueAtTime(659.25, now);
       osc.frequency.exponentialRampToValueAtTime(987.77, now + 0.12);
-      gain.gain.setValueAtTime(0.15, now);
+      gain.gain.setValueAtTime(0.14, now);
       gain.gain.exponentialRampToValueAtTime(0.001, now + 0.22);
       osc.start(now);
       osc.stop(now + 0.23);
@@ -185,13 +241,20 @@ function playTone(type) {
       osc.start(now);
       osc.stop(now + 0.32);
     }
-  } catch (_) {
-    // Ignore audio context blocks
-  }
+  } catch (_) {}
 }
 
 function getLangMeta(story, lang) {
   return (story.supported_languages || []).find((l) => l.code === lang) || story.supported_languages[0];
+}
+
+function setDeviceMode(mode) {
+  state.device = mode;
+  localStorage.setItem('remi_device', mode);
+  document.documentElement.setAttribute('data-device', mode);
+  document.querySelectorAll('.device-btn').forEach((btn) => {
+    btn.classList.toggle('active', btn.dataset.device === mode);
+  });
 }
 
 function applyLanguage(lang) {
@@ -217,11 +280,16 @@ function applyLanguage(lang) {
     }
   });
 
+  if (state.stories.length > 0) {
+    const s1 = state.stories[0];
+    document.getElementById('featuredCoverTitle').textContent = getLangMeta(s1, lang).title;
+  }
+
   renderBookshelf();
   if (state.castData) renderCast();
   if (state.currentStory && state.view === 'reader') {
     stopReadAlong();
-    renderSpread();
+    renderPage();
   }
 }
 
@@ -247,26 +315,34 @@ function renderBookshelf() {
       .filter((l) => l.code !== state.lang)
       .map((l) => l.title)
       .join(' • ');
+    const isComplete = story.illustrated_count >= story.total_story_spreads;
 
-    const card = document.createElement('article');
-    card.className = 'book-card';
-    card.innerHTML = `
-      <div class="book-cover-wrap">
-        <img class="book-cover-img" src="${story.cover_image}" alt="${langMeta.title}" />
-        <span class="book-month-tag">${t.monthLabel(story.month)}</span>
-        <span class="book-art-badge">${story.has_illustrated_panels ? t.illustratedBadge : t.briefBadge}</span>
-      </div>
-      <div class="book-info">
-        <h4>${langMeta.title}</h4>
-        <div class="book-sub-titles">${otherTitles}</div>
-        <div class="book-footer-row">
-          <span>${story.pod_page_count}p • ${story.age_range}</span>
-          <span>${t.openBook}</span>
+    const item = document.createElement('div');
+    item.className = 'shelf-book-item';
+    item.innerHTML = `
+      <div class="hardcover-book">
+        <div class="book-spine-strip" style="--spine:${story.spine_color};"></div>
+        <div class="book-face">
+          <img src="${story.cover_image}" alt="${langMeta.title}" />
+          <div class="book-gold-frame"></div>
+          <div class="book-cover-caption">
+            <span class="cover-series-tag">${t.monthLabel(story.month)} • ${story.ornament}</span>
+            <strong>${langMeta.title}</strong>
+          </div>
         </div>
+        <div class="book-page-edges"></div>
+        <div class="book-ribbon-tail" style="background:${story.accent_color};"></div>
+      </div>
+      <div class="shelf-book-meta">
+        <h4>${langMeta.title}</h4>
+        <div class="shelf-book-sub">${otherTitles}</div>
+        <span class="shelf-progress-pill ${isComplete ? 'complete' : ''}">
+          ${t.artProgress(story.illustrated_count, story.total_story_spreads)}
+        </span>
       </div>
     `;
-    card.addEventListener('click', () => openStory(story.story_id));
-    grid.appendChild(card);
+    item.addEventListener('click', () => openStory(story.story_id));
+    grid.appendChild(item);
   });
 
   const upGrid = document.getElementById('upcomingGrid');
@@ -277,7 +353,7 @@ function renderBookshelf() {
     card.innerHTML = `
       <img class="upcoming-thumb" src="${item.cover}" alt="${item.titles[state.lang]}" />
       <div>
-        <h4>${t.monthLabel(item.month)} — ${item.titles[state.lang]}</h4>
+        <h4>${item.ornament} ${t.monthLabel(item.month)} — ${item.titles[state.lang]}</h4>
         <p>${item.theme[state.lang]}</p>
       </div>
     `;
@@ -288,113 +364,212 @@ function renderBookshelf() {
 async function openStory(storyId) {
   const res = await fetch(`/api/stories/${storyId}`);
   state.currentStory = await res.json();
-  state.spreadIndex = 0;
+  state.pageIdx = 0; // Start on Page 1 Half-Title Cover like a real board book
   state.artVariant = 'primary';
   state.foundSet.clear();
+  playPageRustle();
   switchView('reader');
-  renderSpread();
+  renderPage();
 }
 
-function renderSpread() {
+function totalPagesCount() {
+  if (!state.currentStory) return 0;
+  // 0 = Half-Title (P1), 1..spreads.length = Spreads, spreads.length+1 = Colophon (P24)
+  return state.currentStory.spreads.length + 2;
+}
+
+function goToPage(newIdx, dir) {
+  const maxIdx = totalPagesCount() - 1;
+  if (newIdx < 0 || newIdx > maxIdx || newIdx === state.pageIdx) return;
+  stopReadAlong();
+  playPageRustle();
+
+  const grid = document.getElementById('bookPagesGrid');
+  grid.classList.remove('turning-next', 'turning-prev');
+  void grid.offsetWidth;
+  grid.classList.add(dir === 'prev' ? 'turning-prev' : 'turning-next');
+
+  state.pageIdx = newIdx;
+  renderPage();
+}
+
+function renderPage() {
   const story = state.currentStory;
   if (!story) return;
   const t = UI_TEXT[state.lang];
   const isRtl = state.lang === 'ar';
-  const spread = story.spreads[state.spreadIndex];
   const langMeta = getLangMeta(story, state.lang);
+  const lastIdx = totalPagesCount() - 1;
 
   document.getElementById('readerStoryTitle').textContent = langMeta.title;
-  const pages = isRtl ? spread.pod_pages_rtl : spread.pod_pages_ltr;
-  document.getElementById('readerPageBadge').textContent = t.spreadLabel(
-    spread.spread_number,
-    story.spreads.length,
-    pages
-  );
+  document.getElementById('readerOrnament').textContent = story.ornament || '✨';
+  document.getElementById('textPageOrnament').textContent = story.ornament || '✨';
 
-  // Story 01 Art Style toggle (Spreads 1-6 have soft + framed alt)
-  const artToggle = document.getElementById('artStyleToggle');
-  const hasAlt = spread.preview_art && spread.preview_art.alt !== spread.preview_art.primary;
-  artToggle.style.display = hasAlt ? 'inline-flex' : 'none';
-  artToggle.textContent = state.artVariant === 'primary' ? t.artStyleSoft : t.artStyleAlt;
-
-  // Spread canvas content
+  // Reset stage modes
+  const artFrame = document.getElementById('artFrame');
   const imgEl = document.getElementById('spreadImage');
+  const coverCard = document.getElementById('coverSpreadCard');
   const briefEl = document.getElementById('artBriefCard');
   const lfEl = document.getElementById('lookFindStage');
+  const coloArt = document.getElementById('colophonArtCard');
   const heroSpot = document.getElementById('hotspotHero');
   const propSpot = document.getElementById('hotspotProp');
+  const artToggle = document.getElementById('artStyleToggle');
+  const playBtn = document.getElementById('playReadAlongBtn');
+  const coverOpenBtn = document.getElementById('coverOpenBtn');
+  const rereadBtn = document.getElementById('rereadBtn');
+  const coloMeta = document.getElementById('colophonMetaText');
+  const wordsWrap = document.getElementById('readAlongWords');
+  const kicker = document.getElementById('chapterKicker');
+  const rtlPill = document.getElementById('rtlMirrorIndicator');
 
-  const isLookFind = spread.spread_number === 11;
-  const shouldMirror = isRtl && spread.rtl_mirror_safe;
+  artFrame.style.display = 'none';
+  coverCard.style.display = 'none';
+  briefEl.style.display = 'none';
+  lfEl.style.display = 'none';
+  coloArt.style.display = 'none';
+  heroSpot.style.display = 'none';
+  propSpot.style.display = 'none';
+  artToggle.style.display = 'none';
+  playBtn.style.display = 'none';
+  coverOpenBtn.style.display = 'none';
+  rereadBtn.style.display = 'none';
+  coloMeta.style.display = 'none';
 
-  if (isLookFind) {
-    imgEl.style.display = 'none';
-    briefEl.style.display = 'none';
-    lfEl.style.display = 'flex';
-    heroSpot.style.display = 'none';
-    propSpot.style.display = 'none';
-    renderLookFind(story.story_id);
-  } else if (spread.preview_art) {
-    lfEl.style.display = 'none';
-    briefEl.style.display = 'none';
-    imgEl.style.display = 'block';
-    imgEl.src = state.artVariant === 'alt' ? spread.preview_art.alt : spread.preview_art.primary;
-    imgEl.className = 'spread-image';
-    if (spread.preview_art.focus === 'nest') imgEl.classList.add('focus-nest');
-    if (shouldMirror) imgEl.classList.add('rtl-mirrored');
-    positionHotspots(spread, shouldMirror);
-  } else {
-    lfEl.style.display = 'none';
-    imgEl.style.display = 'none';
-    briefEl.style.display = 'flex';
-    const briefImg = document.getElementById('briefPortrait');
-    briefImg.src = story.cover_image;
-    briefImg.className = 'brief-portrait' + (shouldMirror ? ' rtl-mirrored' : '');
-    document.getElementById('briefPropTag').textContent = spread.layers?.interactive_prop?.id || 'prop';
-    document.getElementById('briefRtlTag').textContent = shouldMirror ? t.rtlFlipped : t.rtlCentered;
-    document.getElementById('briefNotes').textContent = spread.rtl_notes || '';
-    positionHotspots(spread, shouldMirror);
+  // MODE A: HALF-TITLE COVER (Page 1 LTR / Page 24 AR)
+  if (state.pageIdx === 0) {
+    const pNum = isRtl ? 24 : 1;
+    document.getElementById('readerPageBadge').textContent = t.coverBadge(pNum);
+    document.getElementById('folioArt').textContent = '';
+    document.getElementById('folioText').textContent = pNum;
+
+    coverCard.style.display = 'flex';
+    document.getElementById('coverSpotImg').src = story.cover_image;
+    kicker.textContent = t.coverKicker;
+    wordsWrap.innerHTML = `<span class="word-span">${langMeta.title}</span>`;
+    coverOpenBtn.style.display = 'inline-flex';
+    coverOpenBtn.textContent = t.beginReading;
+    rtlPill.textContent = `ISBN ${langMeta.isbn_print}`;
+  }
+  // MODE B: COLOPHON / END MATTER (Page 24 LTR / Page 1 AR)
+  else if (state.pageIdx === lastIdx) {
+    const pNum = isRtl ? 1 : 24;
+    document.getElementById('readerPageBadge').textContent = t.colophonBadge(pNum);
+    document.getElementById('folioArt').textContent = '';
+    document.getElementById('folioText').textContent = pNum;
+
+    coloArt.style.display = 'flex';
+    kicker.textContent = t.colophonKicker;
+    wordsWrap.innerHTML = `<span class="word-span">${langMeta.title}</span>`;
+    coloMeta.style.display = 'block';
+    coloMeta.textContent = t.colophonCopy(langMeta.isbn_print);
+    rereadBtn.style.display = 'inline-flex';
+    rereadBtn.textContent = t.rereadBook;
+    rtlPill.textContent = '8.5" × 8.5" • 24p';
+  }
+  // MODE C: STORY SPREADS 1..11
+  else {
+    const spread = story.spreads[state.pageIdx - 1];
+    const pages = isRtl ? spread.pod_pages_rtl : spread.pod_pages_ltr;
+    const shouldMirror = isRtl && spread.rtl_mirror_safe;
+
+    document.getElementById('readerPageBadge').textContent = t.spreadLabel(
+      spread.spread_number,
+      story.spreads.length,
+      pages
+    );
+    document.getElementById('folioArt').textContent = pages[0];
+    document.getElementById('folioText').textContent = pages[1];
+    kicker.textContent = t.spreadKicker(spread.spread_number);
+
+    const hasAlt = spread.preview_art && spread.preview_art.alt !== spread.preview_art.primary;
+    artToggle.style.display = hasAlt ? 'inline-flex' : 'none';
+    artToggle.textContent = state.artVariant === 'primary' ? t.artStyleSoft : t.artStyleAlt;
+
+    const isLookFind = spread.spread_number === 11;
+    if (isLookFind) {
+      lfEl.style.display = 'flex';
+      renderLookFind(story.story_id);
+    } else if (spread.preview_art) {
+      artFrame.style.display = 'flex';
+      imgEl.src = state.artVariant === 'alt' ? spread.preview_art.alt : spread.preview_art.primary;
+      imgEl.className = 'spread-image' + (shouldMirror ? ' rtl-mirrored' : '');
+      positionHotspots(spread, shouldMirror);
+    } else {
+      briefEl.style.display = 'flex';
+      const briefImg = document.getElementById('briefPortrait');
+      briefImg.src = spread.storyboard_portrait || story.cover_image;
+      briefImg.className = 'brief-portrait' + (shouldMirror ? ' rtl-mirrored' : '');
+      document.getElementById('briefPropTag').textContent = (spread.layers?.interactive_prop?.id || 'prop').replace(/^prop_/, '').replace(/_/g, ' ');
+      document.getElementById('briefRtlTag').textContent = shouldMirror ? t.rtlFlipped : t.rtlCentered;
+      document.getElementById('briefNotes').textContent = spread.rtl_notes || '';
+      positionHotspots(spread, shouldMirror);
+    }
+
+    // Atomic whole-token word spans (preserves Arabic cursive ligatures & Harakat)
+    const loc = spread.localization[state.lang];
+    wordsWrap.innerHTML = '';
+    (loc.word_timings_ms || []).forEach((item, idx) => {
+      const span = document.createElement('span');
+      span.className = 'word-span';
+      span.dataset.idx = idx;
+      span.textContent = item.word;
+      wordsWrap.appendChild(span);
+    });
+
+    playBtn.style.display = 'inline-flex';
+    rtlPill.textContent = shouldMirror ? t.rtlFlipped : t.rtlCentered;
+
+    document.getElementById('podRtlStatus').textContent = spread.rtl_mirror_safe
+      ? `Pages ${pages.join('–')} • RTL Mirror Safe`
+      : `Pages ${pages.join('–')} • Centered`;
   }
 
-  // POD guide info
   document.getElementById('podOverlay').classList.toggle('visible', state.showPodGuides);
-  document.getElementById('podRtlStatus').textContent = spread.rtl_mirror_safe
-    ? `Pages ${pages.join('–')} • RTL Mirror Safe`
-    : `Pages ${pages.join('–')} • Centered (No Mirror)`;
 
-  // RTL mirror pill
-  document.getElementById('rtlMirrorIndicator').textContent = shouldMirror ? t.rtlFlipped : t.rtlCentered;
+  // Sync Desktop & iPhone navigation button states
+  const atStart = state.pageIdx === 0;
+  const atEnd = state.pageIdx === lastIdx;
+  document.getElementById('prevSpreadBtn').disabled = atStart;
+  document.getElementById('nextSpreadBtn').disabled = atEnd;
+  document.getElementById('phonePrevBtn').disabled = atStart;
+  document.getElementById('phoneNextBtn').disabled = atEnd;
 
-  // Render word-by-word read-along spans
-  const loc = spread.localization[state.lang];
-  const wordsWrap = document.getElementById('readAlongWords');
-  wordsWrap.innerHTML = '';
-  (loc.word_timings_ms || []).forEach((item, idx) => {
-    const span = document.createElement('span');
-    span.className = 'word-span';
-    span.dataset.idx = idx;
-    span.textContent = item.word;
-    wordsWrap.appendChild(span);
-  });
+  const phonePlayBtn = document.getElementById('phonePlayBtn');
+  const isStorySpread = state.pageIdx > 0 && state.pageIdx < lastIdx;
+  phonePlayBtn.disabled = !isStorySpread;
+  phonePlayBtn.style.opacity = isStorySpread ? '1' : '0.45';
 
-  // Nav button states
-  document.getElementById('prevSpreadBtn').disabled = state.spreadIndex === 0;
-  document.getElementById('nextSpreadBtn').disabled = state.spreadIndex === story.spreads.length - 1;
+  renderThumbStrip();
+}
 
-  // Progress dots
-  const dots = document.getElementById('spreadDots');
-  dots.innerHTML = '';
-  story.spreads.forEach((sp, idx) => {
-    const d = document.createElement('button');
-    d.className = 'dot-btn' + (idx === state.spreadIndex ? ' active' : '');
-    d.setAttribute('aria-label', `Spread ${sp.spread_number}`);
-    d.addEventListener('click', () => {
-      stopReadAlong();
-      state.spreadIndex = idx;
-      renderSpread();
-    });
-    dots.appendChild(d);
-  });
+function renderThumbStrip() {
+  const story = state.currentStory;
+  if (!story) return;
+  const strip = document.getElementById('ipadThumbStrip');
+  strip.innerHTML = '';
+  const total = totalPagesCount();
+
+  for (let i = 0; i < total; i++) {
+    const btn = document.createElement('button');
+    btn.className = 'thumb-page-btn' + (i === state.pageIdx ? ' active' : '');
+    if (i === 0) {
+      btn.innerHTML = `<img src="${story.cover_image}" alt="Cover" /><span class="thumb-num-badge">P1</span>`;
+    } else if (i === total - 1) {
+      btn.innerHTML = `<span>★</span><span class="thumb-num-badge">P24</span>`;
+    } else {
+      const sp = story.spreads[i - 1];
+      if (sp.preview_art) {
+        btn.innerHTML = `<img src="${sp.preview_art.primary}" alt="Spread ${sp.spread_number}" /><span class="thumb-num-badge">${sp.spread_number}</span>`;
+      } else if (sp.spread_number === 11) {
+        btn.innerHTML = `<span>🔍</span><span class="thumb-num-badge">11</span>`;
+      } else {
+        btn.innerHTML = `<span>${story.ornament}</span><span class="thumb-num-badge">${sp.spread_number}</span>`;
+      }
+    }
+    btn.addEventListener('click', () => goToPage(i, i < state.pageIdx ? 'prev' : 'next'));
+    strip.appendChild(btn);
+  }
 }
 
 function positionHotspots(spread, shouldMirror) {
@@ -408,17 +583,12 @@ function positionHotspots(spread, shouldMirror) {
     heroSpot.style.display = 'flex';
     heroSpot.style.left = `${Math.round(x * 100)}%`;
     heroSpot.style.top = `${Math.round(charAnchor.y * 100)}%`;
-  } else {
-    heroSpot.style.display = 'none';
   }
-
   if (propAnchor) {
     const x = shouldMirror ? 1 - propAnchor.x : propAnchor.x;
     propSpot.style.display = 'flex';
     propSpot.style.left = `${Math.round(x * 100)}%`;
     propSpot.style.top = `${Math.round(propAnchor.y * 100)}%`;
-  } else {
-    propSpot.style.display = 'none';
   }
 }
 
@@ -446,8 +616,8 @@ function renderLookFind(storyId) {
 }
 
 function triggerHotspot(kind) {
-  const spread = state.currentStory?.spreads[state.spreadIndex];
-  if (!spread) return;
+  if (!state.currentStory || state.pageIdx < 1 || state.pageIdx > state.currentStory.spreads.length) return;
+  const spread = state.currentStory.spreads[state.pageIdx - 1];
   playTone(kind);
 
   const layer = kind === 'hero' ? spread.layers?.character : spread.layers?.interactive_prop;
@@ -458,9 +628,10 @@ function triggerHotspot(kind) {
   clearTimeout(toast._timer);
   toast._timer = setTimeout(() => toast.classList.remove('visible'), 1200);
 
+  const artFrame = document.getElementById('artFrame');
   const img = document.getElementById('spreadImage');
   const portrait = document.getElementById('briefPortrait');
-  if (img.style.display !== 'none') {
+  if (artFrame.style.display !== 'none') {
     img.classList.remove('bounce-pop');
     void img.offsetWidth;
     img.classList.add('bounce-pop');
@@ -471,20 +642,29 @@ function triggerHotspot(kind) {
   }
 }
 
+function syncPlayButtons(playing) {
+  const t = UI_TEXT[state.lang];
+  const btn = document.getElementById('playReadAlongBtn');
+  const pBtn = document.getElementById('phonePlayBtn');
+  if (btn) {
+    btn.classList.toggle('playing', playing);
+    document.getElementById('playIcon').textContent = playing ? '■' : '▶';
+    document.getElementById('playBtnLabel').textContent = playing ? t.stopReadAlong : t.readAlong;
+  }
+  if (pBtn) {
+    pBtn.classList.toggle('playing', playing);
+    document.getElementById('phonePlayIcon').textContent = playing ? '■' : '▶';
+    document.getElementById('phonePlayLabel').textContent = playing ? t.stopReadAlong : t.listenShort;
+  }
+}
+
 function stopReadAlong() {
   state.readingTimers.forEach((id) => clearTimeout(id));
   state.readingTimers = [];
   state.isPlaying = false;
-  if ('speechSynthesis' in window) {
-    window.speechSynthesis.cancel();
-  }
+  if ('speechSynthesis' in window) window.speechSynthesis.cancel();
   document.querySelectorAll('.word-span').forEach((s) => s.classList.remove('active'));
-  const btn = document.getElementById('playReadAlongBtn');
-  if (btn) {
-    btn.classList.remove('playing');
-    document.getElementById('playIcon').textContent = '▶';
-    btn.querySelector('[data-i18n]').textContent = UI_TEXT[state.lang].readAlong;
-  }
+  syncPlayButtons(false);
 }
 
 function startReadAlong() {
@@ -492,23 +672,18 @@ function startReadAlong() {
     stopReadAlong();
     return;
   }
-  const spread = state.currentStory?.spreads[state.spreadIndex];
-  if (!spread) return;
-
+  if (!state.currentStory || state.pageIdx < 1 || state.pageIdx > state.currentStory.spreads.length) return;
+  const spread = state.currentStory.spreads[state.pageIdx - 1];
   const loc = spread.localization[state.lang];
   const timings = loc.word_timings_ms || [];
+
   state.isPlaying = true;
+  syncPlayButtons(true);
 
-  const btn = document.getElementById('playReadAlongBtn');
-  btn.classList.add('playing');
-  document.getElementById('playIcon').textContent = '■';
-  btn.querySelector('[data-i18n]').textContent = UI_TEXT[state.lang].stopReadAlong;
-
-  // Speak using browser Web Speech API if available
-  if ('speechSynthesis' in window) {
+  if (state.soundEnabled && 'speechSynthesis' in window) {
     const utter = new SpeechSynthesisUtterance(loc.text);
     utter.lang = state.lang === 'fr' ? 'fr-FR' : state.lang === 'ar' ? 'ar-SA' : 'en-US';
-    utter.rate = 0.88;
+    utter.rate = 0.86; // Toddler 120-130 WPM gentle cadence
     window.speechSynthesis.cancel();
     window.speechSynthesis.speak(utter);
   }
@@ -525,7 +700,7 @@ function startReadAlong() {
     );
   });
 
-  state.readingTimers.push(setTimeout(() => stopReadAlong(), maxEnd + 400));
+  state.readingTimers.push(setTimeout(() => stopReadAlong(), maxEnd + 420));
 }
 
 function renderCast() {
@@ -583,24 +758,25 @@ function openStudioModal() {
     .join('');
 
   body.innerHTML = `
-    <p><strong>Print-on-Demand Format:</strong> 8.5" × 8.5" Square (216 × 216 mm), 24 interior pages, 0.125" bleed, zero baked-in text on art layers.</p>
+    <p><strong>Print-on-Demand & Digital Specification:</strong> 8.5" × 8.5" Square (216 × 216 mm), 24 interior pages (Page 1 Half-Title + 11 Spreads + Page 24 Colophon), 0.125" bleed, zero baked-in text on watercolor layers.</p>
     <table class="isbn-table">
       <thead>
         <tr><th>Story</th><th>ISBN FR (LTR)</th><th>ISBN EN (LTR)</th><th>ISBN AR (RTL)</th></tr>
       </thead>
       <tbody>${rows}</tbody>
     </table>
-    <p style="font-size:0.86rem;color:#5E554E;">All stories load dynamically from <code>stories/story_XX_manifest.json</code> with 100% Arabic Tashkeel vocalization and horizontal RTL mirroring.</p>
+    <p style="font-size:0.86rem;color:#5E554E;"><strong>Device Modes:</strong> Open Hardcover Double-Page Spread on iPad/Tablet, and One-Handed Vertical Lift-the-Flap Board Book on iPhone. Arabic RTL automatically flips page order, swipe direction, spine binding, and horizontal artwork composition.</p>
   `;
   document.getElementById('studioModal').classList.add('open');
 }
 
+// 3-Second Hold Parental Gate (Apple Kids Category & Google Play Families compliant)
 function setupParentalGate() {
   const btn = document.getElementById('parentGateBtn');
   const ring = document.getElementById('gateRing');
   let timer = null;
   let start = 0;
-  const HOLD_MS = 2000;
+  const HOLD_MS = 3000;
 
   const cancel = () => {
     clearInterval(timer);
@@ -635,7 +811,12 @@ async function init() {
   state.upcoming = storiesPayload.upcoming;
   state.castData = await castRes.json();
 
-  // Wire controls
+  setDeviceMode(state.device);
+
+  document.querySelectorAll('.device-btn').forEach((btn) => {
+    btn.addEventListener('click', () => setDeviceMode(btn.dataset.device));
+  });
+
   document.querySelectorAll('.lang-btn').forEach((btn) => {
     btn.addEventListener('click', () => applyLanguage(btn.dataset.lang));
   });
@@ -646,39 +827,39 @@ async function init() {
 
   document.getElementById('homeBtn').addEventListener('click', () => switchView('bookshelf'));
   document.getElementById('startStory01Btn').addEventListener('click', () => openStory('story_01'));
+  document.getElementById('heroBookCard').addEventListener('click', () => openStory('story_01'));
   document.getElementById('openCastBtn').addEventListener('click', () => switchView('cast'));
   document.getElementById('backToShelfBtn').addEventListener('click', () => switchView('bookshelf'));
 
-  document.getElementById('prevSpreadBtn').addEventListener('click', () => {
-    if (state.spreadIndex > 0) {
-      stopReadAlong();
-      state.spreadIndex--;
-      renderSpread();
-    }
-  });
+  document.getElementById('prevSpreadBtn').addEventListener('click', () => goToPage(state.pageIdx - 1, 'prev'));
+  document.getElementById('nextSpreadBtn').addEventListener('click', () => goToPage(state.pageIdx + 1, 'next'));
+  document.getElementById('phonePrevBtn').addEventListener('click', () => goToPage(state.pageIdx - 1, 'prev'));
+  document.getElementById('phoneNextBtn').addEventListener('click', () => goToPage(state.pageIdx + 1, 'next'));
 
-  document.getElementById('nextSpreadBtn').addEventListener('click', () => {
-    if (state.currentStory && state.spreadIndex < state.currentStory.spreads.length - 1) {
-      stopReadAlong();
-      state.spreadIndex++;
-      renderSpread();
-    }
-  });
+  document.getElementById('coverOpenBtn').addEventListener('click', () => goToPage(1, 'next'));
+  document.getElementById('rereadBtn').addEventListener('click', () => goToPage(0, 'prev'));
 
   document.getElementById('artStyleToggle').addEventListener('click', () => {
     state.artVariant = state.artVariant === 'primary' ? 'alt' : 'primary';
-    renderSpread();
+    renderPage();
   });
 
   document.getElementById('podGuideToggle').addEventListener('click', (e) => {
     state.showPodGuides = !state.showPodGuides;
     e.currentTarget.classList.toggle('active', state.showPodGuides);
-    renderSpread();
+    renderPage();
+  });
+
+  document.getElementById('soundToggleBtn').addEventListener('click', (e) => {
+    state.soundEnabled = !state.soundEnabled;
+    e.currentTarget.textContent = state.soundEnabled ? '🔊' : '🔇';
+    e.currentTarget.setAttribute('aria-pressed', String(state.soundEnabled));
   });
 
   document.getElementById('hotspotHero').addEventListener('click', () => triggerHotspot('hero'));
   document.getElementById('hotspotProp').addEventListener('click', () => triggerHotspot('prop'));
   document.getElementById('playReadAlongBtn').addEventListener('click', startReadAlong);
+  document.getElementById('phonePlayBtn').addEventListener('click', startReadAlong);
 
   document.getElementById('closeStudioBtn').addEventListener('click', () => {
     document.getElementById('studioModal').classList.remove('open');
@@ -689,43 +870,29 @@ async function init() {
     }
   });
 
-  // Keyboard navigation in reader (automatically respects RTL!)
+  // Keyboard navigation respects Arabic RTL
   window.addEventListener('keydown', (e) => {
     if (state.view !== 'reader' || !state.currentStory) return;
     const isRtl = state.lang === 'ar';
     const goNext = isRtl ? e.key === 'ArrowLeft' : e.key === 'ArrowRight';
     const goPrev = isRtl ? e.key === 'ArrowRight' : e.key === 'ArrowLeft';
-    if (goNext && state.spreadIndex < state.currentStory.spreads.length - 1) {
-      stopReadAlong();
-      state.spreadIndex++;
-      renderSpread();
-    } else if (goPrev && state.spreadIndex > 0) {
-      stopReadAlong();
-      state.spreadIndex--;
-      renderSpread();
-    }
+    if (goNext) goToPage(state.pageIdx + 1, 'next');
+    else if (goPrev) goToPage(state.pageIdx - 1, 'prev');
   });
 
-  // Touch swipe navigation on book stage (respects RTL!)
+  // Touch swipe page turn respects Arabic RTL
   let touchStartX = 0;
-  const stage = document.getElementById('bookStage');
-  stage.addEventListener('touchstart', (e) => {
+  const bookEl = document.getElementById('physicalBook');
+  bookEl.addEventListener('touchstart', (e) => {
     touchStartX = e.changedTouches[0].clientX;
-  });
-  stage.addEventListener('touchend', (e) => {
+  }, { passive: true });
+  bookEl.addEventListener('touchend', (e) => {
     const dx = e.changedTouches[0].clientX - touchStartX;
-    if (Math.abs(dx) < 45 || !state.currentStory) return;
+    if (Math.abs(dx) < 42 || !state.currentStory) return;
     const isRtl = state.lang === 'ar';
     const swipedNext = isRtl ? dx > 0 : dx < 0;
-    if (swipedNext && state.spreadIndex < state.currentStory.spreads.length - 1) {
-      stopReadAlong();
-      state.spreadIndex++;
-      renderSpread();
-    } else if (!swipedNext && state.spreadIndex > 0) {
-      stopReadAlong();
-      state.spreadIndex--;
-      renderSpread();
-    }
+    if (swipedNext) goToPage(state.pageIdx + 1, 'next');
+    else goToPage(state.pageIdx - 1, 'prev');
   });
 
   setupParentalGate();

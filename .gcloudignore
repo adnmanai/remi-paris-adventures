@@ -3,6 +3,7 @@
 .env
 .env.*
 assets/*.jpg
+assets/generated/
 README.md
 .github/
 

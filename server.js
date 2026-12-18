@@ -101,7 +101,7 @@ const CAST = [
       en: 'Centered red wool collar',
       ar: 'طَوْقٌ صُوفِيٌّ أَحْمَرُ فِي الْمُنْتَصَفِ'
     },
-    portrait: '/assets/story_01/spread_04.jpg',
+    portrait: '/assets/covers/story_04_cover.jpg',
     palette: ['#8A9BA8', '#E6534B'],
     animation: 'head_bob',
     sfxLabel: 'gaston_coo.mp3'
@@ -120,7 +120,7 @@ const CAST = [
       en: 'Symmetric black-and-white feathers',
       ar: 'رِيشٌ أَسْوَدُ وَأَبْيَضُ مُتَمَاثِلٌ'
     },
-    portrait: '/assets/story_01/spread_08.jpg',
+    portrait: '/assets/story_01/spread_07.jpg',
     palette: ['#2E2925', '#FAF6EE'],
     animation: 'wing_flutter',
     sfxLabel: 'pipo_chirp.mp3'
@@ -132,8 +132,10 @@ const UPCOMING_STORIES = [
     story_id: 'story_04',
     month: 4,
     status: 'scripted',
-    cover: '/assets/story_01/spread_04.jpg',
+    cover: '/assets/covers/story_04_cover.jpg',
+    spine_color: '#E6534B',
     accent: '#E6534B',
+    ornament: '🎩',
     titles: {
       fr: 'Le Chapeau Volant de Gaston',
       en: "Gaston's Flying Hat",
@@ -149,8 +151,10 @@ const UPCOMING_STORIES = [
     story_id: 'story_05',
     month: 5,
     status: 'scripted',
-    cover: '/assets/story_01/spread_10.jpg',
+    cover: '/assets/covers/story_05_cover.jpg',
+    spine_color: '#3B7A8C',
     accent: '#3B7A8C',
+    ornament: '🌙',
     titles: {
       fr: 'Bonne Nuit sur les Toits de Paris',
       en: 'Goodnight Over Parisian Rooftops',
@@ -164,30 +168,64 @@ const UPCOMING_STORIES = [
   }
 ];
 
-const STORY_COVERS = {
-  story_01: '/assets/story_01/spread_01.jpg',
-  story_02: '/assets/cast/hippo_bop.jpg',
-  story_03: '/assets/cast/bao.jpg'
-};
-
-const STORY_ACCENTS = {
-  story_01: '#D96B27',
-  story_02: '#9B86B8',
-  story_03: '#7BA08C'
-};
-
-// Map Story 01 spreads to sliced artwork panels (primary + alt framed style)
-const STORY_01_ART = {
-  1: { primary: '/assets/story_01/spread_01.jpg', alt: '/assets/story_01/alt/spread_01.jpg' },
-  2: { primary: '/assets/story_01/spread_02.jpg', alt: '/assets/story_01/alt/spread_02.jpg' },
-  3: { primary: '/assets/story_01/spread_03.jpg', alt: '/assets/story_01/alt/spread_03.jpg' },
-  4: { primary: '/assets/story_01/spread_04.jpg', alt: '/assets/story_01/alt/spread_04.jpg' },
-  5: { primary: '/assets/story_01/spread_05.jpg', alt: '/assets/story_01/alt/spread_05.jpg' },
-  6: { primary: '/assets/story_01/spread_06.jpg', alt: '/assets/story_01/alt/spread_06.jpg' },
-  7: { primary: '/assets/story_01/spread_06.jpg', alt: '/assets/story_01/alt/spread_06.jpg', focus: 'nest' },
-  8: { primary: '/assets/story_01/spread_08.jpg', alt: '/assets/story_01/spread_08.jpg' },
-  9: { primary: '/assets/story_01/spread_09.jpg', alt: '/assets/story_01/spread_09.jpg' },
-  10: { primary: '/assets/story_01/spread_10.jpg', alt: '/assets/story_01/spread_10.jpg' }
+const STORY_VISUAL_META = {
+  story_01: {
+    cover: '/assets/story_01/spread_01.jpg',
+    spine: '#6E352C',
+    accent: '#D96B27',
+    ornament: '🥐',
+    artMap: {
+      1: { primary: '/assets/story_01/spread_01.jpg', alt: '/assets/story_01/alt/spread_01.jpg' },
+      2: { primary: '/assets/story_01/spread_02.jpg', alt: '/assets/story_01/alt/spread_02.jpg' },
+      3: { primary: '/assets/story_01/spread_03.jpg', alt: '/assets/story_01/alt/spread_03.jpg' },
+      4: { primary: '/assets/story_01/spread_04.jpg', alt: '/assets/story_01/alt/spread_04.jpg' },
+      5: { primary: '/assets/story_01/spread_05.jpg', alt: '/assets/story_01/alt/spread_05.jpg' },
+      6: { primary: '/assets/story_01/spread_06.jpg', alt: '/assets/story_01/alt/spread_06.jpg' },
+      7: { primary: '/assets/story_01/spread_07.jpg', alt: '/assets/story_01/spread_07.jpg' },
+      8: { primary: '/assets/story_01/spread_08.jpg', alt: '/assets/story_01/spread_08.jpg' },
+      9: { primary: '/assets/story_01/spread_09.jpg', alt: '/assets/story_01/spread_09.jpg' },
+      10: { primary: '/assets/story_01/spread_10.jpg', alt: '/assets/story_01/spread_10.jpg' }
+    }
+  },
+  story_02: {
+    cover: '/assets/story_02/spread_01.jpg',
+    spine: '#6C849A',
+    accent: '#9B86B8',
+    ornament: '🫧',
+    artMap: {
+      1: { primary: '/assets/story_02/spread_01.jpg', alt: '/assets/story_02/spread_01.jpg' },
+      2: { primary: '/assets/story_02/spread_02.jpg', alt: '/assets/story_02/spread_02.jpg' },
+      3: { primary: '/assets/story_02/spread_03.jpg', alt: '/assets/story_02/spread_03.jpg' },
+      4: { primary: '/assets/story_02/spread_04.jpg', alt: '/assets/story_02/spread_04.jpg' }
+    },
+    fallbackPortraits: {
+      5: '/assets/covers/story_04_cover.jpg',
+      6: '/assets/cast/remi.jpg',
+      7: '/assets/cast/bao.jpg',
+      8: '/assets/cast_lineup_remi_coco_hippo_bao.jpg',
+      9: '/assets/cast/hippo_bop.jpg',
+      10: '/assets/covers/story_05_cover.jpg'
+    }
+  },
+  story_03: {
+    cover: '/assets/cast/bao.jpg',
+    spine: '#5B9A68',
+    accent: '#7BA08C',
+    ornament: '🍓',
+    artMap: {},
+    fallbackPortraits: {
+      1: '/assets/cast_lineup_remi_coco_hippo_bao.jpg',
+      2: '/assets/cast/bao.jpg',
+      3: '/assets/cast/coco.jpg',
+      4: '/assets/cast/hippo_bop.jpg',
+      5: '/assets/story_01/spread_07.jpg',
+      6: '/assets/covers/story_04_cover.jpg',
+      7: '/assets/cast/remi.jpg',
+      8: '/assets/story_01/spread_09.jpg',
+      9: '/assets/cast_lineup_remi_coco_hippo_bao.jpg',
+      10: '/assets/covers/story_05_cover.jpg'
+    }
+  }
 };
 
 function loadManifests() {
@@ -201,18 +239,36 @@ function loadManifests() {
     const raw = fs.readFileSync(path.join(STORIES_DIR, file), 'utf8');
     const data = JSON.parse(raw);
     const id = data.story_id;
+    const meta = STORY_VISUAL_META[id] || {
+      cover: '/assets/cast/remi_front.jpg',
+      spine: '#6E352C',
+      accent: '#D96B27',
+      ornament: '✨',
+      artMap: {},
+      fallbackPortraits: {}
+    };
+
+    let illustratedCount = 0;
     const spreads = (data.spreads || []).map((sp) => {
       const enriched = { ...sp };
-      if (id === 'story_01' && STORY_01_ART[sp.spread_number]) {
-        enriched.preview_art = STORY_01_ART[sp.spread_number];
+      if (meta.artMap && meta.artMap[sp.spread_number]) {
+        enriched.preview_art = meta.artMap[sp.spread_number];
+        illustratedCount++;
+      } else if (meta.fallbackPortraits && meta.fallbackPortraits[sp.spread_number]) {
+        enriched.storyboard_portrait = meta.fallbackPortraits[sp.spread_number];
       }
       return enriched;
     });
+
     return {
       ...data,
-      cover_image: STORY_COVERS[id] || '/assets/cast/remi_front.jpg',
-      accent_color: STORY_ACCENTS[id] || '#D96B27',
-      has_illustrated_panels: id === 'story_01',
+      cover_image: meta.cover,
+      spine_color: meta.spine,
+      accent_color: meta.accent,
+      ornament: meta.ornament,
+      illustrated_count: illustratedCount,
+      total_story_spreads: 10,
+      has_illustrated_panels: illustratedCount > 0,
       spreads
     };
   });
@@ -234,7 +290,11 @@ app.get('/api/stories', (_req, res) => {
     pod_page_count: m.pod_page_count,
     trim_size_inches: m.trim_size_inches,
     cover_image: m.cover_image,
+    spine_color: m.spine_color,
     accent_color: m.accent_color,
+    ornament: m.ornament,
+    illustrated_count: m.illustrated_count,
+    total_story_spreads: m.total_story_spreads,
     has_illustrated_panels: m.has_illustrated_panels,
     spread_count: m.spreads.length,
     supported_languages: m.supported_languages
@@ -276,26 +336,14 @@ app.get('/api/cast', (_req, res) => {
       gaston_collar: '#E6534B'
     },
     sheets: [
-      {
-        title: 'Series Cast Lineup',
-        src: '/assets/cast_lineup_remi_coco_hippo_bao.jpg'
-      },
-      {
-        title: 'Rémi Character Turnaround & Expressions',
-        src: '/assets/remi_fox_turnaround_sheet.jpg'
-      },
-      {
-        title: 'Story 01 — Comic Sheet 1 (Spreads 1–3)',
-        src: '/assets/story_01_comic_scene_1.jpg'
-      },
-      {
-        title: 'Story 01 — Comic Sheet 2 (Spreads 4–6)',
-        src: '/assets/story_01_comic_scene_2.jpg'
-      },
-      {
-        title: 'Story 01 — Comic Sheet 3 (Spreads 8–10)',
-        src: '/assets/story_01_comic_scene_3.jpg'
-      }
+      { title: 'Series Cast Lineup', src: '/assets/cast_lineup_remi_coco_hippo_bao.jpg' },
+      { title: 'Rémi Turnaround & Expressions', src: '/assets/remi_fox_turnaround_sheet.jpg' },
+      { title: 'Story 01 — Spread 7 (Pipo & Golden Croissant)', src: '/assets/story_01/spread_07.jpg' },
+      { title: 'Story 01 — Spread 10 (Parisian Bedtime)', src: '/assets/story_01/spread_10.jpg' },
+      { title: 'Story 02 — Spread 1 (Seine Bathtub)', src: '/assets/story_02/spread_01.jpg' },
+      { title: 'Story 02 — Spread 3 (Giant Balcony Bubble)', src: '/assets/story_02/spread_03.jpg' },
+      { title: 'Story 04 — Cover (Gaston’s Flying Hat)', src: '/assets/covers/story_04_cover.jpg' },
+      { title: 'Story 05 — Cover (Goodnight Rooftops)', src: '/assets/covers/story_05_cover.jpg' }
     ],
     cast: CAST
   });
