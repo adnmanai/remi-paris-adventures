@@ -13,7 +13,7 @@ permissions:
 
 env:
   SERVICE_NAME: remi-paris-adventures
-  REGION: us-east1
+  REGION: europe-west3
 
 jobs:
   validate:

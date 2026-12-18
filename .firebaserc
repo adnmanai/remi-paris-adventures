@@ -1,0 +1,6 @@
+{
+  "projects": {
+    "default": "cryptic-almanac-ldrm3",
+    "production": "cryptic-almanac-ldrm3"
+  }
+}
