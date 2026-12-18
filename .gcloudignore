@@ -1,0 +1,19 @@
+.git/
+.gitignore
+.env
+.env.*
+assets/*.jpg
+README.md
+.github/
+
+# Devbox home dotfiles
+.android/
+.bash_logout
+.bashrc
+.cache/
+.config/
+.gemini/
+.gradle/
+.local/
+.npm/
+.profile

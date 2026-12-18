@@ -1,0 +1,1998 @@
+{
+  "schema_version": "1.0.0",
+  "series_id": "remi_paris_adventures_0_3",
+  "story_id": "story_02",
+  "age_range": "0-3",
+  "trim_size_inches": {
+    "width": 8.5,
+    "height": 8.5,
+    "bleed": 0.125
+  },
+  "pod_page_count": 24,
+  "default_language": "fr",
+  "supported_languages": [
+    {
+      "code": "fr",
+      "direction": "ltr",
+      "font_family": "Fredoka",
+      "isbn_print": "978-2-02-154801-1",
+      "title": "Le Bain Géant d'Hippo-Bop"
+    },
+    {
+      "code": "en",
+      "direction": "ltr",
+      "font_family": "Fredoka",
+      "isbn_print": "978-2-02-154802-8",
+      "title": "Hippo-Bop's Giant Bubble Bath"
+    },
+    {
+      "code": "ar",
+      "direction": "rtl",
+      "vocalized_tashkeel": true,
+      "font_family": "Readex Pro",
+      "isbn_print": "978-2-02-154803-5",
+      "title": "حَمَّامُ هِيبُو بُوبَ الْكَبِيرُ"
+    }
+  ],
+  "spreads": [
+    {
+      "spread_number": 1,
+      "pod_pages_ltr": [
+        2,
+        3
+      ],
+      "pod_pages_rtl": [
+        23,
+        22
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Bathtub and Seine window axis mirrors cleanly.",
+      "layers": {
+        "background": "assets/story_02/spread_01/bg_layer.png",
+        "character": {
+          "file": "assets/story_02/spread_01/hero_pose.png",
+          "anchor": {
+            "x": 0.35,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "belly_bounce",
+            "sfx": "assets/sfx/hippo_snore_bubble.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_soap_bottle",
+          "file": "assets/story_02/spread_01/prop.png",
+          "anchor": {
+            "x": 0.72,
+            "y": 0.72
+          },
+          "tap_interaction": {
+            "animation": "tilt_squirt",
+            "sfx": "assets/sfx/bubble_bloop.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Près de la Seine, c'est l'heure du bain pour Hippo-Bop !",
+          "audio_file": "assets/story_02/audio/fr/spread_01.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Près",
+              "start": 0,
+              "end": 410
+            },
+            {
+              "word": "de",
+              "start": 470,
+              "end": 750
+            },
+            {
+              "word": "la",
+              "start": 810,
+              "end": 1090
+            },
+            {
+              "word": "Seine,",
+              "start": 1150,
+              "end": 1690
+            },
+            {
+              "word": "c'est",
+              "start": 1750,
+              "end": 2225
+            },
+            {
+              "word": "l'heure",
+              "start": 2285,
+              "end": 2890
+            },
+            {
+              "word": "du",
+              "start": 2950,
+              "end": 3230
+            },
+            {
+              "word": "bain",
+              "start": 3290,
+              "end": 3700
+            },
+            {
+              "word": "pour",
+              "start": 3760,
+              "end": 4170
+            },
+            {
+              "word": "Hippo-Bop",
+              "start": 4230,
+              "end": 4965
+            },
+            {
+              "word": "!",
+              "start": 5025,
+              "end": 5275
+            }
+          ]
+        },
+        "en": {
+          "text": "Near the Seine, it is bath time for Hippo-Bop!",
+          "audio_file": "assets/story_02/audio/en/spread_01.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Near",
+              "start": 0,
+              "end": 410
+            },
+            {
+              "word": "the",
+              "start": 470,
+              "end": 815
+            },
+            {
+              "word": "Seine,",
+              "start": 875,
+              "end": 1415
+            },
+            {
+              "word": "it",
+              "start": 1475,
+              "end": 1755
+            },
+            {
+              "word": "is",
+              "start": 1815,
+              "end": 2095
+            },
+            {
+              "word": "bath",
+              "start": 2155,
+              "end": 2565
+            },
+            {
+              "word": "time",
+              "start": 2625,
+              "end": 3035
+            },
+            {
+              "word": "for",
+              "start": 3095,
+              "end": 3440
+            },
+            {
+              "word": "Hippo-Bop!",
+              "start": 3500,
+              "end": 4250
+            }
+          ]
+        },
+        "ar": {
+          "text": "قُرْبَ نَهْرِ السَّيْنِ، حَانَ وَقْتُ الْاِسْتِحْمَامِ لِهِيبُو بُوبْ!",
+          "audio_file": "assets/story_02/audio/ar/spread_01.mp3",
+          "word_timings_ms": [
+            {
+              "word": "قُرْبَ",
+              "start": 0,
+              "end": 540
+            },
+            {
+              "word": "نَهْرِ",
+              "start": 600,
+              "end": 1140
+            },
+            {
+              "word": "السَّيْنِ،",
+              "start": 1200,
+              "end": 1950
+            },
+            {
+              "word": "حَانَ",
+              "start": 2010,
+              "end": 2485
+            },
+            {
+              "word": "وَقْتُ",
+              "start": 2545,
+              "end": 3085
+            },
+            {
+              "word": "الْاِسْتِحْمَامِ",
+              "start": 3145,
+              "end": 3895
+            },
+            {
+              "word": "لِهِيبُو",
+              "start": 3955,
+              "end": 4625
+            },
+            {
+              "word": "بُوبْ!",
+              "start": 4685,
+              "end": 5225
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 2,
+      "pod_pages_ltr": [
+        4,
+        5
+      ],
+      "pod_pages_rtl": [
+        21,
+        20
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Foam cascade reverses direction for RTL.",
+      "layers": {
+        "background": "assets/story_02/spread_02/bg_layer.png",
+        "character": {
+          "file": "assets/story_02/spread_02/hero_pose.png",
+          "anchor": {
+            "x": 0.35,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "belly_bounce",
+            "sfx": "assets/sfx/water_splash.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_foam_mountain",
+          "file": "assets/story_02/spread_02/prop.png",
+          "anchor": {
+            "x": 0.72,
+            "y": 0.72
+          },
+          "tap_interaction": {
+            "animation": "foam_grow",
+            "sfx": "assets/sfx/bubbles_fizz.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Plouf ! Hippo-Bop verse beaucoup trop de savon !",
+          "audio_file": "assets/story_02/audio/fr/spread_02.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Plouf",
+              "start": 0,
+              "end": 475
+            },
+            {
+              "word": "!",
+              "start": 535,
+              "end": 785
+            },
+            {
+              "word": "Hippo-Bop",
+              "start": 845,
+              "end": 1580
+            },
+            {
+              "word": "verse",
+              "start": 1640,
+              "end": 2115
+            },
+            {
+              "word": "beaucoup",
+              "start": 2175,
+              "end": 2845
+            },
+            {
+              "word": "trop",
+              "start": 2905,
+              "end": 3315
+            },
+            {
+              "word": "de",
+              "start": 3375,
+              "end": 3655
+            },
+            {
+              "word": "savon",
+              "start": 3715,
+              "end": 4190
+            },
+            {
+              "word": "!",
+              "start": 4250,
+              "end": 4500
+            }
+          ]
+        },
+        "en": {
+          "text": "Splash! Hippo-Bop pours way too much soap!",
+          "audio_file": "assets/story_02/audio/en/spread_02.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Splash!",
+              "start": 0,
+              "end": 605
+            },
+            {
+              "word": "Hippo-Bop",
+              "start": 665,
+              "end": 1400
+            },
+            {
+              "word": "pours",
+              "start": 1460,
+              "end": 1935
+            },
+            {
+              "word": "way",
+              "start": 1995,
+              "end": 2340
+            },
+            {
+              "word": "too",
+              "start": 2400,
+              "end": 2745
+            },
+            {
+              "word": "much",
+              "start": 2805,
+              "end": 3215
+            },
+            {
+              "word": "soap!",
+              "start": 3275,
+              "end": 3750
+            }
+          ]
+        },
+        "ar": {
+          "text": "طَشْ! هِيبُو بُوبْ يَسْكُبُ الْكَثِيرَ مِنَ الصَّابُونِ!",
+          "audio_file": "assets/story_02/audio/ar/spread_02.mp3",
+          "word_timings_ms": [
+            {
+              "word": "طَشْ!",
+              "start": 0,
+              "end": 475
+            },
+            {
+              "word": "هِيبُو",
+              "start": 535,
+              "end": 1075
+            },
+            {
+              "word": "بُوبْ",
+              "start": 1135,
+              "end": 1610
+            },
+            {
+              "word": "يَسْكُبُ",
+              "start": 1670,
+              "end": 2340
+            },
+            {
+              "word": "الْكَثِيرَ",
+              "start": 2400,
+              "end": 3150
+            },
+            {
+              "word": "مِنَ",
+              "start": 3210,
+              "end": 3620
+            },
+            {
+              "word": "الصَّابُونِ!",
+              "start": 3680,
+              "end": 4430
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 3,
+      "pod_pages_ltr": [
+        6,
+        7
+      ],
+      "pod_pages_rtl": [
+        19,
+        18
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Haussmann balcony and bubble flight path flip cleanly.",
+      "layers": {
+        "background": "assets/story_02/spread_03/bg_layer.png",
+        "character": {
+          "file": "assets/story_02/spread_03/hero_pose.png",
+          "anchor": {
+            "x": 0.35,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "tail_wag_bounce",
+            "sfx": "assets/sfx/remi_giggle.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_giant_bubble",
+          "file": "assets/story_02/spread_03/prop.png",
+          "anchor": {
+            "x": 0.72,
+            "y": 0.72
+          },
+          "tap_interaction": {
+            "animation": "float_wobble",
+            "sfx": "assets/sfx/bubble_poof.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Pouf ! Une bulle géante s'envole par la fenêtre !",
+          "audio_file": "assets/story_02/audio/fr/spread_03.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Pouf",
+              "start": 0,
+              "end": 410
+            },
+            {
+              "word": "!",
+              "start": 470,
+              "end": 720
+            },
+            {
+              "word": "Une",
+              "start": 780,
+              "end": 1125
+            },
+            {
+              "word": "bulle",
+              "start": 1185,
+              "end": 1660
+            },
+            {
+              "word": "géante",
+              "start": 1720,
+              "end": 2260
+            },
+            {
+              "word": "s'envole",
+              "start": 2320,
+              "end": 2990
+            },
+            {
+              "word": "par",
+              "start": 3050,
+              "end": 3395
+            },
+            {
+              "word": "la",
+              "start": 3455,
+              "end": 3735
+            },
+            {
+              "word": "fenêtre",
+              "start": 3795,
+              "end": 4400
+            },
+            {
+              "word": "!",
+              "start": 4460,
+              "end": 4710
+            }
+          ]
+        },
+        "en": {
+          "text": "Poof! A giant bubble floats right out the window!",
+          "audio_file": "assets/story_02/audio/en/spread_03.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Poof!",
+              "start": 0,
+              "end": 475
+            },
+            {
+              "word": "A",
+              "start": 535,
+              "end": 785
+            },
+            {
+              "word": "giant",
+              "start": 845,
+              "end": 1320
+            },
+            {
+              "word": "bubble",
+              "start": 1380,
+              "end": 1920
+            },
+            {
+              "word": "floats",
+              "start": 1980,
+              "end": 2520
+            },
+            {
+              "word": "right",
+              "start": 2580,
+              "end": 3055
+            },
+            {
+              "word": "out",
+              "start": 3115,
+              "end": 3460
+            },
+            {
+              "word": "the",
+              "start": 3520,
+              "end": 3865
+            },
+            {
+              "word": "window!",
+              "start": 3925,
+              "end": 4530
+            }
+          ]
+        },
+        "ar": {
+          "text": "بُوفْ! فُقَّاعَةٌ عِمْلَاقَةٌ تَطِيرُ مِنَ النَّافِذَةِ!",
+          "audio_file": "assets/story_02/audio/ar/spread_03.mp3",
+          "word_timings_ms": [
+            {
+              "word": "بُوفْ!",
+              "start": 0,
+              "end": 540
+            },
+            {
+              "word": "فُقَّاعَةٌ",
+              "start": 600,
+              "end": 1350
+            },
+            {
+              "word": "عِمْلَاقَةٌ",
+              "start": 1410,
+              "end": 2160
+            },
+            {
+              "word": "تَطِيرُ",
+              "start": 2220,
+              "end": 2825
+            },
+            {
+              "word": "مِنَ",
+              "start": 2885,
+              "end": 3295
+            },
+            {
+              "word": "النَّافِذَةِ!",
+              "start": 3355,
+              "end": 4105
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 4,
+      "pod_pages_ltr": [
+        8,
+        9
+      ],
+      "pod_pages_rtl": [
+        17,
+        16
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Coco belly slide vector reverses for RTL.",
+      "layers": {
+        "background": "assets/story_02/spread_04/bg_layer.png",
+        "character": {
+          "file": "assets/story_02/spread_04/hero_pose.png",
+          "anchor": {
+            "x": 0.35,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "chomp_smile",
+            "sfx": "assets/sfx/coco_splash.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_quai_bubble",
+          "file": "assets/story_02/spread_04/prop.png",
+          "anchor": {
+            "x": 0.72,
+            "y": 0.72
+          },
+          "tap_interaction": {
+            "animation": "bounce_float",
+            "sfx": "assets/sfx/slide_swoosh.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Gliss ! Coco essaye de l'attraper sur son ventre !",
+          "audio_file": "assets/story_02/audio/fr/spread_04.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Gliss",
+              "start": 0,
+              "end": 475
+            },
+            {
+              "word": "!",
+              "start": 535,
+              "end": 785
+            },
+            {
+              "word": "Coco",
+              "start": 845,
+              "end": 1255
+            },
+            {
+              "word": "essaye",
+              "start": 1315,
+              "end": 1855
+            },
+            {
+              "word": "de",
+              "start": 1915,
+              "end": 2195
+            },
+            {
+              "word": "l'attraper",
+              "start": 2255,
+              "end": 3005
+            },
+            {
+              "word": "sur",
+              "start": 3065,
+              "end": 3410
+            },
+            {
+              "word": "son",
+              "start": 3470,
+              "end": 3815
+            },
+            {
+              "word": "ventre",
+              "start": 3875,
+              "end": 4415
+            },
+            {
+              "word": "!",
+              "start": 4475,
+              "end": 4725
+            }
+          ]
+        },
+        "en": {
+          "text": "Swoosh! Coco tries to catch it on his belly!",
+          "audio_file": "assets/story_02/audio/en/spread_04.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Swoosh!",
+              "start": 0,
+              "end": 605
+            },
+            {
+              "word": "Coco",
+              "start": 665,
+              "end": 1075
+            },
+            {
+              "word": "tries",
+              "start": 1135,
+              "end": 1610
+            },
+            {
+              "word": "to",
+              "start": 1670,
+              "end": 1950
+            },
+            {
+              "word": "catch",
+              "start": 2010,
+              "end": 2485
+            },
+            {
+              "word": "it",
+              "start": 2545,
+              "end": 2825
+            },
+            {
+              "word": "on",
+              "start": 2885,
+              "end": 3165
+            },
+            {
+              "word": "his",
+              "start": 3225,
+              "end": 3570
+            },
+            {
+              "word": "belly!",
+              "start": 3630,
+              "end": 4170
+            }
+          ]
+        },
+        "ar": {
+          "text": "زَلْق! كُوكُو يُحَاوِلُ الْإِمْسَاكَ بِهَا عَلَى بَطْنِهِ!",
+          "audio_file": "assets/story_02/audio/ar/spread_04.mp3",
+          "word_timings_ms": [
+            {
+              "word": "زَلْق!",
+              "start": 0,
+              "end": 540
+            },
+            {
+              "word": "كُوكُو",
+              "start": 600,
+              "end": 1140
+            },
+            {
+              "word": "يُحَاوِلُ",
+              "start": 1200,
+              "end": 1935
+            },
+            {
+              "word": "الْإِمْسَاكَ",
+              "start": 1995,
+              "end": 2745
+            },
+            {
+              "word": "بِهَا",
+              "start": 2805,
+              "end": 3280
+            },
+            {
+              "word": "عَلَى",
+              "start": 3340,
+              "end": 3815
+            },
+            {
+              "word": "بَطْنِهِ!",
+              "start": 3875,
+              "end": 4610
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 5,
+      "pod_pages_ltr": [
+        10,
+        11
+      ],
+      "pod_pages_rtl": [
+        15,
+        14
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Zinc rooftop perch and Gaston gaze flip cleanly.",
+      "layers": {
+        "background": "assets/story_02/spread_05/bg_layer.png",
+        "character": {
+          "file": "assets/story_02/spread_05/hero_pose.png",
+          "anchor": {
+            "x": 0.35,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "head_bob",
+            "sfx": "assets/sfx/gaston_coo.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_beak_bubble",
+          "file": "assets/story_02/spread_05/prop.png",
+          "anchor": {
+            "x": 0.72,
+            "y": 0.72
+          },
+          "tap_interaction": {
+            "animation": "wobble_pop",
+            "sfx": "assets/sfx/bubble_pop_soft.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Coucou Gaston ! Une bulle sur ton bec !",
+          "audio_file": "assets/story_02/audio/fr/spread_05.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Coucou",
+              "start": 0,
+              "end": 540
+            },
+            {
+              "word": "Gaston",
+              "start": 600,
+              "end": 1140
+            },
+            {
+              "word": "!",
+              "start": 1200,
+              "end": 1450
+            },
+            {
+              "word": "Une",
+              "start": 1510,
+              "end": 1855
+            },
+            {
+              "word": "bulle",
+              "start": 1915,
+              "end": 2390
+            },
+            {
+              "word": "sur",
+              "start": 2450,
+              "end": 2795
+            },
+            {
+              "word": "ton",
+              "start": 2855,
+              "end": 3200
+            },
+            {
+              "word": "bec",
+              "start": 3260,
+              "end": 3605
+            },
+            {
+              "word": "!",
+              "start": 3665,
+              "end": 3915
+            }
+          ]
+        },
+        "en": {
+          "text": "Peekaboo, Gaston! A bubble on your beak!",
+          "audio_file": "assets/story_02/audio/en/spread_05.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Peekaboo,",
+              "start": 0,
+              "end": 735
+            },
+            {
+              "word": "Gaston!",
+              "start": 795,
+              "end": 1400
+            },
+            {
+              "word": "A",
+              "start": 1460,
+              "end": 1710
+            },
+            {
+              "word": "bubble",
+              "start": 1770,
+              "end": 2310
+            },
+            {
+              "word": "on",
+              "start": 2370,
+              "end": 2650
+            },
+            {
+              "word": "your",
+              "start": 2710,
+              "end": 3120
+            },
+            {
+              "word": "beak!",
+              "start": 3180,
+              "end": 3655
+            }
+          ]
+        },
+        "ar": {
+          "text": "كُوكُو غَاسْتُونْ! فُقَّاعَةٌ عَلَى مِنْقَارِكَ!",
+          "audio_file": "assets/story_02/audio/ar/spread_05.mp3",
+          "word_timings_ms": [
+            {
+              "word": "كُوكُو",
+              "start": 0,
+              "end": 540
+            },
+            {
+              "word": "غَاسْتُونْ!",
+              "start": 600,
+              "end": 1350
+            },
+            {
+              "word": "فُقَّاعَةٌ",
+              "start": 1410,
+              "end": 2160
+            },
+            {
+              "word": "عَلَى",
+              "start": 2220,
+              "end": 2695
+            },
+            {
+              "word": "مِنْقَارِكَ!",
+              "start": 2755,
+              "end": 3505
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 6,
+      "pod_pages_ltr": [
+        12,
+        13
+      ],
+      "pod_pages_rtl": [
+        13,
+        12
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Center spread; Rémi leap vector mirrors cleanly.",
+      "layers": {
+        "background": "assets/story_02/spread_06/bg_layer.png",
+        "character": {
+          "file": "assets/story_02/spread_06/hero_pose.png",
+          "anchor": {
+            "x": 0.35,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "tail_wag_bounce",
+            "sfx": "assets/sfx/remi_giggle.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_bubble_cloud",
+          "file": "assets/story_02/spread_06/prop.png",
+          "anchor": {
+            "x": 0.72,
+            "y": 0.72
+          },
+          "tap_interaction": {
+            "animation": "pop_burst",
+            "sfx": "assets/sfx/pop_pop.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Pop-pop ! Rémi éclate les bulles avec son nez !",
+          "audio_file": "assets/story_02/audio/fr/spread_06.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Pop-pop",
+              "start": 0,
+              "end": 605
+            },
+            {
+              "word": "!",
+              "start": 665,
+              "end": 915
+            },
+            {
+              "word": "Rémi",
+              "start": 975,
+              "end": 1385
+            },
+            {
+              "word": "éclate",
+              "start": 1445,
+              "end": 1985
+            },
+            {
+              "word": "les",
+              "start": 2045,
+              "end": 2390
+            },
+            {
+              "word": "bulles",
+              "start": 2450,
+              "end": 2990
+            },
+            {
+              "word": "avec",
+              "start": 3050,
+              "end": 3460
+            },
+            {
+              "word": "son",
+              "start": 3520,
+              "end": 3865
+            },
+            {
+              "word": "nez",
+              "start": 3925,
+              "end": 4270
+            },
+            {
+              "word": "!",
+              "start": 4330,
+              "end": 4580
+            }
+          ]
+        },
+        "en": {
+          "text": "Pop-pop! Rémi pops the bubbles with his nose!",
+          "audio_file": "assets/story_02/audio/en/spread_06.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Pop-pop!",
+              "start": 0,
+              "end": 670
+            },
+            {
+              "word": "Rémi",
+              "start": 730,
+              "end": 1140
+            },
+            {
+              "word": "pops",
+              "start": 1200,
+              "end": 1610
+            },
+            {
+              "word": "the",
+              "start": 1670,
+              "end": 2015
+            },
+            {
+              "word": "bubbles",
+              "start": 2075,
+              "end": 2680
+            },
+            {
+              "word": "with",
+              "start": 2740,
+              "end": 3150
+            },
+            {
+              "word": "his",
+              "start": 3210,
+              "end": 3555
+            },
+            {
+              "word": "nose!",
+              "start": 3615,
+              "end": 4090
+            }
+          ]
+        },
+        "ar": {
+          "text": "بُوبْ-بُوبْ! رِيمِي يُفَرْقِعُ الْفُقَّاعَاتِ بِأَنْفِهِ!",
+          "audio_file": "assets/story_02/audio/ar/spread_06.mp3",
+          "word_timings_ms": [
+            {
+              "word": "بُوبْ-بُوبْ!",
+              "start": 0,
+              "end": 750
+            },
+            {
+              "word": "رِيمِي",
+              "start": 810,
+              "end": 1350
+            },
+            {
+              "word": "يُفَرْقِعُ",
+              "start": 1410,
+              "end": 2160
+            },
+            {
+              "word": "الْفُقَّاعَاتِ",
+              "start": 2220,
+              "end": 2970
+            },
+            {
+              "word": "بِأَنْفِهِ!",
+              "start": 3030,
+              "end": 3780
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 7,
+      "pod_pages_ltr": [
+        14,
+        15
+      ],
+      "pod_pages_rtl": [
+        11,
+        10
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Bao in fluffy towel flips cleanly.",
+      "layers": {
+        "background": "assets/story_02/spread_07/bg_layer.png",
+        "character": {
+          "file": "assets/story_02/spread_07/hero_pose.png",
+          "anchor": {
+            "x": 0.35,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "roly_poly_roll",
+            "sfx": "assets/sfx/bao_achoo.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_yellow_duck",
+          "file": "assets/story_02/spread_07/prop.png",
+          "anchor": {
+            "x": 0.72,
+            "y": 0.72
+          },
+          "tap_interaction": {
+            "animation": "squeak_hop",
+            "sfx": "assets/sfx/duck_squeak.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Atchoum ! Bao se cache dans une grande serviette !",
+          "audio_file": "assets/story_02/audio/fr/spread_07.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Atchoum",
+              "start": 0,
+              "end": 605
+            },
+            {
+              "word": "!",
+              "start": 665,
+              "end": 915
+            },
+            {
+              "word": "Bao",
+              "start": 975,
+              "end": 1320
+            },
+            {
+              "word": "se",
+              "start": 1380,
+              "end": 1660
+            },
+            {
+              "word": "cache",
+              "start": 1720,
+              "end": 2195
+            },
+            {
+              "word": "dans",
+              "start": 2255,
+              "end": 2665
+            },
+            {
+              "word": "une",
+              "start": 2725,
+              "end": 3070
+            },
+            {
+              "word": "grande",
+              "start": 3130,
+              "end": 3670
+            },
+            {
+              "word": "serviette",
+              "start": 3730,
+              "end": 4465
+            },
+            {
+              "word": "!",
+              "start": 4525,
+              "end": 4775
+            }
+          ]
+        },
+        "en": {
+          "text": "Achoo! Bao hides inside a big fluffy towel!",
+          "audio_file": "assets/story_02/audio/en/spread_07.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Achoo!",
+              "start": 0,
+              "end": 540
+            },
+            {
+              "word": "Bao",
+              "start": 600,
+              "end": 945
+            },
+            {
+              "word": "hides",
+              "start": 1005,
+              "end": 1480
+            },
+            {
+              "word": "inside",
+              "start": 1540,
+              "end": 2080
+            },
+            {
+              "word": "a",
+              "start": 2140,
+              "end": 2390
+            },
+            {
+              "word": "big",
+              "start": 2450,
+              "end": 2795
+            },
+            {
+              "word": "fluffy",
+              "start": 2855,
+              "end": 3395
+            },
+            {
+              "word": "towel!",
+              "start": 3455,
+              "end": 3995
+            }
+          ]
+        },
+        "ar": {
+          "text": "أَتْشُو! بَاوْ يَخْتَبِئُ فِي مِنْشَفَةٍ كَبِيرَةٍ!",
+          "audio_file": "assets/story_02/audio/ar/spread_07.mp3",
+          "word_timings_ms": [
+            {
+              "word": "أَتْشُو!",
+              "start": 0,
+              "end": 670
+            },
+            {
+              "word": "بَاوْ",
+              "start": 730,
+              "end": 1205
+            },
+            {
+              "word": "يَخْتَبِئُ",
+              "start": 1265,
+              "end": 2015
+            },
+            {
+              "word": "فِي",
+              "start": 2075,
+              "end": 2420
+            },
+            {
+              "word": "مِنْشَفَةٍ",
+              "start": 2480,
+              "end": 3230
+            },
+            {
+              "word": "كَبِيرَةٍ!",
+              "start": 3290,
+              "end": 4040
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 8,
+      "pod_pages_ltr": [
+        16,
+        17
+      ],
+      "pod_pages_rtl": [
+        9,
+        8
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Parisian courtyard foam scene flips cleanly.",
+      "layers": {
+        "background": "assets/story_02/spread_08/bg_layer.png",
+        "character": {
+          "file": "assets/story_02/spread_08/hero_pose.png",
+          "anchor": {
+            "x": 0.35,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "belly_bounce",
+            "sfx": "assets/sfx/friends_laugh.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_bubble_hats",
+          "file": "assets/story_02/spread_08/prop.png",
+          "anchor": {
+            "x": 0.72,
+            "y": 0.72
+          },
+          "tap_interaction": {
+            "animation": "wiggle_pop",
+            "sfx": "assets/sfx/bubbles_fizz.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Tout le monde rigole dans la mousse tout douce !",
+          "audio_file": "assets/story_02/audio/fr/spread_08.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Tout",
+              "start": 0,
+              "end": 410
+            },
+            {
+              "word": "le",
+              "start": 470,
+              "end": 750
+            },
+            {
+              "word": "monde",
+              "start": 810,
+              "end": 1285
+            },
+            {
+              "word": "rigole",
+              "start": 1345,
+              "end": 1885
+            },
+            {
+              "word": "dans",
+              "start": 1945,
+              "end": 2355
+            },
+            {
+              "word": "la",
+              "start": 2415,
+              "end": 2695
+            },
+            {
+              "word": "mousse",
+              "start": 2755,
+              "end": 3295
+            },
+            {
+              "word": "tout",
+              "start": 3355,
+              "end": 3765
+            },
+            {
+              "word": "douce",
+              "start": 3825,
+              "end": 4300
+            },
+            {
+              "word": "!",
+              "start": 4360,
+              "end": 4610
+            }
+          ]
+        },
+        "en": {
+          "text": "Everyone giggles in the soft bubbly foam!",
+          "audio_file": "assets/story_02/audio/en/spread_08.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Everyone",
+              "start": 0,
+              "end": 670
+            },
+            {
+              "word": "giggles",
+              "start": 730,
+              "end": 1335
+            },
+            {
+              "word": "in",
+              "start": 1395,
+              "end": 1675
+            },
+            {
+              "word": "the",
+              "start": 1735,
+              "end": 2080
+            },
+            {
+              "word": "soft",
+              "start": 2140,
+              "end": 2550
+            },
+            {
+              "word": "bubbly",
+              "start": 2610,
+              "end": 3150
+            },
+            {
+              "word": "foam!",
+              "start": 3210,
+              "end": 3685
+            }
+          ]
+        },
+        "ar": {
+          "text": "الْجَمِيعُ يَضْحَكُ فِي الرَّغْوَةِ النَّاعِمَةِ!",
+          "audio_file": "assets/story_02/audio/ar/spread_08.mp3",
+          "word_timings_ms": [
+            {
+              "word": "الْجَمِيعُ",
+              "start": 0,
+              "end": 750
+            },
+            {
+              "word": "يَضْحَكُ",
+              "start": 810,
+              "end": 1480
+            },
+            {
+              "word": "فِي",
+              "start": 1540,
+              "end": 1885
+            },
+            {
+              "word": "الرَّغْوَةِ",
+              "start": 1945,
+              "end": 2695
+            },
+            {
+              "word": "النَّاعِمَةِ!",
+              "start": 2755,
+              "end": 3505
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 9,
+      "pod_pages_ltr": [
+        18,
+        19
+      ],
+      "pod_pages_rtl": [
+        7,
+        6
+      ],
+      "rtl_mirror_safe": false,
+      "rtl_notes": "Centered cozy towel drying scene; no flip required.",
+      "layers": {
+        "background": "assets/story_02/spread_09/bg_layer.png",
+        "character": {
+          "file": "assets/story_02/spread_09/hero_pose.png",
+          "anchor": {
+            "x": 0.35,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "belly_bounce",
+            "sfx": "assets/sfx/towel_rub.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_clean_beret",
+          "file": "assets/story_02/spread_09/prop.png",
+          "anchor": {
+            "x": 0.72,
+            "y": 0.72
+          },
+          "tap_interaction": {
+            "animation": "sparkle_pop",
+            "sfx": "assets/sfx/sparkle_chime.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Frotte-frotte ! Tout propres et tout secs !",
+          "audio_file": "assets/story_02/audio/fr/spread_09.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Frotte-frotte",
+              "start": 0,
+              "end": 750
+            },
+            {
+              "word": "!",
+              "start": 810,
+              "end": 1060
+            },
+            {
+              "word": "Tout",
+              "start": 1120,
+              "end": 1530
+            },
+            {
+              "word": "propres",
+              "start": 1590,
+              "end": 2195
+            },
+            {
+              "word": "et",
+              "start": 2255,
+              "end": 2535
+            },
+            {
+              "word": "tout",
+              "start": 2595,
+              "end": 3005
+            },
+            {
+              "word": "secs",
+              "start": 3065,
+              "end": 3475
+            },
+            {
+              "word": "!",
+              "start": 3535,
+              "end": 3785
+            }
+          ]
+        },
+        "en": {
+          "text": "Scrub-scrub! All clean and cozy dry!",
+          "audio_file": "assets/story_02/audio/en/spread_09.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Scrub-scrub!",
+              "start": 0,
+              "end": 750
+            },
+            {
+              "word": "All",
+              "start": 810,
+              "end": 1155
+            },
+            {
+              "word": "clean",
+              "start": 1215,
+              "end": 1690
+            },
+            {
+              "word": "and",
+              "start": 1750,
+              "end": 2095
+            },
+            {
+              "word": "cozy",
+              "start": 2155,
+              "end": 2565
+            },
+            {
+              "word": "dry!",
+              "start": 2625,
+              "end": 3035
+            }
+          ]
+        },
+        "ar": {
+          "text": "فَرْكْ-فَرْكْ! نَظِيفُونَ وَجَافُّونَ بِدِفْءٍ!",
+          "audio_file": "assets/story_02/audio/ar/spread_09.mp3",
+          "word_timings_ms": [
+            {
+              "word": "فَرْكْ-فَرْكْ!",
+              "start": 0,
+              "end": 750
+            },
+            {
+              "word": "نَظِيفُونَ",
+              "start": 810,
+              "end": 1560
+            },
+            {
+              "word": "وَجَافُّونَ",
+              "start": 1620,
+              "end": 2370
+            },
+            {
+              "word": "بِدِفْءٍ!",
+              "start": 2430,
+              "end": 3165
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 10,
+      "pod_pages_ltr": [
+        20,
+        21
+      ],
+      "pod_pages_rtl": [
+        5,
+        4
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Night window and bed layout mirror cleanly.",
+      "layers": {
+        "background": "assets/story_02/spread_10/bg_layer.png",
+        "character": {
+          "file": "assets/story_02/spread_10/hero_pose.png",
+          "anchor": {
+            "x": 0.35,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "gentle_breathe",
+            "sfx": "assets/sfx/hippo_snore_bubble.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_dream_bubble",
+          "file": "assets/story_02/spread_10/prop.png",
+          "anchor": {
+            "x": 0.72,
+            "y": 0.72
+          },
+          "tap_interaction": {
+            "animation": "float_glow",
+            "sfx": "assets/sfx/lullaby_chime.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Bonne sieste, Hippo-Bop, et doux rêves de bulles...",
+          "audio_file": "assets/story_02/audio/fr/spread_10.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Bonne",
+              "start": 0,
+              "end": 475
+            },
+            {
+              "word": "sieste,",
+              "start": 535,
+              "end": 1140
+            },
+            {
+              "word": "Hippo-Bop,",
+              "start": 1200,
+              "end": 1950
+            },
+            {
+              "word": "et",
+              "start": 2010,
+              "end": 2290
+            },
+            {
+              "word": "doux",
+              "start": 2350,
+              "end": 2760
+            },
+            {
+              "word": "rêves",
+              "start": 2820,
+              "end": 3295
+            },
+            {
+              "word": "de",
+              "start": 3355,
+              "end": 3635
+            },
+            {
+              "word": "bulles...",
+              "start": 3695,
+              "end": 4430
+            }
+          ]
+        },
+        "en": {
+          "text": "Sweet nap, Hippo-Bop, and dreamy bubble nights...",
+          "audio_file": "assets/story_02/audio/en/spread_10.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Sweet",
+              "start": 0,
+              "end": 475
+            },
+            {
+              "word": "nap,",
+              "start": 535,
+              "end": 945
+            },
+            {
+              "word": "Hippo-Bop,",
+              "start": 1005,
+              "end": 1755
+            },
+            {
+              "word": "and",
+              "start": 1815,
+              "end": 2160
+            },
+            {
+              "word": "dreamy",
+              "start": 2220,
+              "end": 2760
+            },
+            {
+              "word": "bubble",
+              "start": 2820,
+              "end": 3360
+            },
+            {
+              "word": "nights...",
+              "start": 3420,
+              "end": 4155
+            }
+          ]
+        },
+        "ar": {
+          "text": "نَوْمًا هَنِيئًا يَا هِيبُو بُوبْ، وَأَحْلَامًا سَعِيدَةً...",
+          "audio_file": "assets/story_02/audio/ar/spread_10.mp3",
+          "word_timings_ms": [
+            {
+              "word": "نَوْمًا",
+              "start": 0,
+              "end": 605
+            },
+            {
+              "word": "هَنِيئًا",
+              "start": 665,
+              "end": 1335
+            },
+            {
+              "word": "يَا",
+              "start": 1395,
+              "end": 1740
+            },
+            {
+              "word": "هِيبُو",
+              "start": 1800,
+              "end": 2340
+            },
+            {
+              "word": "بُوبْ،",
+              "start": 2400,
+              "end": 2940
+            },
+            {
+              "word": "وَأَحْلَامًا",
+              "start": 3000,
+              "end": 3750
+            },
+            {
+              "word": "سَعِيدَةً...",
+              "start": 3810,
+              "end": 4560
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 11,
+      "pod_pages_ltr": [
+        22,
+        23
+      ],
+      "pod_pages_rtl": [
+        3,
+        2
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "2x2 Seek-and-Find quadrant order reverses right-to-left for Arabic.",
+      "layers": {
+        "background": "assets/story_02/spread_11/bg_layer.png",
+        "character": {
+          "file": "assets/story_02/spread_11/hero_pose.png",
+          "anchor": {
+            "x": 0.35,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "belly_bounce",
+            "sfx": "assets/sfx/hippo_snore_bubble.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_recap_grid_02",
+          "file": "assets/story_02/spread_11/prop.png",
+          "anchor": {
+            "x": 0.72,
+            "y": 0.72
+          },
+          "tap_interaction": {
+            "animation": "pop_spin",
+            "sfx": "assets/sfx/chime_success.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Cherche et montre : la bulle, le savon, la serviette, le canard !",
+          "audio_file": "assets/story_02/audio/fr/spread_11.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Cherche",
+              "start": 0,
+              "end": 605
+            },
+            {
+              "word": "et",
+              "start": 665,
+              "end": 945
+            },
+            {
+              "word": "montre",
+              "start": 1005,
+              "end": 1545
+            },
+            {
+              "word": ":",
+              "start": 1605,
+              "end": 1855
+            },
+            {
+              "word": "la",
+              "start": 1915,
+              "end": 2195
+            },
+            {
+              "word": "bulle,",
+              "start": 2255,
+              "end": 2795
+            },
+            {
+              "word": "le",
+              "start": 2855,
+              "end": 3135
+            },
+            {
+              "word": "savon,",
+              "start": 3195,
+              "end": 3735
+            },
+            {
+              "word": "la",
+              "start": 3795,
+              "end": 4075
+            },
+            {
+              "word": "serviette,",
+              "start": 4135,
+              "end": 4885
+            },
+            {
+              "word": "le",
+              "start": 4945,
+              "end": 5225
+            },
+            {
+              "word": "canard",
+              "start": 5285,
+              "end": 5825
+            },
+            {
+              "word": "!",
+              "start": 5885,
+              "end": 6135
+            }
+          ]
+        },
+        "en": {
+          "text": "Seek and find: the bubble, the soap, the towel, the duck!",
+          "audio_file": "assets/story_02/audio/en/spread_11.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Seek",
+              "start": 0,
+              "end": 410
+            },
+            {
+              "word": "and",
+              "start": 470,
+              "end": 815
+            },
+            {
+              "word": "find:",
+              "start": 875,
+              "end": 1350
+            },
+            {
+              "word": "the",
+              "start": 1410,
+              "end": 1755
+            },
+            {
+              "word": "bubble,",
+              "start": 1815,
+              "end": 2420
+            },
+            {
+              "word": "the",
+              "start": 2480,
+              "end": 2825
+            },
+            {
+              "word": "soap,",
+              "start": 2885,
+              "end": 3360
+            },
+            {
+              "word": "the",
+              "start": 3420,
+              "end": 3765
+            },
+            {
+              "word": "towel,",
+              "start": 3825,
+              "end": 4365
+            },
+            {
+              "word": "the",
+              "start": 4425,
+              "end": 4770
+            },
+            {
+              "word": "duck!",
+              "start": 4830,
+              "end": 5305
+            }
+          ]
+        },
+        "ar": {
+          "text": "ابْحَثْ وَتَعَرَّفْ: الْفُقَّاعَةُ، الصَّابُونُ، الْمِنْشَفَةُ، الْبَطَّةُ!",
+          "audio_file": "assets/story_02/audio/ar/spread_11.mp3",
+          "word_timings_ms": [
+            {
+              "word": "ابْحَثْ",
+              "start": 0,
+              "end": 605
+            },
+            {
+              "word": "وَتَعَرَّفْ:",
+              "start": 665,
+              "end": 1415
+            },
+            {
+              "word": "الْفُقَّاعَةُ،",
+              "start": 1475,
+              "end": 2225
+            },
+            {
+              "word": "الصَّابُونُ،",
+              "start": 2285,
+              "end": 3035
+            },
+            {
+              "word": "الْمِنْشَفَةُ،",
+              "start": 3095,
+              "end": 3845
+            },
+            {
+              "word": "الْبَطَّةُ!",
+              "start": 3905,
+              "end": 4655
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

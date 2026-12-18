@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Les Petites Aventures de Rémi à Paris</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <header class="top-bar">
+    <div class="brand" id="homeBtn" role="button" tabindex="0">
+      <img src="/assets/cast/remi_front.jpg" alt="Rémi" class="brand-avatar" />
+      <div class="brand-text">
+        <span class="brand-eyebrow" data-i18n="eyebrow">Éveil 0–3 ans • Paris</span>
+        <h1 class="brand-title" id="seriesTitle">Les Petites Aventures de Rémi à Paris</h1>
+      </div>
+    </div>
+
+    <nav class="top-actions" aria-label="Navigation">
+      <div class="nav-tabs">
+        <button class="tab-btn active" data-view="bookshelf" data-i18n="navBooks">Bibliothèque</button>
+        <button class="tab-btn" data-view="cast" data-i18n="navCast">Les Amis</button>
+      </div>
+
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button class="lang-btn active" data-lang="fr">FR</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ar">عربي</button>
+      </div>
+
+      <button class="parent-gate-btn" id="parentGateBtn" title="Hold 2s for Studio Specs">
+        <span class="gate-ring" id="gateRing"></span>
+        <span class="gate-label" data-i18n="parentsBtn">Parents</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="appMain">
+    <!-- BOOKSHELF VIEW -->
+    <section id="bookshelfView" class="view active">
+      <div class="hero-banner">
+        <div class="hero-copy">
+          <span class="pill-badge" data-i18n="seasonBadge">Saison 1 • Trilingue FR / EN / AR</span>
+          <h2 id="heroHeading">Des histoires douces et malicieuses dans le Paris de Rémi</h2>
+          <p id="heroSub">Clique sur un album pour lire mot à mot, écouter et toucher les personnages. Bascule instantanément en français, anglais ou arabe vocalisé (RTL).</p>
+          <div class="hero-cta-row">
+            <button class="btn-primary" id="startStory01Btn" data-i18n="readStory1">Lire l'histoire 1</button>
+            <button class="btn-secondary" id="openCastBtn" data-i18n="meetCast">Découvrir la bande</button>
+          </div>
+        </div>
+        <div class="hero-art-frame">
+          <img src="/assets/cast_lineup_remi_coco_hippo_bao.jpg" alt="Rémi, Coco, Hippo-Bop et Bao" class="hero-cast-img" />
+        </div>
+      </div>
+
+      <div class="section-header">
+        <h3 data-i18n="shelfReadyTitle">Albums interactifs — Saison 1</h3>
+        <span class="section-meta" data-i18n="shelfReadySub">Format carré 8.5" × 8.5" • 24 pages • Miroir RTL</span>
+      </div>
+      <div id="booksGrid" class="books-grid"></div>
+
+      <div class="section-header upcoming-header">
+        <h3 data-i18n="shelfSoonTitle">Prochaines sorties — Saison 1 (Mois 4 & 5)</h3>
+        <span class="section-meta" data-i18n="shelfSoonSub">Scripts trilingues approuvés</span>
+      </div>
+      <div id="upcomingGrid" class="upcoming-grid"></div>
+    </section>
+
+    <!-- STORY READER VIEW -->
+    <section id="readerView" class="view">
+      <div class="reader-toolbar">
+        <button class="btn-ghost" id="backToShelfBtn">
+          <span class="back-arrow">←</span>
+          <span data-i18n="backShelf">Bibliothèque</span>
+        </button>
+
+        <div class="reader-meta">
+          <h2 id="readerStoryTitle">Rémi et le Croissant Volé</h2>
+          <span class="page-pill" id="readerPageBadge">Planche 1 / 11 • Pages 2–3</span>
+        </div>
+
+        <div class="reader-controls">
+          <button class="chip-btn" id="artStyleToggle" style="display:none;" title="Switch Story 01 Panel Style">
+            <span data-i18n="artStyleSoft">Style : Doux</span>
+          </button>
+          <button class="chip-btn" id="podGuideToggle" title="Show 8.5x8.5 Print Trim & RTL Info">
+            <span data-i18n="printGuide">Repères Print</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="book-stage-wrap">
+        <button class="nav-circle prev-btn" id="prevSpreadBtn" aria-label="Previous spread">‹</button>
+
+        <div class="book-stage" id="bookStage">
+          <!-- Illustrated or Art-Brief Spread Canvas -->
+          <div class="spread-canvas" id="spreadCanvas">
+            <img id="spreadImage" class="spread-image" alt="Story spread illustration" />
+
+            <!-- Illustrated fallback card for Story 02 & Story 03 before art sheets arrive -->
+            <div id="artBriefCard" class="art-brief-card" style="display:none;">
+              <div class="brief-visual-stage">
+                <img id="briefPortrait" class="brief-portrait" alt="Character" />
+                <div class="brief-badges">
+                  <span class="brief-tag" id="briefPropTag">Prop</span>
+                  <span class="brief-tag teal" id="briefRtlTag">RTL Mirror</span>
+                </div>
+              </div>
+              <p class="brief-notes" id="briefNotes"></p>
+            </div>
+
+            <!-- Interactive Spread 11 Look & Find mini-game -->
+            <div id="lookFindStage" class="look-find-stage" style="display:none;">
+              <div class="lf-header" id="lfHeader"></div>
+              <div class="lf-grid" id="lfGrid"></div>
+              <div class="lf-status" id="lfStatus"></div>
+            </div>
+
+            <!-- Interactive Tap Hotspots (Hero & Prop from manifest anchor coords) -->
+            <button class="hotspot hotspot-hero" id="hotspotHero" aria-label="Tap character">
+              <span class="hotspot-pulse"></span>
+              <span class="hotspot-icon">🐾</span>
+            </button>
+            <button class="hotspot hotspot-prop" id="hotspotProp" aria-label="Tap object">
+              <span class="hotspot-pulse"></span>
+              <span class="hotspot-icon">✨</span>
+            </button>
+
+            <!-- Sparkle / Toast feedback on tap -->
+            <div class="tap-toast" id="tapToast" aria-live="polite"></div>
+
+            <!-- Print POD Trim & Gutter Guide Overlay -->
+            <div class="pod-overlay" id="podOverlay" aria-hidden="true">
+              <div class="pod-trim-box">
+                <div class="pod-gutter"></div>
+                <span class="pod-corner tl">8.5" × 8.5" Trim (+0.125" bleed)</span>
+                <span class="pod-corner br" id="podRtlStatus">RTL Safe</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Trilingual Read-Along Text Strip (1.5" negative space band per character bible) -->
+          <div class="story-text-band" id="storyTextBand">
+            <div class="read-along-words" id="readAlongWords"></div>
+            <div class="audio-controls">
+              <button class="btn-play" id="playReadAlongBtn">
+                <span class="play-icon" id="playIcon">▶</span>
+                <span data-i18n="readAlong">Écouter & Suivre</span>
+              </button>
+              <span class="rtl-mirror-pill" id="rtlMirrorIndicator"></span>
+            </div>
+          </div>
+        </div>
+
+        <button class="nav-circle next-btn" id="nextSpreadBtn" aria-label="Next spread">›</button>
+      </div>
+
+      <!-- Spread Progress Dots -->
+      <div class="spread-dots" id="spreadDots" role="tablist" aria-label="Spreads"></div>
+    </section>
+
+    <!-- CAST & CHARACTER BIBLE VIEW -->
+    <section id="castView" class="view">
+      <div class="section-header">
+        <h2 data-i18n="castHeading">La Bande de Rémi à Paris</h2>
+        <span class="section-meta" data-i18n="castSub">Design bilatéral symétrique (Miroir RTL) • Touche un ami !</span>
+      </div>
+      <div id="castGrid" class="cast-grid"></div>
+
+      <div class="section-header sheets-header">
+        <h3 data-i18n="sheetsHeading">Planches & Feuilles de Modèle</h3>
+        <span class="section-meta">300 DPI • Palette Maîtresse Verrouillée</span>
+      </div>
+      <div id="sheetsGrid" class="sheets-grid"></div>
+    </section>
+  </main>
+
+  <!-- PARENTAL GATE STUDIO DRAWER -->
+  <div class="modal-backdrop" id="studioModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="studioModalTitle">
+      <div class="modal-header">
+        <h3 id="studioModalTitle" data-i18n="studioTitle">Espace Parents & Édition</h3>
+        <button class="close-modal-btn" id="closeStudioBtn" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body" id="studioModalBody"></div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

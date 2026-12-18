@@ -1,0 +1,67 @@
+name: Validate & Deploy Preview to Cloud Run
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+env:
+  SERVICE_NAME: remi-paris-adventures
+  REGION: us-east1
+
+jobs:
+  validate:
+    name: Validate Story Manifests & App
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install dependencies
+        run: npm ci || npm install
+
+      - name: Check server & client syntax
+        run: |
+          node --check server.js
+          node --check public/app.js
+
+      - name: Validate trilingual story manifests (FR / EN / AR RTL Tashkeel)
+        run: npm run validate
+
+  deploy:
+    name: Deploy to Google Cloud Run
+    needs: validate
+    if: github.ref == 'refs/heads/main' && vars.GCP_PROJECT_ID != '' && vars.GCP_WIF_PROVIDER != '' && vars.GCP_SERVICE_ACCOUNT != ''
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Authenticate to Google Cloud (Workload Identity Federation)
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: ${{ vars.GCP_SERVICE_ACCOUNT }}
+
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@v2
+
+      - name: Deploy to Cloud Run
+        run: |
+          gcloud run deploy "${SERVICE_NAME}" \
+            --source=. \
+            --region="${REGION}" \
+            --project="${{ vars.GCP_PROJECT_ID }}" \
+            --allow-unauthenticated \
+            --quiet

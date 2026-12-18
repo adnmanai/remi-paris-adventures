@@ -1,0 +1,1933 @@
+{
+  "schema_version": "1.0.0",
+  "series_id": "remi_paris_adventures_0_3",
+  "story_id": "story_03",
+  "age_range": "0-3",
+  "trim_size_inches": {
+    "width": 8.5,
+    "height": 8.5,
+    "bleed": 0.125
+  },
+  "pod_page_count": 24,
+  "default_language": "fr",
+  "supported_languages": [
+    {
+      "code": "fr",
+      "direction": "ltr",
+      "font_family": "Fredoka",
+      "isbn_print": "978-2-902456-12-8",
+      "title": "Le Pique-Nique Farfelu de Bao"
+    },
+    {
+      "code": "en",
+      "direction": "ltr",
+      "font_family": "Fredoka",
+      "isbn_print": "978-2-902456-13-5",
+      "title": "Bao's Silly Picnic"
+    },
+    {
+      "code": "ar",
+      "direction": "rtl",
+      "vocalized_tashkeel": true,
+      "font_family": "Readex Pro",
+      "isbn_print": "978-2-902456-14-2",
+      "title": "نُزْهَةُ بَاوْ الْمُضْحِكَةُ"
+    }
+  ],
+  "spreads": [
+    {
+      "spread_number": 1,
+      "pod_pages_ltr": [
+        2,
+        3
+      ],
+      "pod_pages_rtl": [
+        23,
+        22
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "All 6 friends walking into Parc Monceau flip cleanly right-to-left.",
+      "layers": {
+        "background": "assets/story_03/spread_01/bg_layer.png",
+        "character": {
+          "file": "assets/story_03/spread_01/hero_pose.png",
+          "anchor": {
+            "x": 0.35,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "tail_wag_bounce",
+            "sfx": "assets/sfx/friends_laugh.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_checkered_blanket",
+          "file": "assets/story_03/spread_01/prop.png",
+          "anchor": {
+            "x": 0.72,
+            "y": 0.72
+          },
+          "tap_interaction": {
+            "animation": "unfold_bounce",
+            "sfx": "assets/sfx/cloth_flutter.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Au Parc Monceau, toute la bande arrive pour le pique-nique !",
+          "audio_file": "assets/story_03/audio/fr/spread_01.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Au",
+              "start": 0,
+              "end": 280
+            },
+            {
+              "word": "Parc",
+              "start": 340,
+              "end": 750
+            },
+            {
+              "word": "Monceau,",
+              "start": 810,
+              "end": 1480
+            },
+            {
+              "word": "toute",
+              "start": 1540,
+              "end": 2015
+            },
+            {
+              "word": "la",
+              "start": 2075,
+              "end": 2355
+            },
+            {
+              "word": "bande",
+              "start": 2415,
+              "end": 2890
+            },
+            {
+              "word": "arrive",
+              "start": 2950,
+              "end": 3490
+            },
+            {
+              "word": "pour",
+              "start": 3550,
+              "end": 3960
+            },
+            {
+              "word": "le",
+              "start": 4020,
+              "end": 4300
+            },
+            {
+              "word": "pique-nique",
+              "start": 4360,
+              "end": 5110
+            },
+            {
+              "word": "!",
+              "start": 5170,
+              "end": 5420
+            }
+          ]
+        },
+        "en": {
+          "text": "At Parc Monceau, all the friends arrive for the picnic!",
+          "audio_file": "assets/story_03/audio/en/spread_01.mp3",
+          "word_timings_ms": [
+            {
+              "word": "At",
+              "start": 0,
+              "end": 280
+            },
+            {
+              "word": "Parc",
+              "start": 340,
+              "end": 750
+            },
+            {
+              "word": "Monceau,",
+              "start": 810,
+              "end": 1480
+            },
+            {
+              "word": "all",
+              "start": 1540,
+              "end": 1885
+            },
+            {
+              "word": "the",
+              "start": 1945,
+              "end": 2290
+            },
+            {
+              "word": "friends",
+              "start": 2350,
+              "end": 2955
+            },
+            {
+              "word": "arrive",
+              "start": 3015,
+              "end": 3555
+            },
+            {
+              "word": "for",
+              "start": 3615,
+              "end": 3960
+            },
+            {
+              "word": "the",
+              "start": 4020,
+              "end": 4365
+            },
+            {
+              "word": "picnic!",
+              "start": 4425,
+              "end": 5030
+            }
+          ]
+        },
+        "ar": {
+          "text": "فِي حَدِيقَةِ مُونْسُو، وَصَلَ جَمِيعُ الْأَصْدِقَاءِ لِلنُّزْهَةِ!",
+          "audio_file": "assets/story_03/audio/ar/spread_01.mp3",
+          "word_timings_ms": [
+            {
+              "word": "فِي",
+              "start": 0,
+              "end": 345
+            },
+            {
+              "word": "حَدِيقَةِ",
+              "start": 405,
+              "end": 1140
+            },
+            {
+              "word": "مُونْسُو،",
+              "start": 1200,
+              "end": 1935
+            },
+            {
+              "word": "وَصَلَ",
+              "start": 1995,
+              "end": 2535
+            },
+            {
+              "word": "جَمِيعُ",
+              "start": 2595,
+              "end": 3200
+            },
+            {
+              "word": "الْأَصْدِقَاءِ",
+              "start": 3260,
+              "end": 4010
+            },
+            {
+              "word": "لِلنُّزْهَةِ!",
+              "start": 4070,
+              "end": 4820
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 2,
+      "pod_pages_ltr": [
+        4,
+        5
+      ],
+      "pod_pages_rtl": [
+        21,
+        20
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Bao and Rémi peeking into wicker basket flip cleanly.",
+      "layers": {
+        "background": "assets/story_03/spread_02/bg_layer.png",
+        "character": {
+          "file": "assets/story_03/spread_02/hero_pose.png",
+          "anchor": {
+            "x": 0.35,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "roly_poly_roll",
+            "sfx": "assets/sfx/bao_munch.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_picnic_basket",
+          "file": "assets/story_03/spread_02/prop.png",
+          "anchor": {
+            "x": 0.72,
+            "y": 0.72
+          },
+          "tap_interaction": {
+            "animation": "lid_peek",
+            "sfx": "assets/sfx/basket_creak.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Coucou ! Que caches-tu dans ton panier, Bao ?",
+          "audio_file": "assets/story_03/audio/fr/spread_02.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Coucou",
+              "start": 0,
+              "end": 540
+            },
+            {
+              "word": "!",
+              "start": 600,
+              "end": 850
+            },
+            {
+              "word": "Que",
+              "start": 910,
+              "end": 1255
+            },
+            {
+              "word": "caches-tu",
+              "start": 1315,
+              "end": 2050
+            },
+            {
+              "word": "dans",
+              "start": 2110,
+              "end": 2520
+            },
+            {
+              "word": "ton",
+              "start": 2580,
+              "end": 2925
+            },
+            {
+              "word": "panier,",
+              "start": 2985,
+              "end": 3590
+            },
+            {
+              "word": "Bao",
+              "start": 3650,
+              "end": 3995
+            },
+            {
+              "word": "?",
+              "start": 4055,
+              "end": 4305
+            }
+          ]
+        },
+        "en": {
+          "text": "Peekaboo! What is hiding in your basket, Bao?",
+          "audio_file": "assets/story_03/audio/en/spread_02.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Peekaboo!",
+              "start": 0,
+              "end": 735
+            },
+            {
+              "word": "What",
+              "start": 795,
+              "end": 1205
+            },
+            {
+              "word": "is",
+              "start": 1265,
+              "end": 1545
+            },
+            {
+              "word": "hiding",
+              "start": 1605,
+              "end": 2145
+            },
+            {
+              "word": "in",
+              "start": 2205,
+              "end": 2485
+            },
+            {
+              "word": "your",
+              "start": 2545,
+              "end": 2955
+            },
+            {
+              "word": "basket,",
+              "start": 3015,
+              "end": 3620
+            },
+            {
+              "word": "Bao?",
+              "start": 3680,
+              "end": 4090
+            }
+          ]
+        },
+        "ar": {
+          "text": "كُوكُو! مَاذَا تُخَبِّئُ فِي سَلَّتِكَ يَا بَاوْ؟",
+          "audio_file": "assets/story_03/audio/ar/spread_02.mp3",
+          "word_timings_ms": [
+            {
+              "word": "كُوكُو!",
+              "start": 0,
+              "end": 605
+            },
+            {
+              "word": "مَاذَا",
+              "start": 665,
+              "end": 1205
+            },
+            {
+              "word": "تُخَبِّئُ",
+              "start": 1265,
+              "end": 2000
+            },
+            {
+              "word": "فِي",
+              "start": 2060,
+              "end": 2405
+            },
+            {
+              "word": "سَلَّتِكَ",
+              "start": 2465,
+              "end": 3200
+            },
+            {
+              "word": "يَا",
+              "start": 3260,
+              "end": 3605
+            },
+            {
+              "word": "بَاوْ؟",
+              "start": 3665,
+              "end": 4205
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 3,
+      "pod_pages_ltr": [
+        6,
+        7
+      ],
+      "pod_pages_rtl": [
+        19,
+        18
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Coco laughing and striped sock mirror cleanly.",
+      "layers": {
+        "background": "assets/story_03/spread_03/bg_layer.png",
+        "character": {
+          "file": "assets/story_03/spread_03/hero_pose.png",
+          "anchor": {
+            "x": 0.35,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "chomp_smile",
+            "sfx": "assets/sfx/coco_splash.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_striped_sock",
+          "file": "assets/story_03/spread_03/prop.png",
+          "anchor": {
+            "x": 0.72,
+            "y": 0.72
+          },
+          "tap_interaction": {
+            "animation": "spring_pop",
+            "sfx": "assets/sfx/boing_soft.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Oups ! Une chaussette de Coco !",
+          "audio_file": "assets/story_03/audio/fr/spread_03.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Oups",
+              "start": 0,
+              "end": 410
+            },
+            {
+              "word": "!",
+              "start": 470,
+              "end": 720
+            },
+            {
+              "word": "Une",
+              "start": 780,
+              "end": 1125
+            },
+            {
+              "word": "chaussette",
+              "start": 1185,
+              "end": 1935
+            },
+            {
+              "word": "de",
+              "start": 1995,
+              "end": 2275
+            },
+            {
+              "word": "Coco",
+              "start": 2335,
+              "end": 2745
+            },
+            {
+              "word": "!",
+              "start": 2805,
+              "end": 3055
+            }
+          ]
+        },
+        "en": {
+          "text": "Oops! One of Coco's socks!",
+          "audio_file": "assets/story_03/audio/en/spread_03.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Oops!",
+              "start": 0,
+              "end": 475
+            },
+            {
+              "word": "One",
+              "start": 535,
+              "end": 880
+            },
+            {
+              "word": "of",
+              "start": 940,
+              "end": 1220
+            },
+            {
+              "word": "Coco's",
+              "start": 1280,
+              "end": 1820
+            },
+            {
+              "word": "socks!",
+              "start": 1880,
+              "end": 2420
+            }
+          ]
+        },
+        "ar": {
+          "text": "أُوبْس! جَوْرَبُ كُوكُو!",
+          "audio_file": "assets/story_03/audio/ar/spread_03.mp3",
+          "word_timings_ms": [
+            {
+              "word": "أُوبْس!",
+              "start": 0,
+              "end": 605
+            },
+            {
+              "word": "جَوْرَبُ",
+              "start": 665,
+              "end": 1335
+            },
+            {
+              "word": "كُوكُو!",
+              "start": 1395,
+              "end": 2000
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 4,
+      "pod_pages_ltr": [
+        8,
+        9
+      ],
+      "pod_pages_rtl": [
+        17,
+        16
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Hippo-Bop touching head and round beret flip cleanly.",
+      "layers": {
+        "background": "assets/story_03/spread_04/bg_layer.png",
+        "character": {
+          "file": "assets/story_03/spread_04/hero_pose.png",
+          "anchor": {
+            "x": 0.35,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "belly_bounce",
+            "sfx": "assets/sfx/hippo_snore_bubble.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_hippo_beret",
+          "file": "assets/story_03/spread_04/prop.png",
+          "anchor": {
+            "x": 0.72,
+            "y": 0.72
+          },
+          "tap_interaction": {
+            "animation": "spin_land",
+            "sfx": "assets/sfx/soft_whoosh.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Coucou ! Le béret rond d'Hippo-Bop !",
+          "audio_file": "assets/story_03/audio/fr/spread_04.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Coucou",
+              "start": 0,
+              "end": 540
+            },
+            {
+              "word": "!",
+              "start": 600,
+              "end": 850
+            },
+            {
+              "word": "Le",
+              "start": 910,
+              "end": 1190
+            },
+            {
+              "word": "béret",
+              "start": 1250,
+              "end": 1725
+            },
+            {
+              "word": "rond",
+              "start": 1785,
+              "end": 2195
+            },
+            {
+              "word": "d'Hippo-Bop",
+              "start": 2255,
+              "end": 3005
+            },
+            {
+              "word": "!",
+              "start": 3065,
+              "end": 3315
+            }
+          ]
+        },
+        "en": {
+          "text": "Peekaboo! Hippo-Bop's round beret!",
+          "audio_file": "assets/story_03/audio/en/spread_04.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Peekaboo!",
+              "start": 0,
+              "end": 735
+            },
+            {
+              "word": "Hippo-Bop's",
+              "start": 795,
+              "end": 1545
+            },
+            {
+              "word": "round",
+              "start": 1605,
+              "end": 2080
+            },
+            {
+              "word": "beret!",
+              "start": 2140,
+              "end": 2680
+            }
+          ]
+        },
+        "ar": {
+          "text": "كُوكُو! قُبَّعَةُ هِيبُو بُوبْ الْمُسْتَدِيرَةُ!",
+          "audio_file": "assets/story_03/audio/ar/spread_04.mp3",
+          "word_timings_ms": [
+            {
+              "word": "كُوكُو!",
+              "start": 0,
+              "end": 605
+            },
+            {
+              "word": "قُبَّعَةُ",
+              "start": 665,
+              "end": 1400
+            },
+            {
+              "word": "هِيبُو",
+              "start": 1460,
+              "end": 2000
+            },
+            {
+              "word": "بُوبْ",
+              "start": 2060,
+              "end": 2535
+            },
+            {
+              "word": "الْمُسْتَدِيرَةُ!",
+              "start": 2595,
+              "end": 3345
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 5,
+      "pod_pages_ltr": [
+        10,
+        11
+      ],
+      "pod_pages_rtl": [
+        15,
+        14
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Pipo perched above and shiny feather diagonal mirrors cleanly.",
+      "layers": {
+        "background": "assets/story_03/spread_05/bg_layer.png",
+        "character": {
+          "file": "assets/story_03/spread_05/hero_pose.png",
+          "anchor": {
+            "x": 0.35,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "wing_flutter",
+            "sfx": "assets/sfx/pipo_chirp.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_shiny_feather",
+          "file": "assets/story_03/spread_05/prop.png",
+          "anchor": {
+            "x": 0.72,
+            "y": 0.72
+          },
+          "tap_interaction": {
+            "animation": "tickle_sway",
+            "sfx": "assets/sfx/giggle_tickle.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Chatouille ! Une plume brillante de Pipo !",
+          "audio_file": "assets/story_03/audio/fr/spread_05.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Chatouille",
+              "start": 0,
+              "end": 750
+            },
+            {
+              "word": "!",
+              "start": 810,
+              "end": 1060
+            },
+            {
+              "word": "Une",
+              "start": 1120,
+              "end": 1465
+            },
+            {
+              "word": "plume",
+              "start": 1525,
+              "end": 2000
+            },
+            {
+              "word": "brillante",
+              "start": 2060,
+              "end": 2795
+            },
+            {
+              "word": "de",
+              "start": 2855,
+              "end": 3135
+            },
+            {
+              "word": "Pipo",
+              "start": 3195,
+              "end": 3605
+            },
+            {
+              "word": "!",
+              "start": 3665,
+              "end": 3915
+            }
+          ]
+        },
+        "en": {
+          "text": "Tickle! A shiny feather from Pipo!",
+          "audio_file": "assets/story_03/audio/en/spread_05.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Tickle!",
+              "start": 0,
+              "end": 605
+            },
+            {
+              "word": "A",
+              "start": 665,
+              "end": 915
+            },
+            {
+              "word": "shiny",
+              "start": 975,
+              "end": 1450
+            },
+            {
+              "word": "feather",
+              "start": 1510,
+              "end": 2115
+            },
+            {
+              "word": "from",
+              "start": 2175,
+              "end": 2585
+            },
+            {
+              "word": "Pipo!",
+              "start": 2645,
+              "end": 3120
+            }
+          ]
+        },
+        "ar": {
+          "text": "دَغْدَغَةٌ! رِيشَةٌ لَامِعَةٌ مِنْ بِيبُو!",
+          "audio_file": "assets/story_03/audio/ar/spread_05.mp3",
+          "word_timings_ms": [
+            {
+              "word": "دَغْدَغَةٌ!",
+              "start": 0,
+              "end": 750
+            },
+            {
+              "word": "رِيشَةٌ",
+              "start": 810,
+              "end": 1415
+            },
+            {
+              "word": "لَامِعَةٌ",
+              "start": 1475,
+              "end": 2210
+            },
+            {
+              "word": "مِنْ",
+              "start": 2270,
+              "end": 2680
+            },
+            {
+              "word": "بِيبُو!",
+              "start": 2740,
+              "end": 3345
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 6,
+      "pod_pages_ltr": [
+        12,
+        13
+      ],
+      "pod_pages_rtl": [
+        13,
+        12
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Center spread; Gaston on basket and Rémi sniffing grass flip cleanly.",
+      "layers": {
+        "background": "assets/story_03/spread_06/bg_layer.png",
+        "character": {
+          "file": "assets/story_03/spread_06/hero_pose.png",
+          "anchor": {
+            "x": 0.35,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "head_bob",
+            "sfx": "assets/sfx/gaston_coo.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_grass_leaves",
+          "file": "assets/story_03/spread_06/prop.png",
+          "anchor": {
+            "x": 0.72,
+            "y": 0.72
+          },
+          "tap_interaction": {
+            "animation": "rustle_peek",
+            "sfx": "assets/sfx/leaves_rustle.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Roucoucou ! Gaston cherche aussi les fraises !",
+          "audio_file": "assets/story_03/audio/fr/spread_06.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Roucoucou",
+              "start": 0,
+              "end": 735
+            },
+            {
+              "word": "!",
+              "start": 795,
+              "end": 1045
+            },
+            {
+              "word": "Gaston",
+              "start": 1105,
+              "end": 1645
+            },
+            {
+              "word": "cherche",
+              "start": 1705,
+              "end": 2310
+            },
+            {
+              "word": "aussi",
+              "start": 2370,
+              "end": 2845
+            },
+            {
+              "word": "les",
+              "start": 2905,
+              "end": 3250
+            },
+            {
+              "word": "fraises",
+              "start": 3310,
+              "end": 3915
+            },
+            {
+              "word": "!",
+              "start": 3975,
+              "end": 4225
+            }
+          ]
+        },
+        "en": {
+          "text": "Coo-coo! Gaston is looking for the strawberries too!",
+          "audio_file": "assets/story_03/audio/en/spread_06.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Coo-coo!",
+              "start": 0,
+              "end": 670
+            },
+            {
+              "word": "Gaston",
+              "start": 730,
+              "end": 1270
+            },
+            {
+              "word": "is",
+              "start": 1330,
+              "end": 1610
+            },
+            {
+              "word": "looking",
+              "start": 1670,
+              "end": 2275
+            },
+            {
+              "word": "for",
+              "start": 2335,
+              "end": 2680
+            },
+            {
+              "word": "the",
+              "start": 2740,
+              "end": 3085
+            },
+            {
+              "word": "strawberries",
+              "start": 3145,
+              "end": 3895
+            },
+            {
+              "word": "too!",
+              "start": 3955,
+              "end": 4365
+            }
+          ]
+        },
+        "ar": {
+          "text": "بَقْ-بَقْ! غَاسْتُونُ يَبْحَثُ عَنِ الْفَرَاوِلَةِ أَيْضًا!",
+          "audio_file": "assets/story_03/audio/ar/spread_06.mp3",
+          "word_timings_ms": [
+            {
+              "word": "بَقْ-بَقْ!",
+              "start": 0,
+              "end": 750
+            },
+            {
+              "word": "غَاسْتُونُ",
+              "start": 810,
+              "end": 1560
+            },
+            {
+              "word": "يَبْحَثُ",
+              "start": 1620,
+              "end": 2290
+            },
+            {
+              "word": "عَنِ",
+              "start": 2350,
+              "end": 2760
+            },
+            {
+              "word": "الْفَرَاوِلَةِ",
+              "start": 2820,
+              "end": 3570
+            },
+            {
+              "word": "أَيْضًا!",
+              "start": 3630,
+              "end": 4300
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 7,
+      "pod_pages_ltr": [
+        14,
+        15
+      ],
+      "pod_pages_rtl": [
+        11,
+        10
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Rémi discovering strawberry bag under bush flips cleanly.",
+      "layers": {
+        "background": "assets/story_03/spread_07/bg_layer.png",
+        "character": {
+          "file": "assets/story_03/spread_07/hero_pose.png",
+          "anchor": {
+            "x": 0.35,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "tail_wag_bounce",
+            "sfx": "assets/sfx/remi_giggle.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_strawberry_bag",
+          "file": "assets/story_03/spread_07/prop.png",
+          "anchor": {
+            "x": 0.72,
+            "y": 0.72
+          },
+          "tap_interaction": {
+            "animation": "glow_bounce",
+            "sfx": "assets/sfx/sparkle_chime.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Snif-snif ! Rémi trouve le sac des fraises rouges !",
+          "audio_file": "assets/story_03/audio/fr/spread_07.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Snif-snif",
+              "start": 0,
+              "end": 735
+            },
+            {
+              "word": "!",
+              "start": 795,
+              "end": 1045
+            },
+            {
+              "word": "Rémi",
+              "start": 1105,
+              "end": 1515
+            },
+            {
+              "word": "trouve",
+              "start": 1575,
+              "end": 2115
+            },
+            {
+              "word": "le",
+              "start": 2175,
+              "end": 2455
+            },
+            {
+              "word": "sac",
+              "start": 2515,
+              "end": 2860
+            },
+            {
+              "word": "des",
+              "start": 2920,
+              "end": 3265
+            },
+            {
+              "word": "fraises",
+              "start": 3325,
+              "end": 3930
+            },
+            {
+              "word": "rouges",
+              "start": 3990,
+              "end": 4530
+            },
+            {
+              "word": "!",
+              "start": 4590,
+              "end": 4840
+            }
+          ]
+        },
+        "en": {
+          "text": "Sniff-sniff! Rémi finds the bag of red strawberries!",
+          "audio_file": "assets/story_03/audio/en/spread_07.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Sniff-sniff!",
+              "start": 0,
+              "end": 750
+            },
+            {
+              "word": "Rémi",
+              "start": 810,
+              "end": 1220
+            },
+            {
+              "word": "finds",
+              "start": 1280,
+              "end": 1755
+            },
+            {
+              "word": "the",
+              "start": 1815,
+              "end": 2160
+            },
+            {
+              "word": "bag",
+              "start": 2220,
+              "end": 2565
+            },
+            {
+              "word": "of",
+              "start": 2625,
+              "end": 2905
+            },
+            {
+              "word": "red",
+              "start": 2965,
+              "end": 3310
+            },
+            {
+              "word": "strawberries!",
+              "start": 3370,
+              "end": 4120
+            }
+          ]
+        },
+        "ar": {
+          "text": "شَمَّ-شَمَّ! رِيمِي يَجِدُ كِيسَ الْفَرَاوِلَةِ الْحَمْرَاءِ!",
+          "audio_file": "assets/story_03/audio/ar/spread_07.mp3",
+          "word_timings_ms": [
+            {
+              "word": "شَمَّ-شَمَّ!",
+              "start": 0,
+              "end": 750
+            },
+            {
+              "word": "رِيمِي",
+              "start": 810,
+              "end": 1350
+            },
+            {
+              "word": "يَجِدُ",
+              "start": 1410,
+              "end": 1950
+            },
+            {
+              "word": "كِيسَ",
+              "start": 2010,
+              "end": 2485
+            },
+            {
+              "word": "الْفَرَاوِلَةِ",
+              "start": 2545,
+              "end": 3295
+            },
+            {
+              "word": "الْحَمْرَاءِ!",
+              "start": 3355,
+              "end": 4105
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 8,
+      "pod_pages_ltr": [
+        16,
+        17
+      ],
+      "pod_pages_rtl": [
+        9,
+        8
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "All friends tasting strawberries mirrors cleanly.",
+      "layers": {
+        "background": "assets/story_03/spread_08/bg_layer.png",
+        "character": {
+          "file": "assets/story_03/spread_08/hero_pose.png",
+          "anchor": {
+            "x": 0.35,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "roly_poly_roll",
+            "sfx": "assets/sfx/bao_munch.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_strawberry_bowl",
+          "file": "assets/story_03/spread_08/prop.png",
+          "anchor": {
+            "x": 0.72,
+            "y": 0.72
+          },
+          "tap_interaction": {
+            "animation": "pop_spin",
+            "sfx": "assets/sfx/yummy_chime.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Youpi ! Tout le monde goûte les fraises sucrées !",
+          "audio_file": "assets/story_03/audio/fr/spread_08.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Youpi",
+              "start": 0,
+              "end": 475
+            },
+            {
+              "word": "!",
+              "start": 535,
+              "end": 785
+            },
+            {
+              "word": "Tout",
+              "start": 845,
+              "end": 1255
+            },
+            {
+              "word": "le",
+              "start": 1315,
+              "end": 1595
+            },
+            {
+              "word": "monde",
+              "start": 1655,
+              "end": 2130
+            },
+            {
+              "word": "goûte",
+              "start": 2190,
+              "end": 2665
+            },
+            {
+              "word": "les",
+              "start": 2725,
+              "end": 3070
+            },
+            {
+              "word": "fraises",
+              "start": 3130,
+              "end": 3735
+            },
+            {
+              "word": "sucrées",
+              "start": 3795,
+              "end": 4400
+            },
+            {
+              "word": "!",
+              "start": 4460,
+              "end": 4710
+            }
+          ]
+        },
+        "en": {
+          "text": "Hooray! Everyone tastes the sweet strawberries!",
+          "audio_file": "assets/story_03/audio/en/spread_08.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Hooray!",
+              "start": 0,
+              "end": 605
+            },
+            {
+              "word": "Everyone",
+              "start": 665,
+              "end": 1335
+            },
+            {
+              "word": "tastes",
+              "start": 1395,
+              "end": 1935
+            },
+            {
+              "word": "the",
+              "start": 1995,
+              "end": 2340
+            },
+            {
+              "word": "sweet",
+              "start": 2400,
+              "end": 2875
+            },
+            {
+              "word": "strawberries!",
+              "start": 2935,
+              "end": 3685
+            }
+          ]
+        },
+        "ar": {
+          "text": "يَا فَرْحَتِي! الْجَمِيعُ يَتَذَوَّقُ الْفَرَاوِلَةَ الْحُلْوَةَ!",
+          "audio_file": "assets/story_03/audio/ar/spread_08.mp3",
+          "word_timings_ms": [
+            {
+              "word": "يَا",
+              "start": 0,
+              "end": 345
+            },
+            {
+              "word": "فَرْحَتِي!",
+              "start": 405,
+              "end": 1155
+            },
+            {
+              "word": "الْجَمِيعُ",
+              "start": 1215,
+              "end": 1965
+            },
+            {
+              "word": "يَتَذَوَّقُ",
+              "start": 2025,
+              "end": 2775
+            },
+            {
+              "word": "الْفَرَاوِلَةَ",
+              "start": 2835,
+              "end": 3585
+            },
+            {
+              "word": "الْحُلْوَةَ!",
+              "start": 3645,
+              "end": 4395
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 9,
+      "pod_pages_ltr": [
+        18,
+        19
+      ],
+      "pod_pages_rtl": [
+        7,
+        6
+      ],
+      "rtl_mirror_safe": false,
+      "rtl_notes": "Balanced centered group dance on blanket; no flip required.",
+      "layers": {
+        "background": "assets/story_03/spread_09/bg_layer.png",
+        "character": {
+          "file": "assets/story_03/spread_09/hero_pose.png",
+          "anchor": {
+            "x": 0.35,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "group_dance_hop",
+            "sfx": "assets/sfx/joyful_melody.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_flower_petals",
+          "file": "assets/story_03/spread_09/prop.png",
+          "anchor": {
+            "x": 0.72,
+            "y": 0.72
+          },
+          "tap_interaction": {
+            "animation": "confetti_swirl",
+            "sfx": "assets/sfx/friends_laugh.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Hop-hop ! On danse ensemble sur la couverture !",
+          "audio_file": "assets/story_03/audio/fr/spread_09.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Hop-hop",
+              "start": 0,
+              "end": 605
+            },
+            {
+              "word": "!",
+              "start": 665,
+              "end": 915
+            },
+            {
+              "word": "On",
+              "start": 975,
+              "end": 1255
+            },
+            {
+              "word": "danse",
+              "start": 1315,
+              "end": 1790
+            },
+            {
+              "word": "ensemble",
+              "start": 1850,
+              "end": 2520
+            },
+            {
+              "word": "sur",
+              "start": 2580,
+              "end": 2925
+            },
+            {
+              "word": "la",
+              "start": 2985,
+              "end": 3265
+            },
+            {
+              "word": "couverture",
+              "start": 3325,
+              "end": 4075
+            },
+            {
+              "word": "!",
+              "start": 4135,
+              "end": 4385
+            }
+          ]
+        },
+        "en": {
+          "text": "Hop-hop! We dance together on the blanket!",
+          "audio_file": "assets/story_03/audio/en/spread_09.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Hop-hop!",
+              "start": 0,
+              "end": 670
+            },
+            {
+              "word": "We",
+              "start": 730,
+              "end": 1010
+            },
+            {
+              "word": "dance",
+              "start": 1070,
+              "end": 1545
+            },
+            {
+              "word": "together",
+              "start": 1605,
+              "end": 2275
+            },
+            {
+              "word": "on",
+              "start": 2335,
+              "end": 2615
+            },
+            {
+              "word": "the",
+              "start": 2675,
+              "end": 3020
+            },
+            {
+              "word": "blanket!",
+              "start": 3080,
+              "end": 3750
+            }
+          ]
+        },
+        "ar": {
+          "text": "هُوب-هُوب! نَرْقُصُ مَعًا عَلَى الْبِسَاطِ!",
+          "audio_file": "assets/story_03/audio/ar/spread_09.mp3",
+          "word_timings_ms": [
+            {
+              "word": "هُوب-هُوب!",
+              "start": 0,
+              "end": 750
+            },
+            {
+              "word": "نَرْقُصُ",
+              "start": 810,
+              "end": 1480
+            },
+            {
+              "word": "مَعًا",
+              "start": 1540,
+              "end": 2015
+            },
+            {
+              "word": "عَلَى",
+              "start": 2075,
+              "end": 2550
+            },
+            {
+              "word": "الْبِسَاطِ!",
+              "start": 2610,
+              "end": 3360
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 10,
+      "pod_pages_ltr": [
+        20,
+        21
+      ],
+      "pod_pages_rtl": [
+        5,
+        4
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Parisian sunset huddle and stars flip cleanly.",
+      "layers": {
+        "background": "assets/story_03/spread_10/bg_layer.png",
+        "character": {
+          "file": "assets/story_03/spread_10/hero_pose.png",
+          "anchor": {
+            "x": 0.35,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "gentle_wave",
+            "sfx": "assets/sfx/lullaby_chime.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_evening_stars",
+          "file": "assets/story_03/spread_10/prop.png",
+          "anchor": {
+            "x": 0.72,
+            "y": 0.72
+          },
+          "tap_interaction": {
+            "animation": "twinkle_glow",
+            "sfx": "assets/sfx/twinkle_soft.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Merci les amis... À bientôt pour une nouvelle aventure !",
+          "audio_file": "assets/story_03/audio/fr/spread_10.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Merci",
+              "start": 0,
+              "end": 475
+            },
+            {
+              "word": "les",
+              "start": 535,
+              "end": 880
+            },
+            {
+              "word": "amis...",
+              "start": 940,
+              "end": 1545
+            },
+            {
+              "word": "À",
+              "start": 1605,
+              "end": 1855
+            },
+            {
+              "word": "bientôt",
+              "start": 1915,
+              "end": 2520
+            },
+            {
+              "word": "pour",
+              "start": 2580,
+              "end": 2990
+            },
+            {
+              "word": "une",
+              "start": 3050,
+              "end": 3395
+            },
+            {
+              "word": "nouvelle",
+              "start": 3455,
+              "end": 4125
+            },
+            {
+              "word": "aventure",
+              "start": 4185,
+              "end": 4855
+            },
+            {
+              "word": "!",
+              "start": 4915,
+              "end": 5165
+            }
+          ]
+        },
+        "en": {
+          "text": "Thank you, friends... See you soon for a new adventure!",
+          "audio_file": "assets/story_03/audio/en/spread_10.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Thank",
+              "start": 0,
+              "end": 475
+            },
+            {
+              "word": "you,",
+              "start": 535,
+              "end": 945
+            },
+            {
+              "word": "friends...",
+              "start": 1005,
+              "end": 1755
+            },
+            {
+              "word": "See",
+              "start": 1815,
+              "end": 2160
+            },
+            {
+              "word": "you",
+              "start": 2220,
+              "end": 2565
+            },
+            {
+              "word": "soon",
+              "start": 2625,
+              "end": 3035
+            },
+            {
+              "word": "for",
+              "start": 3095,
+              "end": 3440
+            },
+            {
+              "word": "a",
+              "start": 3500,
+              "end": 3750
+            },
+            {
+              "word": "new",
+              "start": 3810,
+              "end": 4155
+            },
+            {
+              "word": "adventure!",
+              "start": 4215,
+              "end": 4965
+            }
+          ]
+        },
+        "ar": {
+          "text": "شُكْرًا يَا أَصْدِقَائِي... إِلَى اللِّقَاءِ فِي مُغَامَرَةٍ جَدِيدَةٍ!",
+          "audio_file": "assets/story_03/audio/ar/spread_10.mp3",
+          "word_timings_ms": [
+            {
+              "word": "شُكْرًا",
+              "start": 0,
+              "end": 605
+            },
+            {
+              "word": "يَا",
+              "start": 665,
+              "end": 1010
+            },
+            {
+              "word": "أَصْدِقَائِي...",
+              "start": 1070,
+              "end": 1820
+            },
+            {
+              "word": "إِلَى",
+              "start": 1880,
+              "end": 2355
+            },
+            {
+              "word": "اللِّقَاءِ",
+              "start": 2415,
+              "end": 3165
+            },
+            {
+              "word": "فِي",
+              "start": 3225,
+              "end": 3570
+            },
+            {
+              "word": "مُغَامَرَةٍ",
+              "start": 3630,
+              "end": 4380
+            },
+            {
+              "word": "جَدِيدَةٍ!",
+              "start": 4440,
+              "end": 5190
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 11,
+      "pod_pages_ltr": [
+        22,
+        23
+      ],
+      "pod_pages_rtl": [
+        3,
+        2
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "2x2 Look-and-Find quadrant order reverses right-to-left for Arabic.",
+      "layers": {
+        "background": "assets/story_03/spread_11/bg_layer.png",
+        "character": {
+          "file": "assets/story_03/spread_11/hero_pose.png",
+          "anchor": {
+            "x": 0.35,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "roly_poly_roll",
+            "sfx": "assets/sfx/bao_munch.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_recap_grid_03",
+          "file": "assets/story_03/spread_11/prop.png",
+          "anchor": {
+            "x": 0.72,
+            "y": 0.72
+          },
+          "tap_interaction": {
+            "animation": "pop_spin",
+            "sfx": "assets/sfx/chime_success.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Cherche et montre : le panier, la fraise, la chaussette, la plume !",
+          "audio_file": "assets/story_03/audio/fr/spread_11.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Cherche",
+              "start": 0,
+              "end": 605
+            },
+            {
+              "word": "et",
+              "start": 665,
+              "end": 945
+            },
+            {
+              "word": "montre",
+              "start": 1005,
+              "end": 1545
+            },
+            {
+              "word": ":",
+              "start": 1605,
+              "end": 1855
+            },
+            {
+              "word": "le",
+              "start": 1915,
+              "end": 2195
+            },
+            {
+              "word": "panier,",
+              "start": 2255,
+              "end": 2860
+            },
+            {
+              "word": "la",
+              "start": 2920,
+              "end": 3200
+            },
+            {
+              "word": "fraise,",
+              "start": 3260,
+              "end": 3865
+            },
+            {
+              "word": "la",
+              "start": 3925,
+              "end": 4205
+            },
+            {
+              "word": "chaussette,",
+              "start": 4265,
+              "end": 5015
+            },
+            {
+              "word": "la",
+              "start": 5075,
+              "end": 5355
+            },
+            {
+              "word": "plume",
+              "start": 5415,
+              "end": 5890
+            },
+            {
+              "word": "!",
+              "start": 5950,
+              "end": 6200
+            }
+          ]
+        },
+        "en": {
+          "text": "Look and find: the basket, the strawberry, the sock, the feather!",
+          "audio_file": "assets/story_03/audio/en/spread_11.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Look",
+              "start": 0,
+              "end": 410
+            },
+            {
+              "word": "and",
+              "start": 470,
+              "end": 815
+            },
+            {
+              "word": "find:",
+              "start": 875,
+              "end": 1350
+            },
+            {
+              "word": "the",
+              "start": 1410,
+              "end": 1755
+            },
+            {
+              "word": "basket,",
+              "start": 1815,
+              "end": 2420
+            },
+            {
+              "word": "the",
+              "start": 2480,
+              "end": 2825
+            },
+            {
+              "word": "strawberry,",
+              "start": 2885,
+              "end": 3635
+            },
+            {
+              "word": "the",
+              "start": 3695,
+              "end": 4040
+            },
+            {
+              "word": "sock,",
+              "start": 4100,
+              "end": 4575
+            },
+            {
+              "word": "the",
+              "start": 4635,
+              "end": 4980
+            },
+            {
+              "word": "feather!",
+              "start": 5040,
+              "end": 5710
+            }
+          ]
+        },
+        "ar": {
+          "text": "ابْحَثْ وَأَشِرْ: السَّلَّةُ، الْفَرَاوِلَةُ، الْجَوْرَبُ، الرِّيشَةُ!",
+          "audio_file": "assets/story_03/audio/ar/spread_11.mp3",
+          "word_timings_ms": [
+            {
+              "word": "ابْحَثْ",
+              "start": 0,
+              "end": 605
+            },
+            {
+              "word": "وَأَشِرْ:",
+              "start": 665,
+              "end": 1400
+            },
+            {
+              "word": "السَّلَّةُ،",
+              "start": 1460,
+              "end": 2210
+            },
+            {
+              "word": "الْفَرَاوِلَةُ،",
+              "start": 2270,
+              "end": 3020
+            },
+            {
+              "word": "الْجَوْرَبُ،",
+              "start": 3080,
+              "end": 3830
+            },
+            {
+              "word": "الرِّيشَةُ!",
+              "start": 3890,
+              "end": 4640
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

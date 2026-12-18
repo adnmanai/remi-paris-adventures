@@ -1,0 +1,17 @@
+node_modules/
+.env
+.env.*
+.DS_Store
+*.log
+
+# Devbox home dotfiles
+.android/
+.bash_logout
+.bashrc
+.cache/
+.config/
+.gemini/
+.gradle/
+.local/
+.npm/
+.profile
