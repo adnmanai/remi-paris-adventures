@@ -1,29 +1,37 @@
 # Les Petites Aventures de Rémi à Paris
 
-Interactive trilingual (**French LTR**, **English LTR**, **Vocalized Arabic RTL with 100% Tashkeel**) Story Reader and Production Hub for ages 0–3.
+Trilingual (FR LTR, EN LTR, vocalized Arabic RTL with Tashkeel) interactive digital picture book for ages 0–3, designed with dedicated **iPad (open-spread book)** and **iPhone (mobile card & dock)** experiences.
 
-## Structure
+## Live Previews
+- **GitHub Pages (auto-updated on every push to `main`):** https://adnmanai.github.io/remi-paris-adventures/
+- **Cloud Run:** https://remi-paris-adventures-4rl2v6ti5a-ey.a.run.app
 
-- `.agent/rules.md` — Locked master hex color palette, trilingual/RTL rules, and Blender `.glb` export specs.
-- `assets/` — High-resolution (300 DPI) character sheets, cast lineup, comic scene sheets, and `character_bible_remi_paris.md`.
-- `stories/` — Full 24-page trilingual scripts (Stories 01–05) and production JSON manifests (`story_01_manifest.json` – `story_03_manifest.json`).
-- `public/` — Interactive Trilingual Story Reader web app (bookshelf, instant FR/EN/AR RTL switcher, horizontal RTL mirroring, word-by-word read-along, interactive hotspots, Spread 11 Look & Find game, Print POD trim guides, 2-second Parental Gate).
-- `scripts/validate-manifests.js` — Automated validator for FR/EN/AR Tashkeel manifests and word timings.
-- `.github/workflows/ci-deploy.yml` — GitHub Actions CI/CD pipeline (validates manifests on every PR/push and deploys `main` to Google Cloud Run).
+## Collection Model
+Stories are published continuously as **Albums / Volumes** (`stories/story_XX_manifest.json`). Adding a new manifest and its spread art under `public/assets/story_XX/spread_NN.jpg` automatically registers it on the bookshelf, reader, and static Pages build via `lib/collection.js`.
 
-## Local Development
-
+## Local Development & Build
 ```bash
 npm install
-npm run validate
-npm start
+npm start          # Express server on http://localhost:8080 (serves /api/* and /data/*.json)
+npm run validate   # Validates story manifests
+npm run build:pages # Builds subpath-safe static bundle into ./dist
 ```
 
-## CI/CD Pipeline Setup (GitHub Actions -> Cloud Run)
-
-Every push and pull request automatically runs syntax checks and `npm run validate`.
-To enable automatic deployment on pushes to `main`, add these repository variables in **GitHub Settings > Secrets and variables > Actions > Variables**:
-
-- `GCP_PROJECT_ID` — Your Google Cloud project ID
-- `GCP_WIF_PROVIDER` — Workload Identity Federation provider resource name
-- `GCP_SERVICE_ACCOUNT` — Deployer service account email
+## Topic-to-Published-Story Workflow (Gemini Only)
+1. Provide a story topic (e.g. a funny Rémi moment, new friend, or returning cast).
+2. Generate or update the cast sheet (`assets/character_bible_remi_paris.md`) with symmetric RTL-safe silhouettes and locked hex palette.
+3. Author `stories/story_XX_manifest.json` (11 spreads, FR/EN/AR with Tashkeel, `word_timings` at ~125 WPM) and register metadata in `stories/collection_meta.json`.
+4. Append illustration entries to `stories/art_queue.json`.
+5. Generate illustrations using any supported engine:
+   - **Nano Banana (in-agent / scheduled every 4h)**
+   - **Gemini API:** `GEMINI_API_KEY=... python3 scripts/local_art_worker.py --engine gemini-api --limit 4`
+   - **Local ComfyUI (FLUX.1-Kontext / SDXL):** `python3 scripts/local_art_worker.py --engine comfyui --url http://127.0.0.1:8188 --limit 4` (uses `scripts/comfyui_workflow_remi.json`)
+6. Optimize & ingest into `public/assets/story_XX/`:
+   ```bash
+   python3 scripts/ingest-assets.py
+   ```
+7. Validate, build, and push to `main` (GitHub Actions deploys automatically to GitHub Pages):
+   ```bash
+   npm run validate && npm run build:pages
+   git add -A && git commit -m "feat: add story XX" && git push origin main
+   ```

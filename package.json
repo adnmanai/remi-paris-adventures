@@ -1,11 +1,12 @@
 {
   "name": "remi-paris-adventures",
   "version": "1.0.0",
-  "description": "Les Petites Aventures de Rémi à Paris — Interactive Trilingual (FR/EN/AR RTL) Children's Story Reader & Production Studio",
+  "description": "Les Petites Aventures de R\u00e9mi \u00e0 Paris \u2014 Interactive Trilingual (FR/EN/AR RTL) Children's Story Reader & Production Studio",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "validate": "node scripts/validate-manifests.js"
+    "validate": "node scripts/validate-manifests.js",
+    "build:pages": "node scripts/build-static-pages.js"
   },
   "dependencies": {
     "express": "^4.21.2"

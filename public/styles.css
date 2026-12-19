@@ -1217,47 +1217,74 @@ html[dir="rtl"] .read-along-words {
   inset-inline-end: 18px;
 }
 
-/* Interactive Hotspots */
+/* Interactive Hotspots — subtle translucent shimmer rings so faces never get obscured */
 .hotspot {
   position: absolute;
   transform: translate(-50%, -50%);
-  width: 50px;
-  height: 50px;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
-  border: 3px solid #FFFDF8;
-  background: rgba(217, 107, 39, 0.9);
-  color: #fff;
-  font-size: 1.2rem;
+  border: 2px solid rgba(255, 253, 248, 0.72);
+  background: rgba(255, 253, 248, 0.14);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  color: rgba(255, 253, 248, 0.92);
+  font-size: 0.95rem;
   cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 6px 18px rgba(46, 41, 37, 0.25);
+  box-shadow: 0 0 0 1px rgba(217, 107, 39, 0.28), 0 4px 12px rgba(46, 41, 37, 0.14);
+  opacity: 0.62;
   z-index: 10;
-  transition: transform 0.2s ease;
+  transition: transform 0.22s ease, opacity 0.22s ease, background 0.22s ease;
+}
+
+.hotspot > span:not(.hotspot-pulse) {
+  opacity: 0;
+  transition: opacity 0.2s ease;
 }
 
 .hotspot-prop {
-  background: rgba(247, 201, 72, 0.94);
-  color: var(--ink);
+  border-color: rgba(247, 201, 72, 0.78);
+  background: rgba(247, 201, 72, 0.12);
+  box-shadow: 0 0 0 1px rgba(247, 201, 72, 0.32), 0 4px 12px rgba(46, 41, 37, 0.12);
 }
 
-.hotspot:hover {
+.hotspot:hover,
+.hotspot:focus-visible {
   transform: translate(-50%, -50%) scale(1.14);
+  opacity: 0.98;
+  background: rgba(217, 107, 39, 0.38);
+}
+
+.hotspot-prop:hover,
+.hotspot-prop:focus-visible {
+  background: rgba(247, 201, 72, 0.38);
+}
+
+.hotspot:hover > span:not(.hotspot-pulse),
+.hotspot:focus-visible > span:not(.hotspot-pulse) {
+  opacity: 1;
 }
 
 .hotspot-pulse {
   position: absolute;
-  inset: -7px;
+  inset: -6px;
   border-radius: 50%;
-  border: 2px solid rgba(255, 255, 255, 0.88);
-  animation: pulseRing 2.2s infinite;
+  border: 1.5px solid rgba(255, 253, 248, 0.78);
+  animation: pulseRing 2.6s ease-out infinite;
 }
 
 @keyframes pulseRing {
-  0% { transform: scale(0.92); opacity: 0.85; }
-  75% { transform: scale(1.32); opacity: 0; }
-  100% { transform: scale(1.32); opacity: 0; }
+  0% { transform: scale(0.92); opacity: 0.72; }
+  75% { transform: scale(1.36); opacity: 0; }
+  100% { transform: scale(1.36); opacity: 0; }
+}
+
+.spread-image.fit-contain {
+  object-fit: contain;
+  background: var(--paper, #FAF6EE);
 }
 
 .tap-toast {

@@ -1,0 +1,252 @@
+{
+  "version": 1,
+  "description": "Multi-engine illustration queue for Les Petites Aventures de Rémi à Paris (Collection model).",
+  "style_lock": "Warm French children's picture-book watercolor and soft cocoa-charcoal ink illustration (#2E2925), delicate watercolor paper texture (#FAF6EE), rounded toddler-friendly symmetric characters, generous pastel negative space at top, strictly no text, no letters, no speech bubbles, no borders.",
+  "engines": [
+    "nano-banana",
+    "gemini-api",
+    "comfyui"
+  ],
+  "items": [
+    {
+      "id": "story_02_spread_05",
+      "story_id": "story_02",
+      "spread_number": 5,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/cast_lineup_remi_coco_hippo_bao.jpg",
+        "assets/story_01_comic_scene_2.jpg"
+      ],
+      "prompt": "Parisian zinc rooftops and brick chimneys; Gaston the round grey-blue pigeon (#8A9BA8) with red knit collar (#E6534B) perched on a chimney looking cross-eyed at a shiny soap bubble balanced on his beak.",
+      "generated_path": "assets/generated/story_02_spread_05.jpg",
+      "output_path": "public/assets/story_02/spread_05.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_02_spread_06",
+      "story_id": "story_02",
+      "spread_number": 6,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/cast_lineup_remi_coco_hippo_bao.jpg",
+        "assets/story_01_comic_scene_1.jpg"
+      ],
+      "prompt": "Open sunlit sky and leafy trees along the Seine quays; Rémi the red fox (#D96B27, burgundy coat #6E352C, teal bow tie #3B7A8C) leaping joyfully into the air popping pastel soap bubbles with his nose amidst sparkling droplets.",
+      "generated_path": "assets/generated/story_02_spread_06.jpg",
+      "output_path": "public/assets/story_02/spread_06.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_02_spread_07",
+      "story_id": "story_02",
+      "spread_number": 7,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/cast_lineup_remi_coco_hippo_bao.jpg",
+        "assets/story_01_comic_scene_1.jpg"
+      ],
+      "prompt": "Warm sunlit Parisian apartment entryway with herringbone parquet floor; Bao the chubby panda wrapped cozily inside a huge fluffy cream bath towel with only his cute eyes and nose peeking out, a tiny yellow rubber duck on the floor.",
+      "generated_path": "assets/generated/story_02_spread_07.jpg",
+      "output_path": "public/assets/story_02/spread_07.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_02_spread_08",
+      "story_id": "story_02",
+      "spread_number": 8,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/cast_lineup_remi_coco_hippo_bao.jpg",
+        "assets/story_01_comic_scene_3.jpg"
+      ],
+      "prompt": "Charming cobblestone Parisian apartment courtyard covered in a magical fluffy white foam carpet; Hippo-Bop, Rémi, and Coco grouped together laughing joyfully with silly foam bubble hats on their heads.",
+      "generated_path": "assets/generated/story_02_spread_08.jpg",
+      "output_path": "public/assets/story_02/spread_08.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_02_spread_09",
+      "story_id": "story_02",
+      "spread_number": 9,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/cast_lineup_remi_coco_hippo_bao.jpg",
+        "assets/story_01_comic_scene_1.jpg"
+      ],
+      "prompt": "Warm late-afternoon cozy Parisian living room with soft rug and cushions; Hippo-Bop smiling in a big soft cream terry bathrobe gently drying his ears with a towel, his clean slate-blue beret (#6C849A) hanging on a wooden peg.",
+      "generated_path": "assets/generated/story_02_spread_09.jpg",
+      "output_path": "public/assets/story_02/spread_09.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_02_spread_10",
+      "story_id": "story_02",
+      "spread_number": 10,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/cast_lineup_remi_coco_hippo_bao.jpg",
+        "assets/generated/story_01_spread_10.jpg"
+      ],
+      "prompt": "Dimly lit cozy Parisian bedroom with twilight starry sky outside the window; Hippo-Bop and Rémi peacefully asleep side by side under a fluffy patchwork quilt while one last small glowing bubble floats gently near a warm nightlight.",
+      "generated_path": "assets/generated/story_02_spread_10.jpg",
+      "output_path": "public/assets/story_02/spread_10.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_03_spread_01",
+      "story_id": "story_03",
+      "spread_number": 1,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/cast_lineup_remi_coco_hippo_bao.jpg",
+        "assets/story_01_comic_scene_3.jpg"
+      ],
+      "prompt": "Sunlit Parc Monceau lawn with classical colonnade in background; all 6 friends (Rémi, Coco, Hippo-Bop, Bao, Pipo, Gaston) arriving joyfully around a big red-and-white checkered picnic blanket.",
+      "generated_path": "assets/generated/story_03_spread_01.jpg",
+      "output_path": "public/assets/story_03/spread_01.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_03_spread_02",
+      "story_id": "story_03",
+      "spread_number": 2,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/cast_lineup_remi_coco_hippo_bao.jpg",
+        "assets/story_01_comic_scene_1.jpg"
+      ],
+      "prompt": "Soft Parc Monceau lawn; expressive close-up of Bao the panda (sage vest #7BA08C) lifting the lid of a big woven wicker picnic basket with a playful grin while Rémi leans forward curiously with perked ears.",
+      "generated_path": "assets/generated/story_03_spread_02.jpg",
+      "output_path": "public/assets/story_03/spread_02.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_03_spread_03",
+      "story_id": "story_03",
+      "spread_number": 3,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/cast_lineup_remi_coco_hippo_bao.jpg",
+        "assets/story_01_comic_scene_1.jpg"
+      ],
+      "prompt": "Daisy-speckled park grass; gentle green crocodile Coco (#5B9A68, mustard scarf #F7C948) sitting back laughing and holding up his bare foot as a sunny yellow-and-white striped sock pops comically out of the wicker basket.",
+      "generated_path": "assets/generated/story_03_spread_03.jpg",
+      "output_path": "public/assets/story_03/spread_03.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_03_spread_04",
+      "story_id": "story_03",
+      "spread_number": 4,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/cast_lineup_remi_coco_hippo_bao.jpg",
+        "assets/story_01_comic_scene_2.jpg"
+      ],
+      "prompt": "Spring trees and soft blue Parisian sky; plump lilac Hippo-Bop (#9B86B8) touching his bare head in playful surprise as his round slate-blue felt beret (#6C849A) pops up out of the wicker picnic basket.",
+      "generated_path": "assets/generated/story_03_spread_04.jpg",
+      "output_path": "public/assets/story_03/spread_04.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_03_spread_05",
+      "story_id": "story_03",
+      "spread_number": 5,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/cast_lineup_remi_coco_hippo_bao.jpg",
+        "assets/generated/story_01_spread_07.jpg"
+      ],
+      "prompt": "Low leafy park branch overlooking the picnic; Pipo the black-and-white magpie giggling from the branch as a long glossy iridescent black-and-white feather floats out of the basket tickling Bao's nose.",
+      "generated_path": "assets/generated/story_03_spread_05.jpg",
+      "output_path": "public/assets/story_03/spread_05.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_03_spread_06",
+      "story_id": "story_03",
+      "spread_number": 6,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/cast_lineup_remi_coco_hippo_bao.jpg",
+        "assets/story_01_comic_scene_2.jpg"
+      ],
+      "prompt": "Panoramic picnic lawn; Gaston the pigeon (red knit collar) perched curiously on the rim of the wicker basket while Rémi the red fox sniffs along the sunlit grass beside green leaves and crumbs.",
+      "generated_path": "assets/generated/story_03_spread_06.jpg",
+      "output_path": "public/assets/story_03/spread_06.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_03_spread_07",
+      "story_id": "story_03",
+      "spread_number": 7,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/cast_lineup_remi_coco_hippo_bao.jpg",
+        "assets/story_01_comic_scene_1.jpg"
+      ],
+      "prompt": "Flowering park bush with white and pink wild roses; Rémi leaping joyfully and pointing his nose toward a cream cloth drawstring pouch overflowing with big bright red strawberries.",
+      "generated_path": "assets/generated/story_03_spread_07.jpg",
+      "output_path": "public/assets/story_03/spread_07.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_03_spread_08",
+      "story_id": "story_03",
+      "spread_number": 8,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/cast_lineup_remi_coco_hippo_bao.jpg",
+        "assets/story_01_comic_scene_3.jpg"
+      ],
+      "prompt": "Golden late-afternoon sunlight filtering through Parc Monceau trees; all 6 friends gathered happily in a circle around a ceramic bowl of sweet red strawberries, each nibbling a strawberry with joy.",
+      "generated_path": "assets/generated/story_03_spread_08.jpg",
+      "output_path": "public/assets/story_03/spread_08.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_03_spread_09",
+      "story_id": "story_03",
+      "spread_number": 9,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/cast_lineup_remi_coco_hippo_bao.jpg",
+        "assets/story_01_comic_scene_3.jpg"
+      ],
+      "prompt": "Overarching park trees forming a natural canopy; all 6 friends dancing joyfully hand-in-hand in a bouncy circle on the checkered picnic blanket surrounded by floating flower petals.",
+      "generated_path": "assets/generated/story_03_spread_09.jpg",
+      "output_path": "public/assets/story_03/spread_09.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_03_spread_10",
+      "story_id": "story_03",
+      "spread_number": 10,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/cast_lineup_remi_coco_hippo_bao.jpg",
+        "assets/generated/story_01_spread_10.jpg"
+      ],
+      "prompt": "Lilac-and-apricot Parisian twilight with lit park lampposts and first glowing stars; all 6 friends snuggled warmly together around Bao hugging his closed picnic basket beside soft glowing lanterns.",
+      "generated_path": "assets/generated/story_03_spread_10.jpg",
+      "output_path": "public/assets/story_03/spread_10.jpg",
+      "status": "pending",
+      "engine_used": null
+    }
+  ]
+}

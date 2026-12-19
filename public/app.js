@@ -10,9 +10,9 @@ const UI_TEXT = {
     heroSub: 'Feuilletez les doubles pages en cartonné sur iPad ou lisez d’une seule main sur iPhone avec suivi mot à mot, sons doux et inversion miroir arabe RTL.',
     readStory1: 'Ouvrir l’album n°1',
     meetCast: 'Découvrir les personnages',
-    shelfReadyTitle: 'Étagère de Lecture — Saison 1',
+    shelfReadyTitle: 'Étagère de Lecture — Collection',
     shelfReadySub: 'Cartonné 8.5" × 8.5" • 24 pages • Audio & Miroir RTL',
-    shelfSoonTitle: 'En préparation — Mois 4 & 5',
+    shelfSoonTitle: 'Bientôt dans la collection',
     shelfSoonSub: 'Couvertures originales & scripts trilingues prêts',
     backShelf: 'Bibliothèque',
     artStyleSoft: 'Style : Doux',
@@ -27,7 +27,7 @@ const UI_TEXT = {
     castSub: 'Design bilatéral symétrique (Miroir RTL) • Touche un ami !',
     sheetsHeading: 'Planches & Feuilles d’Illustration',
     studioTitle: 'Espace Parents & Édition Print',
-    monthLabel: (n) => `Mois ${n}`,
+    volumeLabel: (n) => `Album N°${n}`,
     coverBadge: (p) => `Page ${p} • Demi-titre`,
     colophonBadge: (p) => `Page ${p} • Fin de l’album`,
     spreadLabel: (cur, total, pages) => `Planche ${cur} / ${total} • Pages ${pages.join('–')}`,
@@ -52,9 +52,9 @@ const UI_TEXT = {
     heroSub: 'Read open hardcover two-page spreads on iPad or cuddle one-handed on iPhone with word-by-word read-along, gentle sound effects, and Arabic RTL mirroring.',
     readStory1: 'Open Book #1',
     meetCast: 'Meet the Cast',
-    shelfReadyTitle: 'Reading Shelf — Season 1',
+    shelfReadyTitle: 'Reading Shelf — Collection',
     shelfReadySub: '8.5" × 8.5" Board Book • 24 Pages • Read-Along & RTL',
-    shelfSoonTitle: 'Coming Next — Months 4 & 5',
+    shelfSoonTitle: 'Coming Next in the Collection',
     shelfSoonSub: 'Original watercolor covers & trilingual scripts ready',
     backShelf: 'Bookshelf',
     artStyleSoft: 'Style: Soft',
@@ -69,7 +69,7 @@ const UI_TEXT = {
     castSub: 'Strictly symmetric designs (RTL Mirror Safe) • Tap a friend!',
     sheetsHeading: 'Character & Story Artwork Gallery',
     studioTitle: 'Parents & Print Edition Specs',
-    monthLabel: (n) => `Month ${n}`,
+    volumeLabel: (n) => `Book #${n}`,
     coverBadge: (p) => `Page ${p} • Half-Title`,
     colophonBadge: (p) => `Page ${p} • The End`,
     spreadLabel: (cur, total, pages) => `Spread ${cur} / ${total} • Pages ${pages.join('–')}`,
@@ -94,9 +94,9 @@ const UI_TEXT = {
     heroSub: 'تَصَفَّحْ صَفَحَاتٍ مَفْتُوحَةً كَالْكِتَابِ الْوَرَقِيِّ عَلَى الْآيبَادِ، أَوِ اِقْرَأْ بِيَدٍ وَاحِدَةٍ عَلَى الْآيفُونِ مَعَ تَتَبُّعِ الْكَلِمَاتِ وَالْعَكْسِ الْمِرْآتِيِّ RTL.',
     readStory1: 'اِفْتَحِ الْقِصَّةَ ١',
     meetCast: 'تَعَرَّفْ عَلَى الْأَصْدِقَاءِ',
-    shelfReadyTitle: 'رَفُّ الْقِرَاءَةِ — الْمَوْسِمُ ١',
+    shelfReadyTitle: 'رَفُّ الْقِرَاءَةِ — الْمَجْمُوعَةُ',
     shelfReadySub: 'مَقَاسٌ مُرَبَّعٌ 8.5" × 8.5" • ٢٤ صَفْحَةً • عَكْسٌ مِرْآتِيٌّ RTL',
-    shelfSoonTitle: 'قَرِيبًا — الشَّهْرَانِ ٤ وَ٥',
+    shelfSoonTitle: 'قَرِيبًا فِي الْمَجْمُوعَةِ',
     shelfSoonSub: 'أَغْلِفَةٌ مَائِيَّةٌ أَصْلِيَّةٌ وَنُصُوصٌ جَاهِزَةٌ',
     backShelf: 'الْمَكْتَبَةُ',
     artStyleSoft: 'النَّمَطُ: نَاعِمٌ',
@@ -111,7 +111,7 @@ const UI_TEXT = {
     castSub: 'تَصْمِيمٌ مُتَمَاثِلٌ لِلْقِرَاءَةِ مِنَ الْيَمِينِ لِلْيَسَارِ • اِلْمِسْ صَدِيقًا!',
     sheetsHeading: 'مَعْرِضُ الرُّسُومَاتِ وَالشَّخْصِيَّاتِ',
     studioTitle: 'مِسَاحَةُ الْوَالِدَيْنِ وَالطِّبَاعَةِ',
-    monthLabel: (n) => `الشَّهْرُ ${n}`,
+    volumeLabel: (n) => `الْقِصَّةُ رَقْمُ ${n}`,
     coverBadge: (p) => `الصَّفْحَةُ ${p} • الْغِلَافُ الدَّاخِلِيُّ`,
     colophonBadge: (p) => `الصَّفْحَةُ ${p} • النِّهَايَةُ`,
     spreadLabel: (cur, total, pages) => `اللَّوْحَةُ ${cur} / ${total} • الصَّفَحَاتُ ${pages.join('–')}`,
@@ -326,7 +326,7 @@ function renderBookshelf() {
           <img src="${story.cover_image}" alt="${langMeta.title}" />
           <div class="book-gold-frame"></div>
           <div class="book-cover-caption">
-            <span class="cover-series-tag">${t.monthLabel(story.month)} • ${story.ornament}</span>
+            <span class="cover-series-tag">${t.volumeLabel(story.volume ?? 1)} • ${story.ornament}</span>
             <strong>${langMeta.title}</strong>
           </div>
         </div>
@@ -353,7 +353,7 @@ function renderBookshelf() {
     card.innerHTML = `
       <img class="upcoming-thumb" src="${item.cover}" alt="${item.titles[state.lang]}" />
       <div>
-        <h4>${item.ornament} ${t.monthLabel(item.month)} — ${item.titles[state.lang]}</h4>
+        <h4>${item.ornament} ${t.volumeLabel(item.volume ?? 1)} — ${item.titles[state.lang]}</h4>
         <p>${item.theme[state.lang]}</p>
       </div>
     `;
@@ -362,7 +362,7 @@ function renderBookshelf() {
 }
 
 async function openStory(storyId) {
-  const res = await fetch(`/api/stories/${storyId}`);
+  const res = await fetch(`./data/stories/${storyId}.json`);
   state.currentStory = await res.json();
   state.pageIdx = 0; // Start on Page 1 Half-Title Cover like a real board book
   state.artVariant = 'primary';
@@ -493,7 +493,8 @@ function renderPage() {
     } else if (spread.preview_art) {
       artFrame.style.display = 'flex';
       imgEl.src = state.artVariant === 'alt' ? spread.preview_art.alt : spread.preview_art.primary;
-      imgEl.className = 'spread-image' + (shouldMirror ? ' rtl-mirrored' : '');
+      const fitClass = spread.preview_art.fit === 'contain' ? ' fit-contain' : '';
+      imgEl.className = 'spread-image' + fitClass + (shouldMirror ? ' rtl-mirrored' : '');
       positionHotspots(spread, shouldMirror);
     } else {
       briefEl.style.display = 'flex';
@@ -805,7 +806,7 @@ function setupParentalGate() {
 }
 
 async function init() {
-  const [storiesRes, castRes] = await Promise.all([fetch('/api/stories'), fetch('/api/cast')]);
+  const [storiesRes, castRes] = await Promise.all([fetch('./data/stories.json'), fetch('./data/cast.json')]);
   const storiesPayload = await storiesRes.json();
   state.stories = storiesPayload.stories;
   state.upcoming = storiesPayload.upcoming;

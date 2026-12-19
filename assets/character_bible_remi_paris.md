@@ -1,13 +1,13 @@
 # **Bible de la Série & des Personnages Récurrents — « Les Petites Aventures de Rémi à Paris »**
 
-Standard Éditorial Trilingue (Français • Anglais • Arabe Vocalisé) — Ages 0–3 ans — Cadence : 1 histoire / mois
+Standard Éditorial Trilingue (Français • Anglais • Arabe Vocalisé) — Ages 0–3 ans — Publication continue en collection
 
 # **1\. Charte de la Série & Identité Éditoriale**
 
 * **Titre Français (Maître LTR) :** Les Petites Aventures de Rémi à Paris  
 * **Titre Anglais (Transcréation LTR) :** Rémi's Little Parisian Adventures  
 * **Titre Arabe (Vocalisé RTL) :** مُغَامَرَاتُ رِيمِي الصَّغِيرَةُ فِي بَارِيسَ  
-* **Cadence de publication :** 1 album / mois (Saison 1 lancée avec 3 séries d'histoires prêtes à publier : Janvier / Février / Mars).  
+* **Rythme de publication :** Collection continue — chaque nouvel album est publié dans la bibliothèque dès que son script et ses planches sont prêts.  
 * **Lieux parisiens récurrents :** Boulangerie *Le Petit Délice*, Parc Monceau, bords de Seine, toits haussmanniens.  
 * **Format cible :** 8.5" × 8.5" carré (24 pages POD Amazon KDP/IngramSpark \+ Application Flutter interactive).  
 * **Règle d'or de réutilisabilité :** Chaque personnage possède un design strictement symétrique (pour le miroir arabe RTL), une palette hexadécimale/CMJN verrouillée, une silhouette reconnaissable et un rôle comique récurrent que l'on retrouve d'une histoire à l'autre.

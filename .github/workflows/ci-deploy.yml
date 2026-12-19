@@ -1,4 +1,4 @@
-name: Validate & Deploy Preview to Cloud Run
+name: CI & Deploy (GitHub Pages + Cloud Run)
 
 on:
   push:
@@ -9,59 +9,76 @@ on:
 
 permissions:
   contents: read
+  pages: write
   id-token: write
 
-env:
-  SERVICE_NAME: remi-paris-adventures
-  REGION: europe-west3
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   validate:
-    name: Validate Story Manifests & App
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: '22'
-
       - name: Install dependencies
-        run: npm ci || npm install
-
-      - name: Check server & client syntax
-        run: |
-          node --check server.js
-          node --check public/app.js
-
-      - name: Validate trilingual story manifests (FR / EN / AR RTL Tashkeel)
+        run: npm install --no-audit --no-fund
+      - name: Syntax check
+        run: node --check server.js && node --check lib/collection.js && node --check public/app.js && node --check scripts/build-static-pages.js
+      - name: Validate story manifests
         run: npm run validate
+      - name: Build static Pages bundle
+        run: npm run build:pages
 
-  deploy:
-    name: Deploy to Google Cloud Run
+  pages:
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
     needs: validate
-    if: github.ref == 'refs/heads/main' && vars.GCP_PROJECT_ID != '' && vars.GCP_WIF_PROVIDER != '' && vars.GCP_SERVICE_ACCOUNT != ''
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+      - name: Build static Pages bundle
+        run: npm run build:pages
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
 
-      - name: Authenticate to Google Cloud (Workload Identity Federation)
+  deploy-cloud-run:
+    if: github.event_name == 'push' && vars.GCP_PROJECT_ID != '' && vars.GCP_WIF_PROVIDER != '' && vars.GCP_SERVICE_ACCOUNT != ''
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - id: auth
         uses: google-github-actions/auth@v2
         with:
           workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
           service_account: ${{ vars.GCP_SERVICE_ACCOUNT }}
-
-      - name: Set up Cloud SDK
-        uses: google-github-actions/setup-gcloud@v2
-
+      - uses: google-github-actions/setup-gcloud@v2
       - name: Deploy to Cloud Run
         run: |
-          gcloud run deploy "${SERVICE_NAME}" \
-            --source=. \
-            --region="${REGION}" \
+          gcloud run deploy remi-paris-adventures \
             --project="${{ vars.GCP_PROJECT_ID }}" \
+            --region="europe-west3" \
+            --source . \
             --allow-unauthenticated \
             --quiet

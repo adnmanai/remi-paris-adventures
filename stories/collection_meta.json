@@ -1,0 +1,93 @@
+{
+  "series": {
+    "fr": "Les Petites Aventures de Rémi à Paris",
+    "en": "Rémi's Little Parisian Adventures",
+    "ar": "مُغَامَرَاتُ رِيمِي الصَّغِيرَةُ فِي بَارِيسَ"
+  },
+  "stories": {
+    "story_01": {
+      "volume": 1,
+      "cover": "assets/story_01/spread_01.jpg",
+      "spine": "#6E352C",
+      "accent": "#D96B27",
+      "ornament": "🥐",
+      "fit": "contain"
+    },
+    "story_02": {
+      "volume": 2,
+      "cover": "assets/story_02/spread_01.jpg",
+      "spine": "#6C849A",
+      "accent": "#9B86B8",
+      "ornament": "🫧",
+      "fit": "cover",
+      "fallback_portraits": {
+        "5": "assets/covers/story_04_cover.jpg",
+        "6": "assets/cast/remi.jpg",
+        "7": "assets/cast/bao.jpg",
+        "8": "assets/cast_lineup_remi_coco_hippo_bao.jpg",
+        "9": "assets/cast/hippo_bop.jpg",
+        "10": "assets/covers/story_05_cover.jpg"
+      }
+    },
+    "story_03": {
+      "volume": 3,
+      "cover": "assets/cast/bao.jpg",
+      "spine": "#5B9A68",
+      "accent": "#7BA08C",
+      "ornament": "🍓",
+      "fit": "cover",
+      "fallback_portraits": {
+        "1": "assets/cast_lineup_remi_coco_hippo_bao.jpg",
+        "2": "assets/cast/bao.jpg",
+        "3": "assets/cast/coco.jpg",
+        "4": "assets/cast/hippo_bop.jpg",
+        "5": "assets/story_01/spread_07.jpg",
+        "6": "assets/covers/story_04_cover.jpg",
+        "7": "assets/cast/remi.jpg",
+        "8": "assets/story_01/spread_09.jpg",
+        "9": "assets/cast_lineup_remi_coco_hippo_bao.jpg",
+        "10": "assets/covers/story_05_cover.jpg"
+      }
+    }
+  },
+  "upcoming": [
+    {
+      "story_id": "story_04",
+      "volume": 4,
+      "status": "scripted",
+      "cover": "assets/covers/story_04_cover.jpg",
+      "spine_color": "#E6534B",
+      "accent": "#E6534B",
+      "ornament": "🎩",
+      "titles": {
+        "fr": "Le Chapeau Volant de Gaston",
+        "en": "Gaston's Flying Hat",
+        "ar": "قُبَّعَةُ غَاسْتُونُ الطَّائِرَةُ"
+      },
+      "theme": {
+        "fr": "Pont des Arts & bords de Seine",
+        "en": "Pont des Arts & Seine riverbanks",
+        "ar": "جِسْرُ الْفُنُونِ وَضِفَافُ نَهْرِ السَّيْنِ"
+      }
+    },
+    {
+      "story_id": "story_05",
+      "volume": 5,
+      "status": "scripted",
+      "cover": "assets/covers/story_05_cover.jpg",
+      "spine_color": "#3B7A8C",
+      "accent": "#3B7A8C",
+      "ornament": "🌙",
+      "titles": {
+        "fr": "Bonne Nuit sur les Toits de Paris",
+        "en": "Goodnight Over Parisian Rooftops",
+        "ar": "تُصْبِحُونَ عَلَى خَيْرٍ فَوْقَ أَسْطُحِ بَارِيسَ"
+      },
+      "theme": {
+        "fr": "Berceuse crépusculaire sur les toits en zinc",
+        "en": "Twilight lullaby over Parisian zinc rooftops",
+        "ar": "تَهْوِيدَةٌ هَادِئَةٌ فَوْقَ أَسْطُحِ بَارِيسَ"
+      }
+    }
+  ]
+}

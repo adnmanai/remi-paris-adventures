@@ -15,3 +15,9 @@ node_modules/
 .local/
 .npm/
 .profile
+dist/
+.gitconfig
+adnmanai/
+
+__pycache__/
+*.pyc
