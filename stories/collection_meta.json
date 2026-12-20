@@ -19,31 +19,16 @@
       "spine": "#6C849A",
       "accent": "#9B86B8",
       "ornament": "🫧",
-      "fit": "cover",
-      "fallback_portraits": {
-        "5": "assets/covers/story_04_cover.jpg",
-        "6": "assets/cast/remi.jpg",
-        "7": "assets/cast/bao.jpg",
-        "8": "assets/cast_lineup_remi_coco_hippo_bao.jpg",
-        "9": "assets/cast/hippo_bop.jpg",
-        "10": "assets/covers/story_05_cover.jpg"
-      }
+      "fit": "cover"
     },
     "story_03": {
       "volume": 3,
-      "cover": "assets/cast/bao.jpg",
+      "cover": "assets/story_03/spread_01.jpg",
       "spine": "#5B9A68",
       "accent": "#7BA08C",
       "ornament": "🍓",
       "fit": "cover",
       "fallback_portraits": {
-        "1": "assets/cast_lineup_remi_coco_hippo_bao.jpg",
-        "2": "assets/cast/bao.jpg",
-        "3": "assets/cast/coco.jpg",
-        "4": "assets/cast/hippo_bop.jpg",
-        "5": "assets/story_01/spread_07.jpg",
-        "6": "assets/covers/story_04_cover.jpg",
-        "7": "assets/cast/remi.jpg",
         "8": "assets/story_01/spread_09.jpg",
         "9": "assets/cast_lineup_remi_coco_hippo_bao.jpg",
         "10": "assets/covers/story_05_cover.jpg"
