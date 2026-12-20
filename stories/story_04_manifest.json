@@ -1,0 +1,2123 @@
+{
+  "schema_version": "1.0.0",
+  "series_id": "remi_paris_adventures_0_3",
+  "story_id": "story_04",
+  "age_range": "0-3",
+  "trim_size_inches": {
+    "width": 8.5,
+    "height": 8.5,
+    "bleed": 0.125
+  },
+  "pod_page_count": 24,
+  "default_language": "fr",
+  "supported_languages": [
+    {
+      "code": "fr",
+      "direction": "ltr",
+      "font_family": "Fredoka",
+      "isbn_print": "978-2-02-154801-3",
+      "title": "Le Chapeau Volant de Gaston"
+    },
+    {
+      "code": "en",
+      "direction": "ltr",
+      "font_family": "Fredoka",
+      "isbn_print": "978-2-02-154802-0",
+      "title": "Gaston's Flying Hat"
+    },
+    {
+      "code": "ar",
+      "direction": "rtl",
+      "vocalized_tashkeel": true,
+      "font_family": "Readex Pro",
+      "isbn_print": "978-2-02-154803-7",
+      "title": "قُبَّعَةُ غَاسْتُونُ الطَّائِرَةُ"
+    }
+  ],
+  "spreads": [
+    {
+      "spread_number": 1,
+      "pod_pages_ltr": [
+        2,
+        3
+      ],
+      "pod_pages_rtl": [
+        23,
+        22
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Wind gusts and swirling leaves flip right-to-left cleanly.",
+      "layers": {
+        "background": "assets/story_04/spread_01/bg_layer.png",
+        "character": {
+          "file": "assets/story_04/spread_01/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "head_bob",
+            "sfx": "assets/sfx/gaston_coo.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_wind_leaves",
+          "file": "assets/story_04/spread_01/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "swirl_drift",
+            "sfx": "assets/sfx/wind_whoosh.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Ouh-ouh ! Le vent souffle fort sur le pont des Arts !",
+          "audio_file": "assets/story_04/audio/fr/spread_01.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Ouh-ouh",
+              "start": 0,
+              "end": 635
+            },
+            {
+              "word": "!",
+              "start": 695,
+              "end": 1075
+            },
+            {
+              "word": "Le",
+              "start": 1135,
+              "end": 1445
+            },
+            {
+              "word": "vent",
+              "start": 1505,
+              "end": 1945
+            },
+            {
+              "word": "souffle",
+              "start": 2005,
+              "end": 2640
+            },
+            {
+              "word": "fort",
+              "start": 2700,
+              "end": 3140
+            },
+            {
+              "word": "sur",
+              "start": 3200,
+              "end": 3575
+            },
+            {
+              "word": "le",
+              "start": 3635,
+              "end": 3945
+            },
+            {
+              "word": "pont",
+              "start": 4005,
+              "end": 4445
+            },
+            {
+              "word": "des",
+              "start": 4505,
+              "end": 4880
+            },
+            {
+              "word": "Arts",
+              "start": 4940,
+              "end": 5380
+            },
+            {
+              "word": "!",
+              "start": 5440,
+              "end": 5820
+            }
+          ]
+        },
+        "en": {
+          "text": "Whoosh! The wind blows strong on the Pont des Arts!",
+          "audio_file": "assets/story_04/audio/en/spread_01.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Whoosh!",
+              "start": 0,
+              "end": 755
+            },
+            {
+              "word": "The",
+              "start": 815,
+              "end": 1190
+            },
+            {
+              "word": "wind",
+              "start": 1250,
+              "end": 1690
+            },
+            {
+              "word": "blows",
+              "start": 1750,
+              "end": 2255
+            },
+            {
+              "word": "strong",
+              "start": 2315,
+              "end": 2885
+            },
+            {
+              "word": "on",
+              "start": 2945,
+              "end": 3255
+            },
+            {
+              "word": "the",
+              "start": 3315,
+              "end": 3690
+            },
+            {
+              "word": "Pont",
+              "start": 3750,
+              "end": 4190
+            },
+            {
+              "word": "des",
+              "start": 4250,
+              "end": 4625
+            },
+            {
+              "word": "Arts!",
+              "start": 4685,
+              "end": 5310
+            }
+          ]
+        },
+        "ar": {
+          "text": "هُوووشْ! الرِّيحُ تَهُبُّ بِقُوَّةٍ عَلَى جِسْرِ الْفُنُونِ!",
+          "audio_file": "assets/story_04/audio/ar/spread_01.mp3",
+          "word_timings_ms": [
+            {
+              "word": "هُوووشْ!",
+              "start": 0,
+              "end": 820
+            },
+            {
+              "word": "الرِّيحُ",
+              "start": 880,
+              "end": 1580
+            },
+            {
+              "word": "تَهُبُّ",
+              "start": 1640,
+              "end": 2275
+            },
+            {
+              "word": "بِقُوَّةٍ",
+              "start": 2335,
+              "end": 3055
+            },
+            {
+              "word": "عَلَى",
+              "start": 3115,
+              "end": 3620
+            },
+            {
+              "word": "جِسْرِ",
+              "start": 3680,
+              "end": 4250
+            },
+            {
+              "word": "الْفُنُونِ!",
+              "start": 4310,
+              "end": 5150
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 2,
+      "pod_pages_ltr": [
+        4,
+        5
+      ],
+      "pod_pages_rtl": [
+        21,
+        20
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Hat trajectory arc reverses cleanly right-to-left.",
+      "layers": {
+        "background": "assets/story_04/spread_02/bg_layer.png",
+        "character": {
+          "file": "assets/story_04/spread_02/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "wing_flutter",
+            "sfx": "assets/sfx/gaston_coo.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_yellow_hat",
+          "file": "assets/story_04/spread_02/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "float_spiral",
+            "sfx": "assets/sfx/whoosh_up.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Oups ! Le joli chapeau de Gaston s'envole dans le ciel !",
+          "audio_file": "assets/story_04/audio/fr/spread_02.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Oups",
+              "start": 0,
+              "end": 440
+            },
+            {
+              "word": "!",
+              "start": 500,
+              "end": 880
+            },
+            {
+              "word": "Le",
+              "start": 940,
+              "end": 1250
+            },
+            {
+              "word": "joli",
+              "start": 1310,
+              "end": 1750
+            },
+            {
+              "word": "chapeau",
+              "start": 1810,
+              "end": 2445
+            },
+            {
+              "word": "de",
+              "start": 2505,
+              "end": 2815
+            },
+            {
+              "word": "Gaston",
+              "start": 2875,
+              "end": 3445
+            },
+            {
+              "word": "s'envole",
+              "start": 3505,
+              "end": 4205
+            },
+            {
+              "word": "dans",
+              "start": 4265,
+              "end": 4705
+            },
+            {
+              "word": "le",
+              "start": 4765,
+              "end": 5075
+            },
+            {
+              "word": "ciel",
+              "start": 5135,
+              "end": 5575
+            },
+            {
+              "word": "!",
+              "start": 5635,
+              "end": 6015
+            }
+          ]
+        },
+        "en": {
+          "text": "Oops! Gaston's cozy hat flies up into the sky!",
+          "audio_file": "assets/story_04/audio/en/spread_02.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Oops!",
+              "start": 0,
+              "end": 625
+            },
+            {
+              "word": "Gaston's",
+              "start": 685,
+              "end": 1385
+            },
+            {
+              "word": "cozy",
+              "start": 1445,
+              "end": 1885
+            },
+            {
+              "word": "hat",
+              "start": 1945,
+              "end": 2320
+            },
+            {
+              "word": "flies",
+              "start": 2380,
+              "end": 2885
+            },
+            {
+              "word": "up",
+              "start": 2945,
+              "end": 3255
+            },
+            {
+              "word": "into",
+              "start": 3315,
+              "end": 3755
+            },
+            {
+              "word": "the",
+              "start": 3815,
+              "end": 4190
+            },
+            {
+              "word": "sky!",
+              "start": 4250,
+              "end": 4810
+            }
+          ]
+        },
+        "ar": {
+          "text": "أُوبْس! قُبَّعَةُ غَاسْتُونُ الْجَمِيلَةُ تَطِيرُ فِي السَّمَاءِ!",
+          "audio_file": "assets/story_04/audio/ar/spread_02.mp3",
+          "word_timings_ms": [
+            {
+              "word": "أُوبْس!",
+              "start": 0,
+              "end": 755
+            },
+            {
+              "word": "قُبَّعَةُ",
+              "start": 815,
+              "end": 1535
+            },
+            {
+              "word": "غَاسْتُونُ",
+              "start": 1595,
+              "end": 2315
+            },
+            {
+              "word": "الْجَمِيلَةُ",
+              "start": 2375,
+              "end": 3095
+            },
+            {
+              "word": "تَطِيرُ",
+              "start": 3155,
+              "end": 3790
+            },
+            {
+              "word": "فِي",
+              "start": 3850,
+              "end": 4225
+            },
+            {
+              "word": "السَّمَاءِ!",
+              "start": 4285,
+              "end": 5125
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 3,
+      "pod_pages_ltr": [
+        6,
+        7
+      ],
+      "pod_pages_rtl": [
+        19,
+        18
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Rémi's running direction flips right-to-left.",
+      "layers": {
+        "background": "assets/story_04/spread_03/bg_layer.png",
+        "character": {
+          "file": "assets/story_04/spread_03/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "tail_wag_bounce",
+            "sfx": "assets/sfx/remi_giggle.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_floating_hat",
+          "file": "assets/story_04/spread_03/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "bounce_float",
+            "sfx": "assets/sfx/footsteps_soft.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Hop-hop ! Rémi court vite, vite pour le rattraper !",
+          "audio_file": "assets/story_04/audio/fr/spread_03.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Hop-hop",
+              "start": 0,
+              "end": 635
+            },
+            {
+              "word": "!",
+              "start": 695,
+              "end": 1075
+            },
+            {
+              "word": "Rémi",
+              "start": 1135,
+              "end": 1575
+            },
+            {
+              "word": "court",
+              "start": 1635,
+              "end": 2140
+            },
+            {
+              "word": "vite,",
+              "start": 2200,
+              "end": 2705
+            },
+            {
+              "word": "vite",
+              "start": 2765,
+              "end": 3205
+            },
+            {
+              "word": "pour",
+              "start": 3265,
+              "end": 3705
+            },
+            {
+              "word": "le",
+              "start": 3765,
+              "end": 4075
+            },
+            {
+              "word": "rattraper",
+              "start": 4135,
+              "end": 4855
+            },
+            {
+              "word": "!",
+              "start": 4915,
+              "end": 5295
+            }
+          ]
+        },
+        "en": {
+          "text": "Hop-hop! Rémi runs fast, fast to catch it!",
+          "audio_file": "assets/story_04/audio/en/spread_03.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Hop-hop!",
+              "start": 0,
+              "end": 820
+            },
+            {
+              "word": "Rémi",
+              "start": 880,
+              "end": 1320
+            },
+            {
+              "word": "runs",
+              "start": 1380,
+              "end": 1820
+            },
+            {
+              "word": "fast,",
+              "start": 1880,
+              "end": 2385
+            },
+            {
+              "word": "fast",
+              "start": 2445,
+              "end": 2885
+            },
+            {
+              "word": "to",
+              "start": 2945,
+              "end": 3255
+            },
+            {
+              "word": "catch",
+              "start": 3315,
+              "end": 3820
+            },
+            {
+              "word": "it!",
+              "start": 3880,
+              "end": 4375
+            }
+          ]
+        },
+        "ar": {
+          "text": "هُوبْ-هُوبْ! رِيمِي يَجْرِي بِسُرْعَةٍ لِيُمْسِكَ بِهَا!",
+          "audio_file": "assets/story_04/audio/ar/spread_03.mp3",
+          "word_timings_ms": [
+            {
+              "word": "هُوبْ-هُوبْ!",
+              "start": 0,
+              "end": 840
+            },
+            {
+              "word": "رِيمِي",
+              "start": 900,
+              "end": 1470
+            },
+            {
+              "word": "يَجْرِي",
+              "start": 1530,
+              "end": 2165
+            },
+            {
+              "word": "بِسُرْعَةٍ",
+              "start": 2225,
+              "end": 2945
+            },
+            {
+              "word": "لِيُمْسِكَ",
+              "start": 3005,
+              "end": 3725
+            },
+            {
+              "word": "بِهَا!",
+              "start": 3785,
+              "end": 4475
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 4,
+      "pod_pages_ltr": [
+        8,
+        9
+      ],
+      "pod_pages_rtl": [
+        17,
+        16
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Coco's seated posture mirrors cleanly with centered scarf.",
+      "layers": {
+        "background": "assets/story_04/spread_04/bg_layer.png",
+        "character": {
+          "file": "assets/story_04/spread_04/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "chomp_smile",
+            "sfx": "assets/sfx/coco_splash.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_hat_on_nose",
+          "file": "assets/story_04/spread_04/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "wobble_balance",
+            "sfx": "assets/sfx/boing_soft.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Regarde ! Le chapeau se pose sur le nez de Coco !",
+          "audio_file": "assets/story_04/audio/fr/spread_04.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Regarde",
+              "start": 0,
+              "end": 635
+            },
+            {
+              "word": "!",
+              "start": 695,
+              "end": 1075
+            },
+            {
+              "word": "Le",
+              "start": 1135,
+              "end": 1445
+            },
+            {
+              "word": "chapeau",
+              "start": 1505,
+              "end": 2140
+            },
+            {
+              "word": "se",
+              "start": 2200,
+              "end": 2510
+            },
+            {
+              "word": "pose",
+              "start": 2570,
+              "end": 3010
+            },
+            {
+              "word": "sur",
+              "start": 3070,
+              "end": 3445
+            },
+            {
+              "word": "le",
+              "start": 3505,
+              "end": 3815
+            },
+            {
+              "word": "nez",
+              "start": 3875,
+              "end": 4250
+            },
+            {
+              "word": "de",
+              "start": 4310,
+              "end": 4620
+            },
+            {
+              "word": "Coco",
+              "start": 4680,
+              "end": 5120
+            },
+            {
+              "word": "!",
+              "start": 5180,
+              "end": 5560
+            }
+          ]
+        },
+        "en": {
+          "text": "Look! The hat lands right on Coco's nose!",
+          "audio_file": "assets/story_04/audio/en/spread_04.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Look!",
+              "start": 0,
+              "end": 625
+            },
+            {
+              "word": "The",
+              "start": 685,
+              "end": 1060
+            },
+            {
+              "word": "hat",
+              "start": 1120,
+              "end": 1495
+            },
+            {
+              "word": "lands",
+              "start": 1555,
+              "end": 2060
+            },
+            {
+              "word": "right",
+              "start": 2120,
+              "end": 2625
+            },
+            {
+              "word": "on",
+              "start": 2685,
+              "end": 2995
+            },
+            {
+              "word": "Coco's",
+              "start": 3055,
+              "end": 3625
+            },
+            {
+              "word": "nose!",
+              "start": 3685,
+              "end": 4310
+            }
+          ]
+        },
+        "ar": {
+          "text": "اُنْظُرْ! الْقُبَّعَةُ تَحُطُّ عَلَى أَنْفِ كُوكُو!",
+          "audio_file": "assets/story_04/audio/ar/spread_04.mp3",
+          "word_timings_ms": [
+            {
+              "word": "اُنْظُرْ!",
+              "start": 0,
+              "end": 840
+            },
+            {
+              "word": "الْقُبَّعَةُ",
+              "start": 900,
+              "end": 1620
+            },
+            {
+              "word": "تَحُطُّ",
+              "start": 1680,
+              "end": 2315
+            },
+            {
+              "word": "عَلَى",
+              "start": 2375,
+              "end": 2880
+            },
+            {
+              "word": "أَنْفِ",
+              "start": 2940,
+              "end": 3510
+            },
+            {
+              "word": "كُوكُو!",
+              "start": 3570,
+              "end": 4325
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 5,
+      "pod_pages_ltr": [
+        10,
+        11
+      ],
+      "pod_pages_rtl": [
+        15,
+        14
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Sneeze puff and hat launch flip cleanly right-to-left.",
+      "layers": {
+        "background": "assets/story_04/spread_05/bg_layer.png",
+        "character": {
+          "file": "assets/story_04/spread_05/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "chomp_smile",
+            "sfx": "assets/sfx/coco_sneeze.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_sneeze_hat",
+          "file": "assets/story_04/spread_05/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "pop_launch",
+            "sfx": "assets/sfx/whoosh_up.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Atchoum ! Coco éternue et le chapeau repart !",
+          "audio_file": "assets/story_04/audio/fr/spread_05.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Atchoum",
+              "start": 0,
+              "end": 635
+            },
+            {
+              "word": "!",
+              "start": 695,
+              "end": 1075
+            },
+            {
+              "word": "Coco",
+              "start": 1135,
+              "end": 1575
+            },
+            {
+              "word": "éternue",
+              "start": 1635,
+              "end": 2270
+            },
+            {
+              "word": "et",
+              "start": 2330,
+              "end": 2640
+            },
+            {
+              "word": "le",
+              "start": 2700,
+              "end": 3010
+            },
+            {
+              "word": "chapeau",
+              "start": 3070,
+              "end": 3705
+            },
+            {
+              "word": "repart",
+              "start": 3765,
+              "end": 4335
+            },
+            {
+              "word": "!",
+              "start": 4395,
+              "end": 4775
+            }
+          ]
+        },
+        "en": {
+          "text": "Achoo! Coco sneezes and off goes the hat!",
+          "audio_file": "assets/story_04/audio/en/spread_05.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Achoo!",
+              "start": 0,
+              "end": 690
+            },
+            {
+              "word": "Coco",
+              "start": 750,
+              "end": 1190
+            },
+            {
+              "word": "sneezes",
+              "start": 1250,
+              "end": 1885
+            },
+            {
+              "word": "and",
+              "start": 1945,
+              "end": 2320
+            },
+            {
+              "word": "off",
+              "start": 2380,
+              "end": 2755
+            },
+            {
+              "word": "goes",
+              "start": 2815,
+              "end": 3255
+            },
+            {
+              "word": "the",
+              "start": 3315,
+              "end": 3690
+            },
+            {
+              "word": "hat!",
+              "start": 3750,
+              "end": 4310
+            }
+          ]
+        },
+        "ar": {
+          "text": "أَتْشُو! كُوكُو يَعْطِسُ وَتَطِيرُ الْقُبَّعَةُ مِنْ جَدِيدٍ!",
+          "audio_file": "assets/story_04/audio/ar/spread_05.mp3",
+          "word_timings_ms": [
+            {
+              "word": "أَتْشُو!",
+              "start": 0,
+              "end": 820
+            },
+            {
+              "word": "كُوكُو",
+              "start": 880,
+              "end": 1450
+            },
+            {
+              "word": "يَعْطِسُ",
+              "start": 1510,
+              "end": 2210
+            },
+            {
+              "word": "وَتَطِيرُ",
+              "start": 2270,
+              "end": 2990
+            },
+            {
+              "word": "الْقُبَّعَةُ",
+              "start": 3050,
+              "end": 3770
+            },
+            {
+              "word": "مِنْ",
+              "start": 3830,
+              "end": 4270
+            },
+            {
+              "word": "جَدِيدٍ!",
+              "start": 4330,
+              "end": 5150
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 6,
+      "pod_pages_ltr": [
+        12,
+        13
+      ],
+      "pod_pages_rtl": [
+        13,
+        12
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Bao on the Parc Monceau bench flips cleanly right-to-left.",
+      "layers": {
+        "background": "assets/story_04/spread_06/bg_layer.png",
+        "character": {
+          "file": "assets/story_04/spread_06/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "roly_poly_roll",
+            "sfx": "assets/sfx/bao_munch.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_hat_ear",
+          "file": "assets/story_04/spread_06/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "tilt_wiggle",
+            "sfx": "assets/sfx/giggle_pop.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Coucou Bao ! Est-ce que c'est ton chapeau ?",
+          "audio_file": "assets/story_04/audio/fr/spread_06.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Coucou",
+              "start": 0,
+              "end": 570
+            },
+            {
+              "word": "Bao",
+              "start": 630,
+              "end": 1005
+            },
+            {
+              "word": "!",
+              "start": 1065,
+              "end": 1445
+            },
+            {
+              "word": "Est-ce",
+              "start": 1505,
+              "end": 2075
+            },
+            {
+              "word": "que",
+              "start": 2135,
+              "end": 2510
+            },
+            {
+              "word": "c'est",
+              "start": 2570,
+              "end": 3075
+            },
+            {
+              "word": "ton",
+              "start": 3135,
+              "end": 3510
+            },
+            {
+              "word": "chapeau",
+              "start": 3570,
+              "end": 4205
+            },
+            {
+              "word": "?",
+              "start": 4265,
+              "end": 4645
+            }
+          ]
+        },
+        "en": {
+          "text": "Peekaboo, Bao! Is that your hat?",
+          "audio_file": "assets/story_04/audio/en/spread_06.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Peekaboo,",
+              "start": 0,
+              "end": 720
+            },
+            {
+              "word": "Bao!",
+              "start": 780,
+              "end": 1340
+            },
+            {
+              "word": "Is",
+              "start": 1400,
+              "end": 1710
+            },
+            {
+              "word": "that",
+              "start": 1770,
+              "end": 2210
+            },
+            {
+              "word": "your",
+              "start": 2270,
+              "end": 2710
+            },
+            {
+              "word": "hat?",
+              "start": 2770,
+              "end": 3330
+            }
+          ]
+        },
+        "ar": {
+          "text": "كُوكُو بَاوْ! هَلْ هَذِهِ قُبَّعَتُكَ؟",
+          "audio_file": "assets/story_04/audio/ar/spread_06.mp3",
+          "word_timings_ms": [
+            {
+              "word": "كُوكُو",
+              "start": 0,
+              "end": 570
+            },
+            {
+              "word": "بَاوْ!",
+              "start": 630,
+              "end": 1320
+            },
+            {
+              "word": "هَلْ",
+              "start": 1380,
+              "end": 1820
+            },
+            {
+              "word": "هَذِهِ",
+              "start": 1880,
+              "end": 2450
+            },
+            {
+              "word": "قُبَّعَتُكَ؟",
+              "start": 2510,
+              "end": 3230
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 7,
+      "pod_pages_ltr": [
+        14,
+        15
+      ],
+      "pod_pages_rtl": [
+        11,
+        10
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Pipo's swooping flight path reverses cleanly.",
+      "layers": {
+        "background": "assets/story_04/spread_07/bg_layer.png",
+        "character": {
+          "file": "assets/story_04/spread_07/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "wing_flutter",
+            "sfx": "assets/sfx/pipo_chirp.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_caught_hat",
+          "file": "assets/story_04/spread_07/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "swoop_catch",
+            "sfx": "assets/sfx/wing_flap.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Zou ! Pipo l'attrape en plein vol avec son bec !",
+          "audio_file": "assets/story_04/audio/fr/spread_07.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Zou",
+              "start": 0,
+              "end": 375
+            },
+            {
+              "word": "!",
+              "start": 435,
+              "end": 815
+            },
+            {
+              "word": "Pipo",
+              "start": 875,
+              "end": 1315
+            },
+            {
+              "word": "l'attrape",
+              "start": 1375,
+              "end": 2095
+            },
+            {
+              "word": "en",
+              "start": 2155,
+              "end": 2465
+            },
+            {
+              "word": "plein",
+              "start": 2525,
+              "end": 3030
+            },
+            {
+              "word": "vol",
+              "start": 3090,
+              "end": 3465
+            },
+            {
+              "word": "avec",
+              "start": 3525,
+              "end": 3965
+            },
+            {
+              "word": "son",
+              "start": 4025,
+              "end": 4400
+            },
+            {
+              "word": "bec",
+              "start": 4460,
+              "end": 4835
+            },
+            {
+              "word": "!",
+              "start": 4895,
+              "end": 5275
+            }
+          ]
+        },
+        "en": {
+          "text": "Zoom! Pipo catches it mid-air with her beak!",
+          "audio_file": "assets/story_04/audio/en/spread_07.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Zoom!",
+              "start": 0,
+              "end": 625
+            },
+            {
+              "word": "Pipo",
+              "start": 685,
+              "end": 1125
+            },
+            {
+              "word": "catches",
+              "start": 1185,
+              "end": 1820
+            },
+            {
+              "word": "it",
+              "start": 1880,
+              "end": 2190
+            },
+            {
+              "word": "mid-air",
+              "start": 2250,
+              "end": 2885
+            },
+            {
+              "word": "with",
+              "start": 2945,
+              "end": 3385
+            },
+            {
+              "word": "her",
+              "start": 3445,
+              "end": 3820
+            },
+            {
+              "word": "beak!",
+              "start": 3880,
+              "end": 4505
+            }
+          ]
+        },
+        "ar": {
+          "text": "زُوومْ! بِيبُو تَلْتَقِطُهَا فِي الْهَوَاءِ بِمِنْقَارِهَا!",
+          "audio_file": "assets/story_04/audio/ar/spread_07.mp3",
+          "word_timings_ms": [
+            {
+              "word": "زُوومْ!",
+              "start": 0,
+              "end": 755
+            },
+            {
+              "word": "بِيبُو",
+              "start": 815,
+              "end": 1385
+            },
+            {
+              "word": "تَلْتَقِطُهَا",
+              "start": 1445,
+              "end": 2165
+            },
+            {
+              "word": "فِي",
+              "start": 2225,
+              "end": 2600
+            },
+            {
+              "word": "الْهَوَاءِ",
+              "start": 2660,
+              "end": 3380
+            },
+            {
+              "word": "بِمِنْقَارِهَا!",
+              "start": 3440,
+              "end": 4280
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 8,
+      "pod_pages_ltr": [
+        16,
+        17
+      ],
+      "pod_pages_rtl": [
+        9,
+        8
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Group celebration flips cleanly around centered Gaston.",
+      "layers": {
+        "background": "assets/story_04/spread_08/bg_layer.png",
+        "character": {
+          "file": "assets/story_04/spread_08/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "head_bob",
+            "sfx": "assets/sfx/gaston_coo.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_hat_straight",
+          "file": "assets/story_04/spread_08/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "sparkle_drop",
+            "sfx": "assets/sfx/friends_laugh.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Bravo Pipo ! Gaston remet son chapeau bien droit !",
+          "audio_file": "assets/story_04/audio/fr/spread_08.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Bravo",
+              "start": 0,
+              "end": 505
+            },
+            {
+              "word": "Pipo",
+              "start": 565,
+              "end": 1005
+            },
+            {
+              "word": "!",
+              "start": 1065,
+              "end": 1445
+            },
+            {
+              "word": "Gaston",
+              "start": 1505,
+              "end": 2075
+            },
+            {
+              "word": "remet",
+              "start": 2135,
+              "end": 2640
+            },
+            {
+              "word": "son",
+              "start": 2700,
+              "end": 3075
+            },
+            {
+              "word": "chapeau",
+              "start": 3135,
+              "end": 3770
+            },
+            {
+              "word": "bien",
+              "start": 3830,
+              "end": 4270
+            },
+            {
+              "word": "droit",
+              "start": 4330,
+              "end": 4835
+            },
+            {
+              "word": "!",
+              "start": 4895,
+              "end": 5275
+            }
+          ]
+        },
+        "en": {
+          "text": "Hooray, Pipo! Gaston puts his hat back on straight!",
+          "audio_file": "assets/story_04/audio/en/spread_08.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Hooray,",
+              "start": 0,
+              "end": 635
+            },
+            {
+              "word": "Pipo!",
+              "start": 695,
+              "end": 1320
+            },
+            {
+              "word": "Gaston",
+              "start": 1380,
+              "end": 1950
+            },
+            {
+              "word": "puts",
+              "start": 2010,
+              "end": 2450
+            },
+            {
+              "word": "his",
+              "start": 2510,
+              "end": 2885
+            },
+            {
+              "word": "hat",
+              "start": 2945,
+              "end": 3320
+            },
+            {
+              "word": "back",
+              "start": 3380,
+              "end": 3820
+            },
+            {
+              "word": "on",
+              "start": 3880,
+              "end": 4190
+            },
+            {
+              "word": "straight!",
+              "start": 4250,
+              "end": 5090
+            }
+          ]
+        },
+        "ar": {
+          "text": "أَحْسَنْتِ يَا بِيبُو! غَاسْتُونُ يَضَعُ قُبَّعَتَهُ بِشَكْلٍ مُسْتَقِيمٍ!",
+          "audio_file": "assets/story_04/audio/ar/spread_08.mp3",
+          "word_timings_ms": [
+            {
+              "word": "أَحْسَنْتِ",
+              "start": 0,
+              "end": 720
+            },
+            {
+              "word": "يَا",
+              "start": 780,
+              "end": 1155
+            },
+            {
+              "word": "بِيبُو!",
+              "start": 1215,
+              "end": 1970
+            },
+            {
+              "word": "غَاسْتُونُ",
+              "start": 2030,
+              "end": 2750
+            },
+            {
+              "word": "يَضَعُ",
+              "start": 2810,
+              "end": 3380
+            },
+            {
+              "word": "قُبَّعَتَهُ",
+              "start": 3440,
+              "end": 4160
+            },
+            {
+              "word": "بِشَكْلٍ",
+              "start": 4220,
+              "end": 4920
+            },
+            {
+              "word": "مُسْتَقِيمٍ!",
+              "start": 4980,
+              "end": 5820
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 9,
+      "pod_pages_ltr": [
+        18,
+        19
+      ],
+      "pod_pages_rtl": [
+        7,
+        6
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Symmetric bandstand group composition.",
+      "layers": {
+        "background": "assets/story_04/spread_09/bg_layer.png",
+        "character": {
+          "file": "assets/story_04/spread_09/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "belly_bounce",
+            "sfx": "assets/sfx/hippo_snore_bubble.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_confetti",
+          "file": "assets/story_04/spread_09/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "sparkle_float",
+            "sfx": "assets/sfx/chime_soft.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Hippo-Bop fait un grand sourire : quel joli chapeau !",
+          "audio_file": "assets/story_04/audio/fr/spread_09.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Hippo-Bop",
+              "start": 0,
+              "end": 720
+            },
+            {
+              "word": "fait",
+              "start": 780,
+              "end": 1220
+            },
+            {
+              "word": "un",
+              "start": 1280,
+              "end": 1590
+            },
+            {
+              "word": "grand",
+              "start": 1650,
+              "end": 2155
+            },
+            {
+              "word": "sourire",
+              "start": 2215,
+              "end": 2850
+            },
+            {
+              "word": ":",
+              "start": 2910,
+              "end": 3290
+            },
+            {
+              "word": "quel",
+              "start": 3350,
+              "end": 3790
+            },
+            {
+              "word": "joli",
+              "start": 3850,
+              "end": 4290
+            },
+            {
+              "word": "chapeau",
+              "start": 4350,
+              "end": 4985
+            },
+            {
+              "word": "!",
+              "start": 5045,
+              "end": 5425
+            }
+          ]
+        },
+        "en": {
+          "text": "Hippo-Bop gives a big smile: what a nice hat!",
+          "audio_file": "assets/story_04/audio/en/spread_09.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Hippo-Bop",
+              "start": 0,
+              "end": 720
+            },
+            {
+              "word": "gives",
+              "start": 780,
+              "end": 1285
+            },
+            {
+              "word": "a",
+              "start": 1345,
+              "end": 1605
+            },
+            {
+              "word": "big",
+              "start": 1665,
+              "end": 2040
+            },
+            {
+              "word": "smile:",
+              "start": 2100,
+              "end": 2790
+            },
+            {
+              "word": "what",
+              "start": 2850,
+              "end": 3290
+            },
+            {
+              "word": "a",
+              "start": 3350,
+              "end": 3610
+            },
+            {
+              "word": "nice",
+              "start": 3670,
+              "end": 4110
+            },
+            {
+              "word": "hat!",
+              "start": 4170,
+              "end": 4730
+            }
+          ]
+        },
+        "ar": {
+          "text": "هِيبُو بُوبْ يَبْتَسِمُ ابْتِسَامَةً كَبِيرَةً: يَا لَهَا مِنْ قُبَّعَةٍ جَمِيلَةٍ!",
+          "audio_file": "assets/story_04/audio/ar/spread_09.mp3",
+          "word_timings_ms": [
+            {
+              "word": "هِيبُو",
+              "start": 0,
+              "end": 570
+            },
+            {
+              "word": "بُوبْ",
+              "start": 630,
+              "end": 1135
+            },
+            {
+              "word": "يَبْتَسِمُ",
+              "start": 1195,
+              "end": 1915
+            },
+            {
+              "word": "ابْتِسَامَةً",
+              "start": 1975,
+              "end": 2695
+            },
+            {
+              "word": "كَبِيرَةً:",
+              "start": 2755,
+              "end": 3595
+            },
+            {
+              "word": "يَا",
+              "start": 3655,
+              "end": 4030
+            },
+            {
+              "word": "لَهَا",
+              "start": 4090,
+              "end": 4595
+            },
+            {
+              "word": "مِنْ",
+              "start": 4655,
+              "end": 5095
+            },
+            {
+              "word": "قُبَّعَةٍ",
+              "start": 5155,
+              "end": 5875
+            },
+            {
+              "word": "جَمِيلَةٍ!",
+              "start": 5935,
+              "end": 6775
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 10,
+      "pod_pages_ltr": [
+        20,
+        21
+      ],
+      "pod_pages_rtl": [
+        5,
+        4
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Quiet balcony and window composition flips gently.",
+      "layers": {
+        "background": "assets/story_04/spread_10/bg_layer.png",
+        "character": {
+          "file": "assets/story_04/spread_10/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "gentle_breathe",
+            "sfx": "assets/sfx/lullaby_chime.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_night_lamp",
+          "file": "assets/story_04/spread_10/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "soft_glow",
+            "sfx": "assets/sfx/night_cricket.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Bonne nuit Paris... Le vent se repose aussi.",
+          "audio_file": "assets/story_04/audio/fr/spread_10.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Bonne",
+              "start": 0,
+              "end": 505
+            },
+            {
+              "word": "nuit",
+              "start": 565,
+              "end": 1005
+            },
+            {
+              "word": "Paris...",
+              "start": 1065,
+              "end": 1885
+            },
+            {
+              "word": "Le",
+              "start": 1945,
+              "end": 2255
+            },
+            {
+              "word": "vent",
+              "start": 2315,
+              "end": 2755
+            },
+            {
+              "word": "se",
+              "start": 2815,
+              "end": 3125
+            },
+            {
+              "word": "repose",
+              "start": 3185,
+              "end": 3755
+            },
+            {
+              "word": "aussi.",
+              "start": 3815,
+              "end": 4505
+            }
+          ]
+        },
+        "en": {
+          "text": "Goodnight Paris... The wind is resting too.",
+          "audio_file": "assets/story_04/audio/en/spread_10.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Goodnight",
+              "start": 0,
+              "end": 720
+            },
+            {
+              "word": "Paris...",
+              "start": 780,
+              "end": 1600
+            },
+            {
+              "word": "The",
+              "start": 1660,
+              "end": 2035
+            },
+            {
+              "word": "wind",
+              "start": 2095,
+              "end": 2535
+            },
+            {
+              "word": "is",
+              "start": 2595,
+              "end": 2905
+            },
+            {
+              "word": "resting",
+              "start": 2965,
+              "end": 3600
+            },
+            {
+              "word": "too.",
+              "start": 3660,
+              "end": 4220
+            }
+          ]
+        },
+        "ar": {
+          "text": "تُصْبِحِينَ عَلَى خَيْرٍ يَا بَارِيسُ... الرِّيحُ تَسْتَرِيحُ أَيْضًا.",
+          "audio_file": "assets/story_04/audio/ar/spread_10.mp3",
+          "word_timings_ms": [
+            {
+              "word": "تُصْبِحِينَ",
+              "start": 0,
+              "end": 720
+            },
+            {
+              "word": "عَلَى",
+              "start": 780,
+              "end": 1285
+            },
+            {
+              "word": "خَيْرٍ",
+              "start": 1345,
+              "end": 1915
+            },
+            {
+              "word": "يَا",
+              "start": 1975,
+              "end": 2350
+            },
+            {
+              "word": "بَارِيسُ...",
+              "start": 2410,
+              "end": 3250
+            },
+            {
+              "word": "الرِّيحُ",
+              "start": 3310,
+              "end": 4010
+            },
+            {
+              "word": "تَسْتَرِيحُ",
+              "start": 4070,
+              "end": 4790
+            },
+            {
+              "word": "أَيْضًا.",
+              "start": 4850,
+              "end": 5670
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 11,
+      "pod_pages_ltr": [
+        22,
+        23
+      ],
+      "pod_pages_rtl": [
+        3,
+        2
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Modular 2x2 grid reads right-to-left in Arabic.",
+      "layers": {
+        "background": "assets/story_04/spread_11/bg_layer.png",
+        "character": {
+          "file": "assets/story_04/spread_11/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "head_bob",
+            "sfx": "assets/sfx/chime_soft.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_find_grid",
+          "file": "assets/story_04/spread_11/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "pop_pulse",
+            "sfx": "assets/sfx/pop_soft.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Cherche et montre : le chapeau, le pont, la feuille et le pigeon !",
+          "audio_file": "assets/story_04/audio/fr/spread_11.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Cherche",
+              "start": 0,
+              "end": 635
+            },
+            {
+              "word": "et",
+              "start": 695,
+              "end": 1005
+            },
+            {
+              "word": "montre",
+              "start": 1065,
+              "end": 1635
+            },
+            {
+              "word": ":",
+              "start": 1695,
+              "end": 2075
+            },
+            {
+              "word": "le",
+              "start": 2135,
+              "end": 2445
+            },
+            {
+              "word": "chapeau,",
+              "start": 2505,
+              "end": 3205
+            },
+            {
+              "word": "le",
+              "start": 3265,
+              "end": 3575
+            },
+            {
+              "word": "pont,",
+              "start": 3635,
+              "end": 4140
+            },
+            {
+              "word": "la",
+              "start": 4200,
+              "end": 4510
+            },
+            {
+              "word": "feuille",
+              "start": 4570,
+              "end": 5205
+            },
+            {
+              "word": "et",
+              "start": 5265,
+              "end": 5575
+            },
+            {
+              "word": "le",
+              "start": 5635,
+              "end": 5945
+            },
+            {
+              "word": "pigeon",
+              "start": 6005,
+              "end": 6575
+            },
+            {
+              "word": "!",
+              "start": 6635,
+              "end": 7015
+            }
+          ]
+        },
+        "en": {
+          "text": "Look and find: the hat, the bridge, the leaf, and the pigeon!",
+          "audio_file": "assets/story_04/audio/en/spread_11.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Look",
+              "start": 0,
+              "end": 440
+            },
+            {
+              "word": "and",
+              "start": 500,
+              "end": 875
+            },
+            {
+              "word": "find:",
+              "start": 935,
+              "end": 1560
+            },
+            {
+              "word": "the",
+              "start": 1620,
+              "end": 1995
+            },
+            {
+              "word": "hat,",
+              "start": 2055,
+              "end": 2495
+            },
+            {
+              "word": "the",
+              "start": 2555,
+              "end": 2930
+            },
+            {
+              "word": "bridge,",
+              "start": 2990,
+              "end": 3625
+            },
+            {
+              "word": "the",
+              "start": 3685,
+              "end": 4060
+            },
+            {
+              "word": "leaf,",
+              "start": 4120,
+              "end": 4625
+            },
+            {
+              "word": "and",
+              "start": 4685,
+              "end": 5060
+            },
+            {
+              "word": "the",
+              "start": 5120,
+              "end": 5495
+            },
+            {
+              "word": "pigeon!",
+              "start": 5555,
+              "end": 6310
+            }
+          ]
+        },
+        "ar": {
+          "text": "ابْحَثْ وَأَشِرْ: الْقُبَّعَةُ، الْجِسْرُ، الْوَرَقَةُ وَالْحَمَامَةُ!",
+          "audio_file": "assets/story_04/audio/ar/spread_11.mp3",
+          "word_timings_ms": [
+            {
+              "word": "ابْحَثْ",
+              "start": 0,
+              "end": 635
+            },
+            {
+              "word": "وَأَشِرْ:",
+              "start": 695,
+              "end": 1535
+            },
+            {
+              "word": "الْقُبَّعَةُ،",
+              "start": 1595,
+              "end": 2315
+            },
+            {
+              "word": "الْجِسْرُ،",
+              "start": 2375,
+              "end": 3095
+            },
+            {
+              "word": "الْوَرَقَةُ",
+              "start": 3155,
+              "end": 3875
+            },
+            {
+              "word": "وَالْحَمَامَةُ!",
+              "start": 3935,
+              "end": 4775
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

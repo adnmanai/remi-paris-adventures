@@ -1,0 +1,2083 @@
+{
+  "schema_version": "1.0.0",
+  "series_id": "remi_paris_adventures_0_3",
+  "story_id": "story_05",
+  "age_range": "0-3",
+  "trim_size_inches": {
+    "width": 8.5,
+    "height": 8.5,
+    "bleed": 0.125
+  },
+  "pod_page_count": 24,
+  "default_language": "fr",
+  "supported_languages": [
+    {
+      "code": "fr",
+      "direction": "ltr",
+      "font_family": "Fredoka",
+      "isbn_print": "978-2-02-145601-1",
+      "title": "Bonne Nuit sur les Toits de Paris"
+    },
+    {
+      "code": "en",
+      "direction": "ltr",
+      "font_family": "Fredoka",
+      "isbn_print": "978-2-02-145602-8",
+      "title": "Goodnight Over Parisian Rooftops"
+    },
+    {
+      "code": "ar",
+      "direction": "rtl",
+      "vocalized_tashkeel": true,
+      "font_family": "Readex Pro",
+      "isbn_print": "978-2-02-145603-5",
+      "title": "تُصْبِحُونَ عَلَى خَيْرٍ فَوْقَ أَسْطُحِ بَارِيسَ"
+    }
+  ],
+  "spreads": [
+    {
+      "spread_number": 1,
+      "pod_pages_ltr": [
+        2,
+        3
+      ],
+      "pod_pages_rtl": [
+        23,
+        22
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Rooftop window sunset flips right-to-left cleanly.",
+      "layers": {
+        "background": "assets/story_05/spread_01/bg_layer.png",
+        "character": {
+          "file": "assets/story_05/spread_01/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "tail_wag_bounce",
+            "sfx": "assets/sfx/remi_giggle.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_streetlamp",
+          "file": "assets/story_05/spread_01/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "soft_glow",
+            "sfx": "assets/sfx/chime_soft.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Le soleil se couche... Les lumières de Paris s'allument !",
+          "audio_file": "assets/story_05/audio/fr/spread_01.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Le",
+              "start": 0,
+              "end": 310
+            },
+            {
+              "word": "soleil",
+              "start": 370,
+              "end": 940
+            },
+            {
+              "word": "se",
+              "start": 1000,
+              "end": 1310
+            },
+            {
+              "word": "couche...",
+              "start": 1370,
+              "end": 2210
+            },
+            {
+              "word": "Les",
+              "start": 2270,
+              "end": 2645
+            },
+            {
+              "word": "lumières",
+              "start": 2705,
+              "end": 3405
+            },
+            {
+              "word": "de",
+              "start": 3465,
+              "end": 3775
+            },
+            {
+              "word": "Paris",
+              "start": 3835,
+              "end": 4340
+            },
+            {
+              "word": "s'allument",
+              "start": 4400,
+              "end": 5120
+            },
+            {
+              "word": "!",
+              "start": 5180,
+              "end": 5560
+            }
+          ]
+        },
+        "en": {
+          "text": "The sun goes down... The lights of Paris twinkle on!",
+          "audio_file": "assets/story_05/audio/en/spread_01.mp3",
+          "word_timings_ms": [
+            {
+              "word": "The",
+              "start": 0,
+              "end": 375
+            },
+            {
+              "word": "sun",
+              "start": 435,
+              "end": 810
+            },
+            {
+              "word": "goes",
+              "start": 870,
+              "end": 1310
+            },
+            {
+              "word": "down...",
+              "start": 1370,
+              "end": 2125
+            },
+            {
+              "word": "The",
+              "start": 2185,
+              "end": 2560
+            },
+            {
+              "word": "lights",
+              "start": 2620,
+              "end": 3190
+            },
+            {
+              "word": "of",
+              "start": 3250,
+              "end": 3560
+            },
+            {
+              "word": "Paris",
+              "start": 3620,
+              "end": 4125
+            },
+            {
+              "word": "twinkle",
+              "start": 4185,
+              "end": 4820
+            },
+            {
+              "word": "on!",
+              "start": 4880,
+              "end": 5375
+            }
+          ]
+        },
+        "ar": {
+          "text": "الشَّمْسُ تَغْرُبُ... أَنْوَارُ بَارِيسَ تُضِيءُ!",
+          "audio_file": "assets/story_05/audio/ar/spread_01.mp3",
+          "word_timings_ms": [
+            {
+              "word": "الشَّمْسُ",
+              "start": 0,
+              "end": 720
+            },
+            {
+              "word": "تَغْرُبُ...",
+              "start": 780,
+              "end": 1620
+            },
+            {
+              "word": "أَنْوَارُ",
+              "start": 1680,
+              "end": 2400
+            },
+            {
+              "word": "بَارِيسَ",
+              "start": 2460,
+              "end": 3160
+            },
+            {
+              "word": "تُضِيءُ!",
+              "start": 3220,
+              "end": 4040
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 2,
+      "pod_pages_ltr": [
+        4,
+        5
+      ],
+      "pod_pages_rtl": [
+        21,
+        20
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Bakery facade and lantern flip cleanly right-to-left.",
+      "layers": {
+        "background": "assets/story_05/spread_02/bg_layer.png",
+        "character": {
+          "file": "assets/story_05/spread_02/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "gentle_breathe",
+            "sfx": "assets/sfx/cat_purr.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_bakery_lantern",
+          "file": "assets/story_05/spread_02/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "warm_flicker",
+            "sfx": "assets/sfx/lullaby_chime.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Bonne nuit, boulangerie Le Petit Délice !",
+          "audio_file": "assets/story_05/audio/fr/spread_02.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Bonne",
+              "start": 0,
+              "end": 505
+            },
+            {
+              "word": "nuit,",
+              "start": 565,
+              "end": 1070
+            },
+            {
+              "word": "boulangerie",
+              "start": 1130,
+              "end": 1850
+            },
+            {
+              "word": "Le",
+              "start": 1910,
+              "end": 2220
+            },
+            {
+              "word": "Petit",
+              "start": 2280,
+              "end": 2785
+            },
+            {
+              "word": "Délice",
+              "start": 2845,
+              "end": 3415
+            },
+            {
+              "word": "!",
+              "start": 3475,
+              "end": 3855
+            }
+          ]
+        },
+        "en": {
+          "text": "Goodnight, Le Petit Délice bakery!",
+          "audio_file": "assets/story_05/audio/en/spread_02.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Goodnight,",
+              "start": 0,
+              "end": 720
+            },
+            {
+              "word": "Le",
+              "start": 780,
+              "end": 1090
+            },
+            {
+              "word": "Petit",
+              "start": 1150,
+              "end": 1655
+            },
+            {
+              "word": "Délice",
+              "start": 1715,
+              "end": 2285
+            },
+            {
+              "word": "bakery!",
+              "start": 2345,
+              "end": 3100
+            }
+          ]
+        },
+        "ar": {
+          "text": "تُصْبِحِينَ عَلَى خَيْرٍ يَا مَخْبَزُ!",
+          "audio_file": "assets/story_05/audio/ar/spread_02.mp3",
+          "word_timings_ms": [
+            {
+              "word": "تُصْبِحِينَ",
+              "start": 0,
+              "end": 720
+            },
+            {
+              "word": "عَلَى",
+              "start": 780,
+              "end": 1285
+            },
+            {
+              "word": "خَيْرٍ",
+              "start": 1345,
+              "end": 1915
+            },
+            {
+              "word": "يَا",
+              "start": 1975,
+              "end": 2350
+            },
+            {
+              "word": "مَخْبَزُ!",
+              "start": 2410,
+              "end": 3250
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 3,
+      "pod_pages_ltr": [
+        6,
+        7
+      ],
+      "pod_pages_rtl": [
+        19,
+        18
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Bedroom quilt and moon nightlight flip cleanly.",
+      "layers": {
+        "background": "assets/story_05/spread_03/bg_layer.png",
+        "character": {
+          "file": "assets/story_05/spread_03/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "roly_poly_roll",
+            "sfx": "assets/sfx/bao_munch.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_moon_lamp",
+          "file": "assets/story_05/spread_03/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "soft_glow",
+            "sfx": "assets/sfx/lullaby_chime.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Chut... Bao le panda ferme ses grands yeux tout doux.",
+          "audio_file": "assets/story_05/audio/fr/spread_03.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Chut...",
+              "start": 0,
+              "end": 755
+            },
+            {
+              "word": "Bao",
+              "start": 815,
+              "end": 1190
+            },
+            {
+              "word": "le",
+              "start": 1250,
+              "end": 1560
+            },
+            {
+              "word": "panda",
+              "start": 1620,
+              "end": 2125
+            },
+            {
+              "word": "ferme",
+              "start": 2185,
+              "end": 2690
+            },
+            {
+              "word": "ses",
+              "start": 2750,
+              "end": 3125
+            },
+            {
+              "word": "grands",
+              "start": 3185,
+              "end": 3755
+            },
+            {
+              "word": "yeux",
+              "start": 3815,
+              "end": 4255
+            },
+            {
+              "word": "tout",
+              "start": 4315,
+              "end": 4755
+            },
+            {
+              "word": "doux.",
+              "start": 4815,
+              "end": 5440
+            }
+          ]
+        },
+        "en": {
+          "text": "Shh... Bao the panda closes his big gentle eyes.",
+          "audio_file": "assets/story_05/audio/en/spread_03.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Shh...",
+              "start": 0,
+              "end": 690
+            },
+            {
+              "word": "Bao",
+              "start": 750,
+              "end": 1125
+            },
+            {
+              "word": "the",
+              "start": 1185,
+              "end": 1560
+            },
+            {
+              "word": "panda",
+              "start": 1620,
+              "end": 2125
+            },
+            {
+              "word": "closes",
+              "start": 2185,
+              "end": 2755
+            },
+            {
+              "word": "his",
+              "start": 2815,
+              "end": 3190
+            },
+            {
+              "word": "big",
+              "start": 3250,
+              "end": 3625
+            },
+            {
+              "word": "gentle",
+              "start": 3685,
+              "end": 4255
+            },
+            {
+              "word": "eyes.",
+              "start": 4315,
+              "end": 4940
+            }
+          ]
+        },
+        "ar": {
+          "text": "هُشْ... بَاوْ يُغْمِضُ عَيْنَيْهِ النَّاعِمَتَيْنِ.",
+          "audio_file": "assets/story_05/audio/ar/spread_03.mp3",
+          "word_timings_ms": [
+            {
+              "word": "هُشْ...",
+              "start": 0,
+              "end": 755
+            },
+            {
+              "word": "بَاوْ",
+              "start": 815,
+              "end": 1320
+            },
+            {
+              "word": "يُغْمِضُ",
+              "start": 1380,
+              "end": 2080
+            },
+            {
+              "word": "عَيْنَيْهِ",
+              "start": 2140,
+              "end": 2860
+            },
+            {
+              "word": "النَّاعِمَتَيْنِ.",
+              "start": 2920,
+              "end": 3760
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 4,
+      "pod_pages_ltr": [
+        8,
+        9
+      ],
+      "pod_pages_rtl": [
+        17,
+        16
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Seine bank resting pose mirrors cleanly.",
+      "layers": {
+        "background": "assets/story_05/spread_04/bg_layer.png",
+        "character": {
+          "file": "assets/story_05/spread_04/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "chomp_smile",
+            "sfx": "assets/sfx/coco_splash.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_water_lilies",
+          "file": "assets/story_05/spread_04/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "gentle_bob",
+            "sfx": "assets/sfx/water_calm.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Bonne nuit, Coco ! Plus de plouf pour ce soir !",
+          "audio_file": "assets/story_05/audio/fr/spread_04.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Bonne",
+              "start": 0,
+              "end": 505
+            },
+            {
+              "word": "nuit,",
+              "start": 565,
+              "end": 1070
+            },
+            {
+              "word": "Coco",
+              "start": 1130,
+              "end": 1570
+            },
+            {
+              "word": "!",
+              "start": 1630,
+              "end": 2010
+            },
+            {
+              "word": "Plus",
+              "start": 2070,
+              "end": 2510
+            },
+            {
+              "word": "de",
+              "start": 2570,
+              "end": 2880
+            },
+            {
+              "word": "plouf",
+              "start": 2940,
+              "end": 3445
+            },
+            {
+              "word": "pour",
+              "start": 3505,
+              "end": 3945
+            },
+            {
+              "word": "ce",
+              "start": 4005,
+              "end": 4315
+            },
+            {
+              "word": "soir",
+              "start": 4375,
+              "end": 4815
+            },
+            {
+              "word": "!",
+              "start": 4875,
+              "end": 5255
+            }
+          ]
+        },
+        "en": {
+          "text": "Goodnight, Coco! No more splashes tonight!",
+          "audio_file": "assets/story_05/audio/en/spread_04.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Goodnight,",
+              "start": 0,
+              "end": 720
+            },
+            {
+              "word": "Coco!",
+              "start": 780,
+              "end": 1405
+            },
+            {
+              "word": "No",
+              "start": 1465,
+              "end": 1775
+            },
+            {
+              "word": "more",
+              "start": 1835,
+              "end": 2275
+            },
+            {
+              "word": "splashes",
+              "start": 2335,
+              "end": 3035
+            },
+            {
+              "word": "tonight!",
+              "start": 3095,
+              "end": 3915
+            }
+          ]
+        },
+        "ar": {
+          "text": "تُصْبِحُ عَلَى خَيْرٍ يَا كُوكُو! لَا مَزِيدَ مِنَ الطَّشِّ اللَّيْلَةَ!",
+          "audio_file": "assets/story_05/audio/ar/spread_04.mp3",
+          "word_timings_ms": [
+            {
+              "word": "تُصْبِحُ",
+              "start": 0,
+              "end": 700
+            },
+            {
+              "word": "عَلَى",
+              "start": 760,
+              "end": 1265
+            },
+            {
+              "word": "خَيْرٍ",
+              "start": 1325,
+              "end": 1895
+            },
+            {
+              "word": "يَا",
+              "start": 1955,
+              "end": 2330
+            },
+            {
+              "word": "كُوكُو!",
+              "start": 2390,
+              "end": 3145
+            },
+            {
+              "word": "لَا",
+              "start": 3205,
+              "end": 3580
+            },
+            {
+              "word": "مَزِيدَ",
+              "start": 3640,
+              "end": 4275
+            },
+            {
+              "word": "مِنَ",
+              "start": 4335,
+              "end": 4775
+            },
+            {
+              "word": "الطَّشِّ",
+              "start": 4835,
+              "end": 5535
+            },
+            {
+              "word": "اللَّيْلَةَ!",
+              "start": 5595,
+              "end": 6435
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 5,
+      "pod_pages_ltr": [
+        10,
+        11
+      ],
+      "pod_pages_rtl": [
+        15,
+        14
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Single glowing bubble drifts upward smoothly.",
+      "layers": {
+        "background": "assets/story_05/spread_05/bg_layer.png",
+        "character": {
+          "file": "assets/story_05/spread_05/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "belly_bounce",
+            "sfx": "assets/sfx/hippo_snore_bubble.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_last_bubble",
+          "file": "assets/story_05/spread_05/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "float_drift",
+            "sfx": "assets/sfx/bubble_pop_soft.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Hippo-Bop bâille très fort... Bonne nuit, bulles de savon !",
+          "audio_file": "assets/story_05/audio/fr/spread_05.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Hippo-Bop",
+              "start": 0,
+              "end": 720
+            },
+            {
+              "word": "bâille",
+              "start": 780,
+              "end": 1350
+            },
+            {
+              "word": "très",
+              "start": 1410,
+              "end": 1850
+            },
+            {
+              "word": "fort...",
+              "start": 1910,
+              "end": 2665
+            },
+            {
+              "word": "Bonne",
+              "start": 2725,
+              "end": 3230
+            },
+            {
+              "word": "nuit,",
+              "start": 3290,
+              "end": 3795
+            },
+            {
+              "word": "bulles",
+              "start": 3855,
+              "end": 4425
+            },
+            {
+              "word": "de",
+              "start": 4485,
+              "end": 4795
+            },
+            {
+              "word": "savon",
+              "start": 4855,
+              "end": 5360
+            },
+            {
+              "word": "!",
+              "start": 5420,
+              "end": 5800
+            }
+          ]
+        },
+        "en": {
+          "text": "Hippo-Bop gives a big yawn... Goodnight, soap bubbles!",
+          "audio_file": "assets/story_05/audio/en/spread_05.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Hippo-Bop",
+              "start": 0,
+              "end": 720
+            },
+            {
+              "word": "gives",
+              "start": 780,
+              "end": 1285
+            },
+            {
+              "word": "a",
+              "start": 1345,
+              "end": 1605
+            },
+            {
+              "word": "big",
+              "start": 1665,
+              "end": 2040
+            },
+            {
+              "word": "yawn...",
+              "start": 2100,
+              "end": 2855
+            },
+            {
+              "word": "Goodnight,",
+              "start": 2915,
+              "end": 3635
+            },
+            {
+              "word": "soap",
+              "start": 3695,
+              "end": 4135
+            },
+            {
+              "word": "bubbles!",
+              "start": 4195,
+              "end": 5015
+            }
+          ]
+        },
+        "ar": {
+          "text": "هِيبُو بُوبْ يَتَثَاءَبُ... تُصْبِحُ عَلَى خَيْرٍ يَا فُقَّاعَاتِ الصَّابُونِ!",
+          "audio_file": "assets/story_05/audio/ar/spread_05.mp3",
+          "word_timings_ms": [
+            {
+              "word": "هِيبُو",
+              "start": 0,
+              "end": 570
+            },
+            {
+              "word": "بُوبْ",
+              "start": 630,
+              "end": 1135
+            },
+            {
+              "word": "يَتَثَاءَبُ...",
+              "start": 1195,
+              "end": 2035
+            },
+            {
+              "word": "تُصْبِحُ",
+              "start": 2095,
+              "end": 2795
+            },
+            {
+              "word": "عَلَى",
+              "start": 2855,
+              "end": 3360
+            },
+            {
+              "word": "خَيْرٍ",
+              "start": 3420,
+              "end": 3990
+            },
+            {
+              "word": "يَا",
+              "start": 4050,
+              "end": 4425
+            },
+            {
+              "word": "فُقَّاعَاتِ",
+              "start": 4485,
+              "end": 5205
+            },
+            {
+              "word": "الصَّابُونِ!",
+              "start": 5265,
+              "end": 6105
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 6,
+      "pod_pages_ltr": [
+        12,
+        13
+      ],
+      "pod_pages_rtl": [
+        13,
+        12
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Rooftop nest under stars flips cleanly.",
+      "layers": {
+        "background": "assets/story_05/spread_06/bg_layer.png",
+        "character": {
+          "file": "assets/story_05/spread_06/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "wing_flutter",
+            "sfx": "assets/sfx/pipo_chirp.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_fireflies",
+          "file": "assets/story_05/spread_06/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "sparkle_float",
+            "sfx": "assets/sfx/chime_soft.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Regarde les étoiles qui brillent avec Pipo et Gaston !",
+          "audio_file": "assets/story_05/audio/fr/spread_06.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Regarde",
+              "start": 0,
+              "end": 635
+            },
+            {
+              "word": "les",
+              "start": 695,
+              "end": 1070
+            },
+            {
+              "word": "étoiles",
+              "start": 1130,
+              "end": 1765
+            },
+            {
+              "word": "qui",
+              "start": 1825,
+              "end": 2200
+            },
+            {
+              "word": "brillent",
+              "start": 2260,
+              "end": 2960
+            },
+            {
+              "word": "avec",
+              "start": 3020,
+              "end": 3460
+            },
+            {
+              "word": "Pipo",
+              "start": 3520,
+              "end": 3960
+            },
+            {
+              "word": "et",
+              "start": 4020,
+              "end": 4330
+            },
+            {
+              "word": "Gaston",
+              "start": 4390,
+              "end": 4960
+            },
+            {
+              "word": "!",
+              "start": 5020,
+              "end": 5400
+            }
+          ]
+        },
+        "en": {
+          "text": "Look at the stars twinkling with Pipo and Gaston!",
+          "audio_file": "assets/story_05/audio/en/spread_06.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Look",
+              "start": 0,
+              "end": 440
+            },
+            {
+              "word": "at",
+              "start": 500,
+              "end": 810
+            },
+            {
+              "word": "the",
+              "start": 870,
+              "end": 1245
+            },
+            {
+              "word": "stars",
+              "start": 1305,
+              "end": 1810
+            },
+            {
+              "word": "twinkling",
+              "start": 1870,
+              "end": 2590
+            },
+            {
+              "word": "with",
+              "start": 2650,
+              "end": 3090
+            },
+            {
+              "word": "Pipo",
+              "start": 3150,
+              "end": 3590
+            },
+            {
+              "word": "and",
+              "start": 3650,
+              "end": 4025
+            },
+            {
+              "word": "Gaston!",
+              "start": 4085,
+              "end": 4840
+            }
+          ]
+        },
+        "ar": {
+          "text": "اُنْظُرْ إِلَى النُّجُومِ الَّتِي تَتَلَأْلَأُ مَعَ بِيبُو وَغَاسْتُونْ!",
+          "audio_file": "assets/story_05/audio/ar/spread_06.mp3",
+          "word_timings_ms": [
+            {
+              "word": "اُنْظُرْ",
+              "start": 0,
+              "end": 700
+            },
+            {
+              "word": "إِلَى",
+              "start": 760,
+              "end": 1265
+            },
+            {
+              "word": "النُّجُومِ",
+              "start": 1325,
+              "end": 2045
+            },
+            {
+              "word": "الَّتِي",
+              "start": 2105,
+              "end": 2740
+            },
+            {
+              "word": "تَتَلَأْلَأُ",
+              "start": 2800,
+              "end": 3520
+            },
+            {
+              "word": "مَعَ",
+              "start": 3580,
+              "end": 4020
+            },
+            {
+              "word": "بِيبُو",
+              "start": 4080,
+              "end": 4650
+            },
+            {
+              "word": "وَغَاسْتُونْ!",
+              "start": 4710,
+              "end": 5550
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 7,
+      "pod_pages_ltr": [
+        14,
+        15
+      ],
+      "pod_pages_rtl": [
+        11,
+        10
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Smiling moon and waving balcony flip right-to-left.",
+      "layers": {
+        "background": "assets/story_05/spread_07/bg_layer.png",
+        "character": {
+          "file": "assets/story_05/spread_07/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "tail_wag_bounce",
+            "sfx": "assets/sfx/remi_giggle.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_round_moon",
+          "file": "assets/story_05/spread_07/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "soft_glow",
+            "sfx": "assets/sfx/lullaby_chime.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Bonne nuit, lune ronde ! Merci pour ta douce lumière.",
+          "audio_file": "assets/story_05/audio/fr/spread_07.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Bonne",
+              "start": 0,
+              "end": 505
+            },
+            {
+              "word": "nuit,",
+              "start": 565,
+              "end": 1070
+            },
+            {
+              "word": "lune",
+              "start": 1130,
+              "end": 1570
+            },
+            {
+              "word": "ronde",
+              "start": 1630,
+              "end": 2135
+            },
+            {
+              "word": "!",
+              "start": 2195,
+              "end": 2575
+            },
+            {
+              "word": "Merci",
+              "start": 2635,
+              "end": 3140
+            },
+            {
+              "word": "pour",
+              "start": 3200,
+              "end": 3640
+            },
+            {
+              "word": "ta",
+              "start": 3700,
+              "end": 4010
+            },
+            {
+              "word": "douce",
+              "start": 4070,
+              "end": 4575
+            },
+            {
+              "word": "lumière.",
+              "start": 4635,
+              "end": 5455
+            }
+          ]
+        },
+        "en": {
+          "text": "Goodnight, round moon! Thank you for your gentle light.",
+          "audio_file": "assets/story_05/audio/en/spread_07.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Goodnight,",
+              "start": 0,
+              "end": 720
+            },
+            {
+              "word": "round",
+              "start": 780,
+              "end": 1285
+            },
+            {
+              "word": "moon!",
+              "start": 1345,
+              "end": 1970
+            },
+            {
+              "word": "Thank",
+              "start": 2030,
+              "end": 2535
+            },
+            {
+              "word": "you",
+              "start": 2595,
+              "end": 2970
+            },
+            {
+              "word": "for",
+              "start": 3030,
+              "end": 3405
+            },
+            {
+              "word": "your",
+              "start": 3465,
+              "end": 3905
+            },
+            {
+              "word": "gentle",
+              "start": 3965,
+              "end": 4535
+            },
+            {
+              "word": "light.",
+              "start": 4595,
+              "end": 5285
+            }
+          ]
+        },
+        "ar": {
+          "text": "تُصْبِحِينَ عَلَى خَيْرٍ يَا قَمَرُ! شُكْرًا عَلَى نُورِكَ اللَّطِيفِ.",
+          "audio_file": "assets/story_05/audio/ar/spread_07.mp3",
+          "word_timings_ms": [
+            {
+              "word": "تُصْبِحِينَ",
+              "start": 0,
+              "end": 720
+            },
+            {
+              "word": "عَلَى",
+              "start": 780,
+              "end": 1285
+            },
+            {
+              "word": "خَيْرٍ",
+              "start": 1345,
+              "end": 1915
+            },
+            {
+              "word": "يَا",
+              "start": 1975,
+              "end": 2350
+            },
+            {
+              "word": "قَمَرُ!",
+              "start": 2410,
+              "end": 3165
+            },
+            {
+              "word": "شُكْرًا",
+              "start": 3225,
+              "end": 3860
+            },
+            {
+              "word": "عَلَى",
+              "start": 3920,
+              "end": 4425
+            },
+            {
+              "word": "نُورِكَ",
+              "start": 4485,
+              "end": 5120
+            },
+            {
+              "word": "اللَّطِيفِ.",
+              "start": 5180,
+              "end": 6020
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 8,
+      "pod_pages_ltr": [
+        16,
+        17
+      ],
+      "pod_pages_rtl": [
+        9,
+        8
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Cozy bed and plush fox doudou flip cleanly.",
+      "layers": {
+        "background": "assets/story_05/spread_08/bg_layer.png",
+        "character": {
+          "file": "assets/story_05/spread_08/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "gentle_breathe",
+            "sfx": "assets/sfx/lullaby_chime.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_fox_doudou",
+          "file": "assets/story_05/spread_08/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "snuggle_bounce",
+            "sfx": "assets/sfx/cloth_flutter.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Rémi enfile son doudou et se glisse sous les draps.",
+          "audio_file": "assets/story_05/audio/fr/spread_08.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Rémi",
+              "start": 0,
+              "end": 440
+            },
+            {
+              "word": "enfile",
+              "start": 500,
+              "end": 1070
+            },
+            {
+              "word": "son",
+              "start": 1130,
+              "end": 1505
+            },
+            {
+              "word": "doudou",
+              "start": 1565,
+              "end": 2135
+            },
+            {
+              "word": "et",
+              "start": 2195,
+              "end": 2505
+            },
+            {
+              "word": "se",
+              "start": 2565,
+              "end": 2875
+            },
+            {
+              "word": "glisse",
+              "start": 2935,
+              "end": 3505
+            },
+            {
+              "word": "sous",
+              "start": 3565,
+              "end": 4005
+            },
+            {
+              "word": "les",
+              "start": 4065,
+              "end": 4440
+            },
+            {
+              "word": "draps.",
+              "start": 4500,
+              "end": 5190
+            }
+          ]
+        },
+        "en": {
+          "text": "Rémi hugs his blankie and snuggles under the covers.",
+          "audio_file": "assets/story_05/audio/en/spread_08.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Rémi",
+              "start": 0,
+              "end": 440
+            },
+            {
+              "word": "hugs",
+              "start": 500,
+              "end": 940
+            },
+            {
+              "word": "his",
+              "start": 1000,
+              "end": 1375
+            },
+            {
+              "word": "blankie",
+              "start": 1435,
+              "end": 2070
+            },
+            {
+              "word": "and",
+              "start": 2130,
+              "end": 2505
+            },
+            {
+              "word": "snuggles",
+              "start": 2565,
+              "end": 3265
+            },
+            {
+              "word": "under",
+              "start": 3325,
+              "end": 3830
+            },
+            {
+              "word": "the",
+              "start": 3890,
+              "end": 4265
+            },
+            {
+              "word": "covers.",
+              "start": 4325,
+              "end": 5080
+            }
+          ]
+        },
+        "ar": {
+          "text": "رِيمِي يَحْتَضِنُ لُعْبَتَهُ وَيَتَدَثَّرُ تَحْتَ الْغِطَاءِ.",
+          "audio_file": "assets/story_05/audio/ar/spread_08.mp3",
+          "word_timings_ms": [
+            {
+              "word": "رِيمِي",
+              "start": 0,
+              "end": 570
+            },
+            {
+              "word": "يَحْتَضِنُ",
+              "start": 630,
+              "end": 1350
+            },
+            {
+              "word": "لُعْبَتَهُ",
+              "start": 1410,
+              "end": 2130
+            },
+            {
+              "word": "وَيَتَدَثَّرُ",
+              "start": 2190,
+              "end": 2910
+            },
+            {
+              "word": "تَحْتَ",
+              "start": 2970,
+              "end": 3540
+            },
+            {
+              "word": "الْغِطَاءِ.",
+              "start": 3600,
+              "end": 4440
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 9,
+      "pod_pages_ltr": [
+        18,
+        19
+      ],
+      "pod_pages_rtl": [
+        7,
+        6
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Symmetric panoramic Parisian night skyline.",
+      "layers": {
+        "background": "assets/story_05/spread_09/bg_layer.png",
+        "character": {
+          "file": "assets/story_05/spread_09/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "gentle_breathe",
+            "sfx": "assets/sfx/lullaby_chime.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_gold_stars",
+          "file": "assets/story_05/spread_09/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "sparkle_float",
+            "sfx": "assets/sfx/chime_soft.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Tout Paris dort en silence... Fais de beaux rêves !",
+          "audio_file": "assets/story_05/audio/fr/spread_09.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Tout",
+              "start": 0,
+              "end": 440
+            },
+            {
+              "word": "Paris",
+              "start": 500,
+              "end": 1005
+            },
+            {
+              "word": "dort",
+              "start": 1065,
+              "end": 1505
+            },
+            {
+              "word": "en",
+              "start": 1565,
+              "end": 1875
+            },
+            {
+              "word": "silence...",
+              "start": 1935,
+              "end": 2775
+            },
+            {
+              "word": "Fais",
+              "start": 2835,
+              "end": 3275
+            },
+            {
+              "word": "de",
+              "start": 3335,
+              "end": 3645
+            },
+            {
+              "word": "beaux",
+              "start": 3705,
+              "end": 4210
+            },
+            {
+              "word": "rêves",
+              "start": 4270,
+              "end": 4775
+            },
+            {
+              "word": "!",
+              "start": 4835,
+              "end": 5215
+            }
+          ]
+        },
+        "en": {
+          "text": "All of Paris sleeps in peace... Sweet dreams!",
+          "audio_file": "assets/story_05/audio/en/spread_09.mp3",
+          "word_timings_ms": [
+            {
+              "word": "All",
+              "start": 0,
+              "end": 375
+            },
+            {
+              "word": "of",
+              "start": 435,
+              "end": 745
+            },
+            {
+              "word": "Paris",
+              "start": 805,
+              "end": 1310
+            },
+            {
+              "word": "sleeps",
+              "start": 1370,
+              "end": 1940
+            },
+            {
+              "word": "in",
+              "start": 2000,
+              "end": 2310
+            },
+            {
+              "word": "peace...",
+              "start": 2370,
+              "end": 3190
+            },
+            {
+              "word": "Sweet",
+              "start": 3250,
+              "end": 3755
+            },
+            {
+              "word": "dreams!",
+              "start": 3815,
+              "end": 4570
+            }
+          ]
+        },
+        "ar": {
+          "text": "بَارِيسُ كُلُّهَا تَنَامُ بِسَلَامٍ... أَحْلَامًا سَعِيدَةً!",
+          "audio_file": "assets/story_05/audio/ar/spread_09.mp3",
+          "word_timings_ms": [
+            {
+              "word": "بَارِيسُ",
+              "start": 0,
+              "end": 700
+            },
+            {
+              "word": "كُلُّهَا",
+              "start": 760,
+              "end": 1460
+            },
+            {
+              "word": "تَنَامُ",
+              "start": 1520,
+              "end": 2155
+            },
+            {
+              "word": "بِسَلَامٍ...",
+              "start": 2215,
+              "end": 3055
+            },
+            {
+              "word": "أَحْلَامًا",
+              "start": 3115,
+              "end": 3835
+            },
+            {
+              "word": "سَعِيدَةً!",
+              "start": 3895,
+              "end": 4735
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 10,
+      "pod_pages_ltr": [
+        20,
+        21
+      ],
+      "pod_pages_rtl": [
+        5,
+        4
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Close-up sleeping Rémi flips gently right-to-left.",
+      "layers": {
+        "background": "assets/story_05/spread_10/bg_layer.png",
+        "character": {
+          "file": "assets/story_05/spread_10/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "gentle_breathe",
+            "sfx": "assets/sfx/lullaby_chime.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_mushroom_lamp",
+          "file": "assets/story_05/spread_10/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "soft_glow",
+            "sfx": "assets/sfx/night_cricket.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Bonne nuit, petit Rémi... À demain matin !",
+          "audio_file": "assets/story_05/audio/fr/spread_10.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Bonne",
+              "start": 0,
+              "end": 505
+            },
+            {
+              "word": "nuit,",
+              "start": 565,
+              "end": 1070
+            },
+            {
+              "word": "petit",
+              "start": 1130,
+              "end": 1635
+            },
+            {
+              "word": "Rémi...",
+              "start": 1695,
+              "end": 2450
+            },
+            {
+              "word": "À",
+              "start": 2510,
+              "end": 2770
+            },
+            {
+              "word": "demain",
+              "start": 2830,
+              "end": 3400
+            },
+            {
+              "word": "matin",
+              "start": 3460,
+              "end": 3965
+            },
+            {
+              "word": "!",
+              "start": 4025,
+              "end": 4405
+            }
+          ]
+        },
+        "en": {
+          "text": "Goodnight, little Rémi... See you in the morning!",
+          "audio_file": "assets/story_05/audio/en/spread_10.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Goodnight,",
+              "start": 0,
+              "end": 720
+            },
+            {
+              "word": "little",
+              "start": 780,
+              "end": 1350
+            },
+            {
+              "word": "Rémi...",
+              "start": 1410,
+              "end": 2165
+            },
+            {
+              "word": "See",
+              "start": 2225,
+              "end": 2600
+            },
+            {
+              "word": "you",
+              "start": 2660,
+              "end": 3035
+            },
+            {
+              "word": "in",
+              "start": 3095,
+              "end": 3405
+            },
+            {
+              "word": "the",
+              "start": 3465,
+              "end": 3840
+            },
+            {
+              "word": "morning!",
+              "start": 3900,
+              "end": 4720
+            }
+          ]
+        },
+        "ar": {
+          "text": "تُصْبِحُ عَلَى خَيْرٍ يَا رِيمِي الصَّغِيرَ... نَلْتَقِي غَدًا صَبَاحًا!",
+          "audio_file": "assets/story_05/audio/ar/spread_10.mp3",
+          "word_timings_ms": [
+            {
+              "word": "تُصْبِحُ",
+              "start": 0,
+              "end": 700
+            },
+            {
+              "word": "عَلَى",
+              "start": 760,
+              "end": 1265
+            },
+            {
+              "word": "خَيْرٍ",
+              "start": 1325,
+              "end": 1895
+            },
+            {
+              "word": "يَا",
+              "start": 1955,
+              "end": 2330
+            },
+            {
+              "word": "رِيمِي",
+              "start": 2390,
+              "end": 2960
+            },
+            {
+              "word": "الصَّغِيرَ...",
+              "start": 3020,
+              "end": 3860
+            },
+            {
+              "word": "نَلْتَقِي",
+              "start": 3920,
+              "end": 4640
+            },
+            {
+              "word": "غَدًا",
+              "start": 4700,
+              "end": 5205
+            },
+            {
+              "word": "صَبَاحًا!",
+              "start": 5265,
+              "end": 6105
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 11,
+      "pod_pages_ltr": [
+        22,
+        23
+      ],
+      "pod_pages_rtl": [
+        3,
+        2
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Modular 2x2 grid reads right-to-left in Arabic.",
+      "layers": {
+        "background": "assets/story_05/spread_11/bg_layer.png",
+        "character": {
+          "file": "assets/story_05/spread_11/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "gentle_breathe",
+            "sfx": "assets/sfx/chime_soft.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_find_grid",
+          "file": "assets/story_05/spread_11/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "pop_pulse",
+            "sfx": "assets/sfx/pop_soft.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Cherche et montre : la lune, l'étoile, la veilleuse et l'oreiller !",
+          "audio_file": "assets/story_05/audio/fr/spread_11.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Cherche",
+              "start": 0,
+              "end": 635
+            },
+            {
+              "word": "et",
+              "start": 695,
+              "end": 1005
+            },
+            {
+              "word": "montre",
+              "start": 1065,
+              "end": 1635
+            },
+            {
+              "word": ":",
+              "start": 1695,
+              "end": 2075
+            },
+            {
+              "word": "la",
+              "start": 2135,
+              "end": 2445
+            },
+            {
+              "word": "lune,",
+              "start": 2505,
+              "end": 3010
+            },
+            {
+              "word": "l'étoile,",
+              "start": 3070,
+              "end": 3790
+            },
+            {
+              "word": "la",
+              "start": 3850,
+              "end": 4160
+            },
+            {
+              "word": "veilleuse",
+              "start": 4220,
+              "end": 4940
+            },
+            {
+              "word": "et",
+              "start": 5000,
+              "end": 5310
+            },
+            {
+              "word": "l'oreiller",
+              "start": 5370,
+              "end": 6090
+            },
+            {
+              "word": "!",
+              "start": 6150,
+              "end": 6530
+            }
+          ]
+        },
+        "en": {
+          "text": "Look and find: the moon, the star, the nightlight, and the pillow!",
+          "audio_file": "assets/story_05/audio/en/spread_11.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Look",
+              "start": 0,
+              "end": 440
+            },
+            {
+              "word": "and",
+              "start": 500,
+              "end": 875
+            },
+            {
+              "word": "find:",
+              "start": 935,
+              "end": 1560
+            },
+            {
+              "word": "the",
+              "start": 1620,
+              "end": 1995
+            },
+            {
+              "word": "moon,",
+              "start": 2055,
+              "end": 2560
+            },
+            {
+              "word": "the",
+              "start": 2620,
+              "end": 2995
+            },
+            {
+              "word": "star,",
+              "start": 3055,
+              "end": 3560
+            },
+            {
+              "word": "the",
+              "start": 3620,
+              "end": 3995
+            },
+            {
+              "word": "nightlight,",
+              "start": 4055,
+              "end": 4775
+            },
+            {
+              "word": "and",
+              "start": 4835,
+              "end": 5210
+            },
+            {
+              "word": "the",
+              "start": 5270,
+              "end": 5645
+            },
+            {
+              "word": "pillow!",
+              "start": 5705,
+              "end": 6460
+            }
+          ]
+        },
+        "ar": {
+          "text": "ابْحَثْ وَأَشِرْ: الْقَمَرُ، النَّجْمَةُ، الْمِصْبَاحُ وَالْوِسَادَةُ!",
+          "audio_file": "assets/story_05/audio/ar/spread_11.mp3",
+          "word_timings_ms": [
+            {
+              "word": "ابْحَثْ",
+              "start": 0,
+              "end": 635
+            },
+            {
+              "word": "وَأَشِرْ:",
+              "start": 695,
+              "end": 1535
+            },
+            {
+              "word": "الْقَمَرُ،",
+              "start": 1595,
+              "end": 2315
+            },
+            {
+              "word": "النَّجْمَةُ،",
+              "start": 2375,
+              "end": 3095
+            },
+            {
+              "word": "الْمِصْبَاحُ",
+              "start": 3155,
+              "end": 3875
+            },
+            {
+              "word": "وَالْوِسَادَةُ!",
+              "start": 3935,
+              "end": 4775
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

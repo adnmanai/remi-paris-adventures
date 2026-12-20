@@ -247,6 +247,310 @@
       "output_path": "public/assets/story_03/spread_10.jpg",
       "status": "pending",
       "engine_used": null
+    },
+    {
+      "id": "story_04_spread_01",
+      "story_id": "story_04",
+      "spread_number": 1,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/turnarounds/gaston_pigeon_turnaround_sheet.jpg",
+        "assets/remi_fox_turnaround_sheet.jpg"
+      ],
+      "prompt": "Pont des Arts footbridge over the Seine with soft autumn leaves swirling in the breeze; Rémi the red fox (#D96B27, burgundy coat #6E352C, teal bow tie #3B7A8C) holding his coat while Gaston the round grey-blue pigeon (#8A9BA8, red collar #E6534B) sits ruffled on the railing.",
+      "generated_path": "assets/generated/story_04_spread_01.jpg",
+      "output_path": "public/assets/story_04/spread_01.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_04_spread_02",
+      "story_id": "story_04",
+      "spread_number": 2,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/turnarounds/gaston_pigeon_turnaround_sheet.jpg",
+        "assets/cast_lineup_remi_coco_hippo_bao.jpg"
+      ],
+      "prompt": "Soft pastel blue Parisian sky above zinc rooftops and brick chimneys; Gaston the pigeon with wings raised in gentle surprise watching his cozy yellow-mustard hat spiral upward among fluffy clouds.",
+      "generated_path": "assets/generated/story_04_spread_02.jpg",
+      "output_path": "public/assets/story_04/spread_02.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_04_spread_03",
+      "story_id": "story_04",
+      "spread_number": 3,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/remi_fox_turnaround_sheet.jpg",
+        "assets/story_01_comic_scene_1.jpg"
+      ],
+      "prompt": "Cobblestone Seine quay beside green bouquiniste bookstalls and a classic Parisian lamppost; Rémi the red fox running joyfully with paws stretched up trying to catch the fluttering yellow hat just out of reach.",
+      "generated_path": "assets/generated/story_04_spread_03.jpg",
+      "output_path": "public/assets/story_04/spread_03.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_04_spread_04",
+      "story_id": "story_04",
+      "spread_number": 4,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/turnarounds/coco_crocodile_turnaround_sheet.jpg",
+        "assets/cast_lineup_remi_coco_hippo_bao.jpg"
+      ],
+      "prompt": "Green riverside park bench along the Seine; gentle green crocodile Coco (#5B9A68, mustard scarf #F7C948) sitting calmly crossing his eyes playfully as Gaston's yellow hat balances right on the tip of his snout.",
+      "generated_path": "assets/generated/story_04_spread_04.jpg",
+      "output_path": "public/assets/story_04/spread_04.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_04_spread_05",
+      "story_id": "story_04",
+      "spread_number": 5,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/turnarounds/coco_crocodile_turnaround_sheet.jpg",
+        "assets/remi_fox_turnaround_sheet.jpg",
+        "assets/turnarounds/gaston_pigeon_turnaround_sheet.jpg"
+      ],
+      "prompt": "Sunlit open Seine riverbank; Coco leaning back mid-giggle after a comical little sneeze puff sends the yellow hat popping back up into the air while Rémi and Gaston look up laughing.",
+      "generated_path": "assets/generated/story_04_spread_05.jpg",
+      "output_path": "public/assets/story_04/spread_05.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_04_spread_06",
+      "story_id": "story_04",
+      "spread_number": 6,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/turnarounds/bao_panda_turnaround_sheet.jpg",
+        "assets/cast_lineup_remi_coco_hippo_bao.jpg"
+      ],
+      "prompt": "Parc Monceau lawn with flower beds and classical colonnade behind; chubby panda Bao (sage vest #7BA08C) sitting playfully on a wrought-iron bench with Gaston's yellow hat tilted jauntily over one ear.",
+      "generated_path": "assets/generated/story_04_spread_06.jpg",
+      "output_path": "public/assets/story_04/spread_06.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_04_spread_07",
+      "story_id": "story_04",
+      "spread_number": 7,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/turnarounds/pipo_magpie_turnaround_sheet.jpg",
+        "assets/generated/story_01_spread_07.jpg"
+      ],
+      "prompt": "Sunlit blue sky peeking through leafy chestnut tree branches in Paris; Pipo the black-and-white magpie swooping gracefully mid-air catching the yellow hat neatly by its brim in her beak.",
+      "generated_path": "assets/generated/story_04_spread_07.jpg",
+      "output_path": "public/assets/story_04/spread_07.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_04_spread_08",
+      "story_id": "story_04",
+      "spread_number": 8,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/turnarounds/gaston_pigeon_turnaround_sheet.jpg",
+        "assets/turnarounds/pipo_magpie_turnaround_sheet.jpg",
+        "assets/cast_lineup_remi_coco_hippo_bao.jpg"
+      ],
+      "prompt": "Golden-lit Parc Monceau gravel path lined with roses; Pipo gently placing the yellow hat straight back onto proud smiling Gaston's head while Rémi, Bao, and Coco clap joyfully around them.",
+      "generated_path": "assets/generated/story_04_spread_08.jpg",
+      "output_path": "public/assets/story_04/spread_08.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_04_spread_09",
+      "story_id": "story_04",
+      "spread_number": 9,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/cast_lineup_remi_coco_hippo_bao.jpg",
+        "assets/turnarounds/gaston_pigeon_turnaround_sheet.jpg",
+        "assets/turnarounds/pipo_magpie_turnaround_sheet.jpg"
+      ],
+      "prompt": "Warm sunlit Parisian park bandstand; symmetric joyful group portrait of Hippo-Bop smiling warmly in his slate-blue beret (#6C849A) surrounded by Gaston in his yellow hat, Rémi, Coco, Bao, and Pipo with floating pastel confetti.",
+      "generated_path": "assets/generated/story_04_spread_09.jpg",
+      "output_path": "public/assets/story_04/spread_09.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_04_spread_10",
+      "story_id": "story_04",
+      "spread_number": 10,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/turnarounds/gaston_pigeon_turnaround_sheet.jpg",
+        "assets/remi_fox_turnaround_sheet.jpg",
+        "assets/generated/story_01_spread_10.jpg"
+      ],
+      "prompt": "Calm Parisian twilight blue sky with crescent moon and soft gold stars; Gaston curled cozily asleep in a balcony nest tucked against his yellow hat while Rémi dozes gently behind a glowing windowpane.",
+      "generated_path": "assets/generated/story_04_spread_10.jpg",
+      "output_path": "public/assets/story_04/spread_10.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_05_spread_01",
+      "story_id": "story_05",
+      "spread_number": 1,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/remi_fox_turnaround_sheet.jpg",
+        "assets/generated/story_01_spread_10.jpg"
+      ],
+      "prompt": "Soft rose-to-navy Parisian dusk with distant Eiffel Tower silhouette; Rémi the red fox in cozy star-patterned pajamas leaning on the railing of his zinc attic window watching warm streetlamps twinkle on below.",
+      "generated_path": "assets/generated/story_05_spread_01.jpg",
+      "output_path": "public/assets/story_05/spread_01.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_05_spread_02",
+      "story_id": "story_05",
+      "spread_number": 2,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/story_01_comic_scene_1.jpg",
+        "assets/turnarounds/milo_cat_turnaround_sheet.jpg"
+      ],
+      "prompt": "Quiet Haussmann stone street at twilight; cozy Le Petit Délice bakery facade with curtains drawn, warm amber wrought-iron lantern glowing, and a tiny curled-up tabby cat sleeping peacefully on the welcome mat.",
+      "generated_path": "assets/generated/story_05_spread_02.jpg",
+      "output_path": "public/assets/story_05/spread_02.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_05_spread_03",
+      "story_id": "story_05",
+      "spread_number": 3,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/turnarounds/bao_panda_turnaround_sheet.jpg",
+        "assets/generated/story_01_spread_10.jpg"
+      ],
+      "prompt": "Calm sage-green Parisian bedroom with faint stenciled stars on the wall; chubby panda Bao tucked snugly up to his chin under a quilted sage blanket with eyes peacefully closed beside a glowing round moon nightlight.",
+      "generated_path": "assets/generated/story_05_spread_03.jpg",
+      "output_path": "public/assets/story_05/spread_03.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_05_spread_04",
+      "story_id": "story_05",
+      "spread_number": 4,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/turnarounds/coco_crocodile_turnaround_sheet.jpg",
+        "assets/generated/story_01_spread_10.jpg"
+      ],
+      "prompt": "Indigo twilight along the quiet Seine riverbank with soft water reflections; gentle green crocodile Coco wrapped cozily in a soft mustard-yellow blanket resting peacefully beside closed water lilies.",
+      "generated_path": "assets/generated/story_05_spread_04.jpg",
+      "output_path": "public/assets/story_05/spread_04.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_05_spread_05",
+      "story_id": "story_05",
+      "spread_number": 5,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/turnarounds/hippo_bop_turnaround_sheet.jpg",
+        "assets/generated/story_02_spread_10.jpg"
+      ],
+      "prompt": "Soft lavender-toned cozy room next to a small wooden tub; lilac Hippo-Bop wearing a slate-blue nightcap sitting on a plush cushion giving a sweet sleepy yawn as one single iridescent soap bubble floats gently upward.",
+      "generated_path": "assets/generated/story_05_spread_05.jpg",
+      "output_path": "public/assets/story_05/spread_05.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_05_spread_06",
+      "story_id": "story_05",
+      "spread_number": 6,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/turnarounds/pipo_magpie_turnaround_sheet.jpg",
+        "assets/turnarounds/gaston_pigeon_turnaround_sheet.jpg"
+      ],
+      "prompt": "Slate-blue Parisian zinc rooftops and terracotta chimneys under a velvety starry night sky; Pipo the magpie and Gaston the pigeon snuggled wing-to-wing asleep inside a twig nest glowing softly with tiny fireflies.",
+      "generated_path": "assets/generated/story_05_spread_06.jpg",
+      "output_path": "public/assets/story_05/spread_06.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_05_spread_07",
+      "story_id": "story_05",
+      "spread_number": 7,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/remi_fox_turnaround_sheet.jpg",
+        "assets/generated/story_01_spread_10.jpg"
+      ],
+      "prompt": "Deep peaceful night sky with puffy stylized clouds and a huge gentle smiling full moon; from a wrought-iron Parisian balcony in the foreground, little Rémi waves goodnight up toward the moon.",
+      "generated_path": "assets/generated/story_05_spread_07.jpg",
+      "output_path": "public/assets/story_05/spread_07.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_05_spread_08",
+      "story_id": "story_05",
+      "spread_number": 8,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/remi_fox_turnaround_sheet.jpg",
+        "assets/generated/story_01_spread_10.jpg"
+      ],
+      "prompt": "Warm cozy Parisian bedtime nook with subtle feather-pattern wallpaper; Rémi snuggled deep under a burgundy-and-teal quilt hugging a tiny plush fox doudou against his chest.",
+      "generated_path": "assets/generated/story_05_spread_08.jpg",
+      "output_path": "public/assets/story_05/spread_08.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_05_spread_09",
+      "story_id": "story_05",
+      "spread_number": 9,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/generated/story_01_spread_10.jpg",
+        "assets/generated/story_02_spread_10.jpg"
+      ],
+      "prompt": "Symmetric panoramic view over quiet Parisian domes, Mansard zinc roofs, and glowing attic windows under an arch of fluffy clouds and twinkling soft golden stars, strictly no people.",
+      "generated_path": "assets/generated/story_05_spread_09.jpg",
+      "output_path": "public/assets/story_05/spread_09.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_05_spread_10",
+      "story_id": "story_05",
+      "spread_number": 10,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/remi_fox_turnaround_sheet.jpg",
+        "assets/generated/story_01_spread_10.jpg"
+      ],
+      "prompt": "Intimate softly lit close-up of a light-oak headboard; little Rémi sleeping peacefully in profile with a serene gentle smile beside a tiny mushroom nightlight fading into a soft warm glow.",
+      "generated_path": "assets/generated/story_05_spread_10.jpg",
+      "output_path": "public/assets/story_05/spread_10.jpg",
+      "status": "pending",
+      "engine_used": null
     }
   ]
 }

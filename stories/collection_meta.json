@@ -33,47 +33,49 @@
         "9": "assets/cast_lineup_remi_coco_hippo_bao.jpg",
         "10": "assets/covers/story_05_cover.jpg"
       }
+    },
+    "story_04": {
+      "volume": 4,
+      "cover": "assets/covers/story_04_cover.jpg",
+      "spine": "#E6534B",
+      "accent": "#E6534B",
+      "ornament": "🎩",
+      "fit": "cover",
+      "fallback_portraits": {
+        "1": "assets/covers/story_04_cover.jpg",
+        "2": "assets/turnarounds/gaston_pigeon_turnaround_sheet.jpg",
+        "3": "assets/cast/remi.jpg",
+        "4": "assets/cast/coco.jpg",
+        "5": "assets/turnarounds/coco_crocodile_turnaround_sheet.jpg",
+        "6": "assets/cast/bao.jpg",
+        "7": "assets/turnarounds/pipo_magpie_turnaround_sheet.jpg",
+        "8": "assets/covers/story_04_cover.jpg",
+        "9": "assets/cast/hippo_bop.jpg",
+        "10": "assets/covers/story_05_cover.jpg"
+      }
+    },
+    "story_05": {
+      "volume": 5,
+      "cover": "assets/covers/story_05_cover.jpg",
+      "spine": "#3B7A8C",
+      "accent": "#3B7A8C",
+      "ornament": "🌙",
+      "fit": "cover",
+      "fallback_portraits": {
+        "1": "assets/covers/story_05_cover.jpg",
+        "2": "assets/story_01/spread_01.jpg",
+        "3": "assets/cast/bao.jpg",
+        "4": "assets/cast/coco.jpg",
+        "5": "assets/story_02/spread_10.jpg",
+        "6": "assets/turnarounds/gaston_pigeon_turnaround_sheet.jpg",
+        "7": "assets/covers/story_05_cover.jpg",
+        "8": "assets/cast/remi.jpg",
+        "9": "assets/story_01/spread_10.jpg",
+        "10": "assets/story_02/spread_10.jpg"
+      }
     }
   },
   "upcoming": [
-    {
-      "story_id": "story_04",
-      "volume": 4,
-      "status": "scripted",
-      "cover": "assets/covers/story_04_cover.jpg",
-      "spine_color": "#E6534B",
-      "accent": "#E6534B",
-      "ornament": "🎩",
-      "titles": {
-        "fr": "Le Chapeau Volant de Gaston",
-        "en": "Gaston's Flying Hat",
-        "ar": "قُبَّعَةُ غَاسْتُونُ الطَّائِرَةُ"
-      },
-      "theme": {
-        "fr": "Pont des Arts & bords de Seine",
-        "en": "Pont des Arts & Seine riverbanks",
-        "ar": "جِسْرُ الْفُنُونِ وَضِفَافُ نَهْرِ السَّيْنِ"
-      }
-    },
-    {
-      "story_id": "story_05",
-      "volume": 5,
-      "status": "scripted",
-      "cover": "assets/covers/story_05_cover.jpg",
-      "spine_color": "#3B7A8C",
-      "accent": "#3B7A8C",
-      "ornament": "🌙",
-      "titles": {
-        "fr": "Bonne Nuit sur les Toits de Paris",
-        "en": "Goodnight Over Parisian Rooftops",
-        "ar": "تُصْبِحُونَ عَلَى خَيْرٍ فَوْقَ أَسْطُحِ بَارِيسَ"
-      },
-      "theme": {
-        "fr": "Berceuse crépusculaire sur les toits en zinc",
-        "en": "Twilight lullaby over Parisian zinc rooftops",
-        "ar": "تَهْوِيدَةٌ هَادِئَةٌ فَوْقَ أَسْطُحِ بَارِيسَ"
-      }
-    },
     {
       "story_id": "story_07",
       "volume": 7,
