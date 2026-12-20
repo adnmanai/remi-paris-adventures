@@ -6,6 +6,14 @@ Trilingual (FR LTR, EN LTR, vocalized Arabic RTL with Tashkeel) interactive digi
 - **GitHub Pages (auto-updated on every push to `main`):** https://adnmanai.github.io/remi-paris-adventures/
 - **Cloud Run:** https://remi-paris-adventures-4rl2v6ti5a-ey.a.run.app
 
+## Collection Status
+- **Cast:** 7 recurring hero characters (`Rémi`, `Coco`, `Hippo-Bop`, `Bao`, `Gaston`, `Pipo`, `Gigi`) + 7 synced turnaround sheets (`assets/turnarounds/`, `public/assets/turnarounds/`).
+- **Published Albums (`stories/story_XX_manifest.json`):**
+  - **Vol. 1 — `story_01`:** *Rémi et le Croissant Volé* — **10/10** spreads illustrated
+  - **Vol. 2 — `story_02`:** *Le Bain Géant d'Hippo-Bop* — **10/10** spreads illustrated
+  - **Vol. 3 — `story_03`:** *Le Pique-Nique Farfelu de Bao* — **7/10** spreads illustrated (`spread_08`–`10` queued in `stories/art_queue.json`)
+- **Upcoming / Scripted:** `story_04` (cover ready), `story_05` (cover ready), `story_07` (*Gigi Touche les Nuages*), plus 6 origin scripts (`stories/origines/`) and editorial catalogue (`stories/catalogue/`).
+
 ## Collection Model
 Stories are published continuously as **Albums / Volumes** (`stories/story_XX_manifest.json`). Adding a new manifest and its spread art under `public/assets/story_XX/spread_NN.jpg` automatically registers it on the bookshelf, reader, and static Pages build via `lib/collection.js`.
 

@@ -73,6 +73,25 @@
         "en": "Twilight lullaby over Parisian zinc rooftops",
         "ar": "تَهْوِيدَةٌ هَادِئَةٌ فَوْقَ أَسْطُحِ بَارِيسَ"
       }
+    },
+    {
+      "story_id": "story_07",
+      "volume": 7,
+      "status": "scripted",
+      "cover": "assets/cast/gigi.jpg",
+      "spine_color": "#8C6239",
+      "accent": "#F7C948",
+      "ornament": "☁️",
+      "titles": {
+        "fr": "Gigi Touche les Nuages",
+        "en": "Gigi Touches the Clouds",
+        "ar": "جِيجِي تَلْمِسُ السَّحَابَ"
+      },
+      "theme": {
+        "fr": "Toits haussmanniens & arbres du Parc Monceau",
+        "en": "Haussmann rooftops & Parc Monceau treetops",
+        "ar": "أَسْطُحُ بَارِيسَ وَأَشْجَارُ حَدِيقَةِ مُونْسُو"
+      }
     }
   ]
 }
