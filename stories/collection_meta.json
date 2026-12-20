@@ -27,12 +27,7 @@
       "spine": "#5B9A68",
       "accent": "#7BA08C",
       "ornament": "🍓",
-      "fit": "cover",
-      "fallback_portraits": {
-        "8": "assets/story_01/spread_09.jpg",
-        "9": "assets/cast_lineup_remi_coco_hippo_bao.jpg",
-        "10": "assets/covers/story_05_cover.jpg"
-      }
+      "fit": "cover"
     },
     "story_04": {
       "volume": 4,

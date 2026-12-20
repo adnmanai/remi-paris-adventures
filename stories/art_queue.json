@@ -215,8 +215,8 @@
       "prompt": "Golden late-afternoon sunlight filtering through Parc Monceau trees; all 6 friends gathered happily in a circle around a ceramic bowl of sweet red strawberries, each nibbling a strawberry with joy.",
       "generated_path": "assets/generated/story_03_spread_08.jpg",
       "output_path": "public/assets/story_03/spread_08.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_03_spread_09",
@@ -230,8 +230,8 @@
       "prompt": "Overarching park trees forming a natural canopy; all 6 friends dancing joyfully hand-in-hand in a bouncy circle on the checkered picnic blanket surrounded by floating flower petals.",
       "generated_path": "assets/generated/story_03_spread_09.jpg",
       "output_path": "public/assets/story_03/spread_09.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_03_spread_10",
@@ -245,8 +245,8 @@
       "prompt": "Lilac-and-apricot Parisian twilight with lit park lampposts and first glowing stars; all 6 friends snuggled warmly together around Bao hugging his closed picnic basket beside soft glowing lanterns.",
       "generated_path": "assets/generated/story_03_spread_10.jpg",
       "output_path": "public/assets/story_03/spread_10.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_04_spread_01",
