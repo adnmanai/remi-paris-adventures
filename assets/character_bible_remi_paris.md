@@ -24,6 +24,7 @@ Standard Éditorial Trilingue (Français • Anglais • Arabe Vocalisé) — Ag
 | **Bao** (Bao / بَاوْ) | Panda rondouillard | Gourmand distrait, cherche toujours son croissant ou son bambou | Gilet vert sauge symétrique (`#7BA08C`) | `#FAF6EE`, `#2E2925`, `#7BA08C` | `roly_poly_roll` • `bao_munch.mp3` |
 | **Pipo** (Pipo / بِيبُو) | Pie farceuse (oiseau des toits) | Chipeuse rigolote d'objets brillants, jamais méchante | Plumes noires et blanches symétriques | `#2E2925`, `#FAF6EE` | `wing_flutter` • `pipo_chirp.mp3` |
 | **Gaston** (Gaston / غَاسْتُونْ) | Pigeon parisien rond | Commentateur pressé, fait « roucoucou » sur les bancs | Petit col en laine rouge centré (`#E6534B`) | `#8A9BA8`, `#E6534B` | `head_bob` • `gaston_coo.mp3` |
+| **Gigi** (Gigi / جِيجِي) | Girafe parisienne toute douce | Curieuse, très grande, adore attraper les objets tout en haut des arbres et des étagères pour aider ses amis | Petit nœud papillon / foulard rouge corail centré (`#E6534B`) à la base du cou | `#F7C948`, `#8C6239`, `#E6534B` | `neck_stretch_peek` • `gigi_giggle.mp3` |
 
 # **3\. Palette Maîtresse Verrouillée (CMJN / sRGB)**
 
@@ -35,6 +36,6 @@ Standard Éditorial Trilingue (Français • Anglais • Arabe Vocalisé) — Ag
 
 # **4\. Règles de Continuité & Miroir Arabe RTL**
 
-* **Symétrie bilatérale stricte :** Aucun patch unilatéral, aucun bouton décalé, aucun accessoire porté d'un seul côté afin que l'inversion horizontale des doubles-pages arabes (RTL) conserve l'identité exacte de Rémi, Coco, Hippo-Bop, Bao, Pipo et Gaston.  
+* **Symétrie bilatérale stricte :** Aucun patch unilatéral, aucun bouton décalé, aucun accessoire porté d'un seul côté afin que l'inversion horizontale des doubles-pages arabes (RTL) conserve l'identité exacte de Rémi, Coco, Hippo-Bop, Bao, Pipo, Gaston et Gigi.  
 * **Espace négatif texte :** Bande dégagée de 1.5" en haut ou en bas de chaque planche pour les diacritiques arabes (*Tashkeel*).
 
