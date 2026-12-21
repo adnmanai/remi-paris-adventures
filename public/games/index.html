@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Jeux — Les Petites Aventures de Rémi à Paris</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Fredoka:wght@400;500;600;700&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --paper: #FAF6EE;
+      --paper-card: #FFFDF8;
+      --ink: #2E2925;
+      --muted: #6E655D;
+      --remi: #D96B27;
+      --coat: #6E352C;
+      --teal: #3B7A8C;
+      --gold: #F7C948;
+      --green: #5B9A68;
+      --lilac: #9B86B8;
+      --coral: #E6534B;
+      --shadow: 0 20px 50px rgba(46, 41, 37, 0.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Fredoka', 'Readex Pro', system-ui, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 12% 10%, rgba(247, 201, 72, 0.18), transparent 40%),
+        radial-gradient(circle at 88% 18%, rgba(155, 134, 184, 0.18), transparent 42%),
+        radial-gradient(circle at 50% 90%, rgba(91, 154, 104, 0.12), transparent 45%),
+        var(--paper);
+    }
+    html[dir="rtl"] body { font-family: 'Readex Pro', 'Fredoka', system-ui, sans-serif; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 24px 20px 64px; }
+    header {
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      flex-wrap: wrap; padding-bottom: 20px; border-bottom: 1px solid rgba(46,41,37,0.1);
+    }
+    .back {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 10px 16px; border-radius: 999px;
+      background: var(--paper-card); border: 1.5px solid rgba(46,41,37,0.14);
+      color: var(--ink); text-decoration: none; font-weight: 600; font-size: 14px;
+      box-shadow: 0 4px 14px rgba(46,41,37,0.06);
+      transition: transform 0.15s ease;
+    }
+    .back:hover { transform: translateY(-1px); }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand img {
+      width: 44px; height: 44px; border-radius: 50%; object-fit: cover;
+      border: 2px solid var(--gold);
+    }
+    .brand h1 {
+      margin: 0; font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(22px, 3vw, 30px); line-height: 1.1;
+    }
+    .langs {
+      display: inline-flex; background: rgba(46,41,37,0.07);
+      padding: 4px; border-radius: 999px; gap: 4px;
+    }
+    .langs button {
+      border: 0; background: transparent; color: var(--ink); cursor: pointer;
+      padding: 7px 14px; border-radius: 999px; font-family: inherit; font-weight: 600;
+    }
+    .langs button.active { background: var(--ink); color: var(--paper); }
+
+    .hero { text-align: center; padding: 36px 0 28px; }
+    .pill {
+      display: inline-block; padding: 6px 14px; border-radius: 999px;
+      background: rgba(217, 107, 39, 0.12); color: var(--coat);
+      font-weight: 600; font-size: 13px; margin-bottom: 12px;
+    }
+    .hero h2 {
+      margin: 0 0 10px; font-size: clamp(28px, 4.5vw, 44px);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+    .hero p {
+      margin: 0 auto; max-width: 680px; color: var(--muted); font-size: 16px; line-height: 1.55;
+    }
+
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 24px; margin-top: 18px;
+    }
+    .card {
+      background: var(--paper-card); border-radius: 26px; overflow: hidden;
+      border: 1.5px solid rgba(46,41,37,0.1); box-shadow: var(--shadow);
+      display: flex; flex-direction: column;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 26px 60px rgba(46,41,37,0.16); }
+    .thumb {
+      position: relative; aspect-ratio: 16 / 10; overflow: hidden;
+      background: #2E2925;
+    }
+    .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .thumb .badge {
+      position: absolute; top: 14px; inset-inline-start: 14px;
+      padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 700;
+      color: #fff; backdrop-filter: blur(8px);
+    }
+    .badge.d2 { background: rgba(217, 107, 39, 0.92); }
+    .badge.d3 { background: rgba(59, 122, 140, 0.92); }
+    .body { padding: 22px 24px 24px; display: flex; flex-direction: column; flex: 1; }
+    .body h3 { margin: 0 0 8px; font-size: 22px; }
+    .body p { margin: 0 0 16px; color: var(--muted); line-height: 1.5; font-size: 15px; flex: 1; }
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 18px; }
+    .tag {
+      font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px;
+      background: rgba(46,41,37,0.06); color: var(--ink);
+    }
+    .play {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 20px; border-radius: 16px; text-decoration: none;
+      font-weight: 700; font-size: 15px; color: #fff;
+      box-shadow: 0 8px 20px rgba(46,41,37,0.16);
+      transition: filter 0.15s ease, transform 0.15s ease;
+    }
+    .play.d2 { background: linear-gradient(135deg, #D96B27, #6E352C); }
+    .play.d3 { background: linear-gradient(135deg, #3B7A8C, #5B4A7E); }
+    .play:hover { filter: brightness(1.06); transform: translateY(-1px); }
+
+    .blender-box {
+      margin-top: 28px; padding: 22px 24px; border-radius: 22px;
+      background: rgba(255,253,248,0.88); border: 1.5px dashed rgba(46,41,37,0.2);
+      display: flex; align-items: flex-start; gap: 16px; flex-wrap: wrap;
+    }
+    .blender-box .icon { font-size: 32px; }
+    .blender-box h4 { margin: 0 0 6px; font-size: 17px; }
+    .blender-box p { margin: 0 0 8px; color: var(--muted); font-size: 14px; line-height: 1.5; }
+    code {
+      display: inline-block; padding: 6px 10px; border-radius: 8px;
+      background: #2E2925; color: #FAF6EE; font-size: 13px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      direction: ltr;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="back" href="../index.html">← <span data-i18n="back">Bibliothèque</span></a>
+      <div class="brand">
+        <img src="../assets/cast/remi_front.jpg" alt="Rémi" />
+        <h1 data-i18n="brand">Salle de Jeux — Rémi à Paris</h1>
+      </div>
+      <div class="langs" role="group" aria-label="Language">
+        <button data-lang="fr" class="active">FR</button>
+        <button data-lang="en">EN</button>
+        <button data-lang="ar">عربي</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <span class="pill" data-i18n="pill">2 Jeux Interactifs • 2D Aquarelle &amp; 3D Planètes VR/AR</span>
+      <h2 data-i18n="heroTitle">Jouez les aventures des livres en 2D et en 3D</h2>
+      <p data-i18n="heroSub">Un jeu de plateforme fluide inspiré de Rayman et Prince of Persia sur les toits de Paris, et un univers 3D de planètes sphériques (style Super Mario Galaxy) compatible VR/AR où chaque planète est une histoire complète.</p>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <div class="thumb">
+          <img src="../assets/story_04/spread_03.jpg" alt="Rémi 2D Platformer" />
+          <span class="badge d2" data-i18n="g1Badge">2D • Rayman / PoP</span>
+        </div>
+        <div class="body">
+          <h3 data-i18n="g1Title">Rémi : La Poursuite sur les Toits</h3>
+          <p data-i18n="g1Desc">Sautez sur les auvents de boulangerie, glissez sur les cheminées, faites un dash doré et planez avec la queue de Rémi à travers 3 actes inspirés des livres (Croissant Volé, Bain Géant, Chapeau Volant).</p>
+          <div class="tags">
+            <span class="tag" data-i18n="tWall">Wall-Jump &amp; Dash</span>
+            <span class="tag" data-i18n="tGlide">Double Saut &amp; Vol</span>
+            <span class="tag" data-i18n="tTouch">Clavier &amp; Tactile</span>
+          </div>
+          <a class="play d2" href="./rayman-2d/index.html" data-i18n="play1">Jouer en 2D →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb">
+          <img src="../assets/story_05/spread_01.jpg" alt="Rémi 3D Planets VR/AR" />
+          <span class="badge d3" data-i18n="g2Badge">3D • Planètes VR/AR</span>
+        </div>
+        <div class="body">
+          <h3 data-i18n="g2Title">Les Planètes de Rémi (VR / AR)</h3>
+          <p data-i18n="g2Desc">Observez tout le système solaire des histoires en orbite, puis plongez sur n'importe quelle planète pour courir autour de sa sphère avec une vraie gravité et débloquer les vraies pages trilingues du livre.</p>
+          <div class="tags">
+            <span class="tag" data-i18n="tGalaxy">6 Planètes-Histoires</span>
+            <span class="tag" data-i18n="tWebXR">WebXR VR &amp; AR</span>
+            <span class="tag" data-i18n="tGLB">Compatible .glb</span>
+          </div>
+          <a class="play d3" href="./planets-3d/index.html" data-i18n="play2">Explorer en 3D →</a>
+        </div>
+      </article>
+    </section>
+
+    <aside class="blender-box">
+      <div class="icon">🦊</div>
+      <div>
+        <h4 data-i18n="blTitle">Pipeline Blender → glTF 2.0 Binary (.glb)</h4>
+        <p data-i18n="blDesc">Exécutez ce script sur votre machine locale avec Blender installé pour générer remi_fox.glb (avec les animations idle, walk, tail_wag_bounce, sniff) et les planètes en format .glb (+Y Up). Le jeu 3D charge automatiquement votre modèle dès qu'il est présent !</p>
+        <code>blender --background --python blender/build_remi_assets.py</code>
+      </div>
+    </aside>
+  </div>
+
+  <script>
+    const I18N = {
+      fr: {
+        back: "Bibliothèque",
+        brand: "Salle de Jeux — Rémi à Paris",
+        pill: "2 Jeux Interactifs • 2D Aquarelle & 3D Planètes VR/AR",
+        heroTitle: "Jouez les aventures des livres en 2D et en 3D",
+        heroSub: "Un jeu de plateforme fluide inspiré de Rayman et Prince of Persia sur les toits de Paris, et un univers 3D de planètes sphériques (style Super Mario Galaxy) compatible VR/AR où chaque planète est une histoire complète.",
+        g1Badge: "2D • Rayman / PoP",
+        g1Title: "Rémi : La Poursuite sur les Toits",
+        g1Desc: "Sautez sur les auvents de boulangerie, glissez sur les cheminées, faites un dash doré et planez avec la queue de Rémi à travers 3 actes inspirés des livres (Croissant Volé, Bain Géant, Chapeau Volant).",
+        tWall: "Wall-Jump & Dash", tGlide: "Double Saut & Vol", tTouch: "Clavier & Tactile",
+        play1: "Jouer en 2D →",
+        g2Badge: "3D • Planètes VR/AR",
+        g2Title: "Les Planètes de Rémi (VR / AR)",
+        g2Desc: "Observez tout le système solaire des histoires en orbite, puis plongez sur n'importe quelle planète pour courir autour de sa sphère avec une vraie gravité et débloquer les vraies pages trilingues du livre.",
+        tGalaxy: "6 Planètes-Histoires", tWebXR: "WebXR VR & AR", tGLB: "Compatible .glb",
+        play2: "Explorer en 3D →",
+        blTitle: "Pipeline Blender → glTF 2.0 Binary (.glb)",
+        blDesc: "Exécutez ce script sur votre machine locale avec Blender installé pour générer remi_fox.glb (avec les animations idle, walk, tail_wag_bounce, sniff) et les planètes en format .glb (+Y Up). Le jeu 3D charge automatiquement votre modèle dès qu'il est présent !"
+      },
+      en: {
+        back: "Bookshelf",
+        brand: "Arcade — Rémi in Paris",
+        pill: "2 Interactive Games • 2D Watercolor & 3D VR/AR Planets",
+        heroTitle: "Play the book stories in 2D and 3D",
+        heroSub: "A fluid Rayman & Prince of Persia-inspired rooftop platformer across Paris, and a Super Mario Galaxy-style 3D spherical-planet VR/AR world where every planet is a complete story.",
+        g1Badge: "2D • Rayman / PoP",
+        g1Title: "Rémi: Rooftop Chase",
+        g1Desc: "Bounce off bakery awnings, wall-jump brick chimneys, air-dash in a golden streak, and tail-glide through 3 playable story acts (Stolen Croissant, Giant Bath, Flying Hat).",
+        tWall: "Wall-Jump & Dash", tGlide: "Double Jump & Glide", tTouch: "Keyboard & Touch",
+        play1: "Play 2D →",
+        g2Badge: "3D • VR/AR Planets",
+        g2Title: "Rémi's Story Planets (VR / AR)",
+        g2Desc: "Zoom out to see every story planet orbiting alive, then dive onto any sphere to run around with true radial gravity and unlock the real trilingual book pages.",
+        tGalaxy: "6 Story Planets", tWebXR: "WebXR VR & AR", tGLB: "GLB Ready",
+        play2: "Explore 3D →",
+        blTitle: "Blender → glTF 2.0 Binary (.glb) Pipeline",
+        blDesc: "Run this script locally with Blender installed to export remi_fox.glb (with idle, walk, tail_wag_bounce, sniff NLA tracks) and the planets pack (+Y Up). The 3D game automatically loads your model when present!"
+      },
+      ar: {
+        back: "الْمَكْتَبَةُ",
+        brand: "قَاعَةُ الْأَلْعَابِ — رِيمِي فِي بَارِيسَ",
+        pill: "لُعْبَتَانِ تَفَاعُلِيَّتَانِ • ثُنَائِيَّةُ الْأَبْعَادِ وَثُلَاثِيَّةُ الْأَبْعَادِ VR/AR",
+        heroTitle: "الْعَبْ مُغَامَرَاتِ الْكُتُبِ فِي عَالَمَيِ 2D وَ 3D",
+        heroSub: "لُعْبَةُ مَنَصَّاتٍ سَلِسَةٌ مُسْتَوْحَاةٌ مِنْ Rayman وَ Prince of Persia فَوْقَ أَسْطُحِ بَارِيسَ، وَعَالَمُ كَوَاكِبَ كُرَوِيَّةٍ ثُلَاثِيُّ الْأَبْعَادِ دَاعِمٌ لِـ VR/AR حَيْثُ كُلُّ كَوْكَبٍ هُوَ قِصَّةٌ كَامِلَةٌ.",
+        g1Badge: "2D • مُغَامَرَةُ الْأَسْطُحِ",
+        g1Title: "رِيمِي: مُطَارَدَةٌ فَوْقَ الْأَسْطُحِ",
+        g1Desc: "اقْفِزْ فَوْقَ مِظَلَّاتِ الْمَخْبَزِ، تَسَلَّقِ الْمَدَاخِنَ، انْدَفِعْ بِخَطٍّ ذَهَبِيٍّ وَحَلِّقْ بِذَيْلِ رِيمِي عَبْرَ 3 مَرَاحِلَ مُسْتَوْحَاةٍ مِنَ الْكُتُبِ.",
+        tWall: "قَفْزُ الْجُدْرَانِ", tGlide: "قَفْزٌ مُزْدَوَجٌ وَتَحْلِيقٌ", tTouch: "لَوْحَةُ مَفَاتِيحَ وَلَمْسٌ",
+        play1: "الْعَبْ 2D ←",
+        g2Badge: "3D • كَوَاكِبُ VR/AR",
+        g2Title: "كَوَاكِبُ قِصَصِ رِيمِي (VR / AR)",
+        g2Desc: "شَاهِدْ جَمِيعَ كَوَاكِبِ الْقِصَصِ تَدُورُ مَعًا، ثُمَّ اهْبِطْ عَلَى أَيِّ كَوْكَبٍ لِتَجْرِيَ حَوْلَهُ بِجَاذِبِيَّةٍ كُرَوِيَّةٍ وَتَفْتَحَ صَفَحَاتِ الْكِتَابِ الْحَقِيقِيَّةَ.",
+        tGalaxy: "6 كَوَاكِبَ قِصَصٍ", tWebXR: "دَعْمُ VR وَ AR", tGLB: "مَلَفَّاتُ .glb",
+        play2: "اسْتَكْشِفْ 3D ←",
+        blTitle: "مَسَارُ Blender → glTF 2.0 (.glb)",
+        blDesc: "شَغِّلْ هَذَا السَّكْرِبْتَ مَحَلِّيًّا مَعَ Blender لِتَصْدِيرِ remi_fox.glb مَعَ الْحَرَكَاتِ (idle, walk, tail_wag_bounce, sniff) وَالْكَوَاكِبِ، وَسَيَحْمِلُهَا الْمُحَرِّكُ تِلْقَائِيًّا!"
+      }
+    };
+    const btns = document.querySelectorAll('[data-lang]');
+    function setLang(l) {
+      document.documentElement.lang = l;
+      document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const k = el.getAttribute('data-i18n');
+        if (I18N[l][k]) el.textContent = I18N[l][k];
+      });
+      btns.forEach(b => b.classList.toggle('active', b.dataset.lang === l));
+    }
+    btns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+  </script>
+</body>
+</html>

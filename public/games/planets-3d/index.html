@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Les Planètes de Rémi — 3D VR/AR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Fredoka:wght@500;600;700&family=Readex+Pro:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+  <style>
+    :root {
+      --paper: #FAF6EE;
+      --ink: #2E2925;
+      --remi: #D96B27;
+      --teal: #3B7A8C;
+      --gold: #F7C948;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden;
+      background: #14172B;
+      font-family: 'Fredoka', 'Readex Pro', system-ui, sans-serif;
+      color: var(--paper);
+    }
+    html[dir="rtl"] body { font-family: 'Readex Pro', 'Fredoka', system-ui, sans-serif; }
+    #scene { display: block; width: 100vw; height: 100vh; }
+
+    .hud-top {
+      position: fixed; top: max(10px, env(safe-area-inset-top, 10px)); left: 12px; right: 12px;
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      flex-wrap: wrap; pointer-events: none; z-index: 10;
+    }
+    .group { display: flex; align-items: center; gap: 8px; pointer-events: auto; flex-wrap: wrap; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 8px 13px; border-radius: 999px;
+      background: rgba(250, 246, 238, 0.92); color: var(--ink);
+      border: 1.5px solid rgba(46,41,37,0.16);
+      font-family: inherit; font-weight: 700; font-size: 13px;
+      text-decoration: none; cursor: pointer;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
+    }
+    .pill.dark { background: rgba(20, 23, 43, 0.78); color: var(--paper); border-color: rgba(255,255,255,0.22); backdrop-filter: blur(8px); }
+    .pill.xr { background: linear-gradient(135deg, #3B7A8C, #6C5A9E); color: #fff; border-color: rgba(255,255,255,0.35); }
+    .pill.gold { background: var(--gold); color: var(--ink); }
+
+    .dock {
+      position: fixed; bottom: max(14px, env(safe-area-inset-bottom, 14px)); left: 50%; transform: translateX(-50%);
+      display: flex; gap: 8px; padding: 8px 10px; border-radius: 999px;
+      background: rgba(20, 23, 43, 0.76); backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.18);
+      max-width: calc(100vw - 20px); overflow-x: auto; z-index: 10;
+    }
+    .planet-btn {
+      flex: 0 0 auto; border: 0; cursor: pointer; font-family: inherit;
+      padding: 8px 13px; border-radius: 999px; font-weight: 700; font-size: 13px;
+      background: rgba(255,255,255,0.1); color: var(--paper);
+      display: inline-flex; align-items: center; gap: 6px;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .planet-btn:hover { background: rgba(255,255,255,0.2); transform: translateY(-1px); }
+    .planet-btn.active { background: var(--paper); color: var(--ink); }
+
+    .hint {
+      position: fixed; bottom: 72px; left: 50%; transform: translateX(-50%);
+      background: rgba(20, 23, 43, 0.72); color: rgba(250,246,238,0.92);
+      padding: 6px 14px; border-radius: 999px; font-size: 12px; font-weight: 600;
+      pointer-events: none; z-index: 8; white-space: nowrap;
+    }
+
+    .touch-pad {
+      position: fixed; bottom: 86px; left: 16px; right: 16px;
+      display: none; justify-content: space-between; pointer-events: none; z-index: 11;
+    }
+    @media (hover: none) and (pointer: coarse) {
+      .touch-pad.show { display: flex; }
+      .hint { display: none; }
+    }
+    .dpad { display: grid; grid-template-columns: repeat(3, 48px); gap: 4px; pointer-events: auto; }
+    .dpad button, .jump-btn {
+      width: 48px; height: 48px; border-radius: 14px;
+      background: rgba(250,246,238,0.78); color: var(--ink); border: 1.5px solid rgba(46,41,37,0.22);
+      font-size: 18px; font-weight: 700; display: grid; place-items: center;
+    }
+    .jump-btn {
+      pointer-events: auto; width: 68px; height: 68px; border-radius: 50%; align-self: flex-end;
+      background: rgba(217, 107, 39, 0.9); color: #fff; border: 2px solid #fff; font-size: 24px;
+    }
+
+    .story-card {
+      position: fixed; inset: 0; display: none; place-items: center;
+      background: rgba(14, 16, 30, 0.62); backdrop-filter: blur(8px);
+      z-index: 30; padding: 16px;
+    }
+    .story-card.show { display: grid; }
+    .story-inner {
+      width: min(520px, 100%); background: var(--paper); color: var(--ink);
+      border-radius: 26px; overflow: hidden;
+      border: 2px solid rgba(46,41,37,0.12);
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
+    }
+    .story-inner img {
+      width: 100%; max-height: 280px; object-fit: cover; display: block;
+      background: #EAE2D3;
+    }
+    .story-body { padding: 18px 22px 22px; }
+    .story-meta { font-size: 12px; font-weight: 700; color: var(--remi); margin-bottom: 4px; }
+    .story-body h3 { margin: 0 0 8px; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 26px; }
+    .story-text { margin: 0 0 16px; font-size: 18px; line-height: 1.55; }
+    .story-actions { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      border: 0; cursor: pointer; font-family: inherit; font-weight: 700; font-size: 14px;
+      padding: 11px 18px; border-radius: 14px; background: var(--remi); color: #fff;
+    }
+    .btn.alt { background: rgba(46,41,37,0.1); color: var(--ink); }
+
+    .toast {
+      position: fixed; top: 68px; left: 50%; transform: translateX(-50%);
+      background: rgba(20, 23, 43, 0.9); color: #FAF6EE;
+      padding: 10px 18px; border-radius: 999px; font-size: 13px; font-weight: 600;
+      border: 1px solid rgba(255,255,255,0.2);
+      opacity: 0; pointer-events: none; transition: opacity 0.25s ease; z-index: 40;
+    }
+    .toast.show { opacity: 1; }
+  </style>
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <div class="hud-top">
+    <div class="group">
+      <a class="pill" href="../index.html">← <span data-i18n="hub">Jeux</span></a>
+      <button class="pill dark" id="galaxyBtn">🪐 <span data-i18n="galaxy">Galaxie</span></button>
+    </div>
+    <div class="group">
+      <span class="pill gold" id="starsPill">⭐ 0</span>
+      <button class="pill xr" id="vrBtn">VR</button>
+      <button class="pill xr" id="arBtn">AR</button>
+      <button class="pill" id="langBtn">FR</button>
+    </div>
+  </div>
+
+  <div class="hint" id="hintText">Glissez pour tourner • Cliquez une planète pour y atterrir !</div>
+
+  <div class="touch-pad" id="touchPad">
+    <div class="dpad">
+      <span></span><button id="tUp">▲</button><span></span>
+      <button id="tLeft">◀</button><button id="tDown">▼</button><button id="tRight">▶</button>
+    </div>
+    <button class="jump-btn" id="tJump">⤒</button>
+  </div>
+
+  <div class="dock" id="planetDock"></div>
+
+  <div class="story-card" id="storyModal">
+    <div class="story-inner">
+      <img id="modalImg" src="../../assets/story_01/spread_01.jpg" alt="Story spread" />
+      <div class="story-body">
+        <div class="story-meta" id="modalMeta"></div>
+        <h3 id="modalTitle"></h3>
+        <p class="story-text" id="modalText"></p>
+        <div class="story-actions">
+          <button class="btn alt" id="modalNextSpread" data-i18n="nextPage">Page suivante →</button>
+          <button class="btn" id="modalClose" data-i18n="continue">Continuer ⭐</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+    import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+    // --- Trilingual UI ---
+    const LANGS = ['fr', 'en', 'ar'];
+    let lang = 'fr';
+    const I18N = {
+      fr: {
+        hub: 'Jeux', galaxy: 'Galaxie', continue: 'Continuer ⭐', nextPage: 'Page suivante →',
+        hintGalaxy: 'Glissez pour tourner • Cliquez une planète pour y atterrir !',
+        hintPlanet: 'WASD / Flèches : Courir sur la planète • Espace : Sauter • Approchez une lanterne pour lire !',
+        noVR: 'Casque WebXR VR non détecté — utilisez la souris / tactile en 3D !',
+        noAR: 'WebXR AR non supporté sur cet appareil — essayez sur mobile compatible AR.',
+        pageLabel: (n) => `Double-page ${n}`,
+        glbLoaded: 'Modèle Blender remi_fox.glb chargé !'
+      },
+      en: {
+        hub: 'Games', galaxy: 'Galaxy', continue: 'Continue ⭐', nextPage: 'Next Page →',
+        hintGalaxy: 'Drag to orbit • Click any planet to land on it!',
+        hintPlanet: 'WASD / Arrows: Run on the planet • Space: Jump • Walk near a lantern to read!',
+        noVR: 'WebXR VR headset not detected — explore in 3D with mouse/touch!',
+        noAR: 'WebXR AR is not supported on this device — try an AR-capable mobile browser.',
+        pageLabel: (n) => `Spread ${n}`,
+        glbLoaded: 'Blender remi_fox.glb loaded!'
+      },
+      ar: {
+        hub: 'الْأَلْعَابُ', galaxy: 'الْمَجَرَّةُ', continue: 'مُتَابَعَةٌ ⭐', nextPage: 'الصَّفْحَةُ التَّالِيَةُ ←',
+        hintGalaxy: 'اسْحَبْ لِلدَّوَرَانِ • انْقُرْ عَلَى أَيِّ كَوْكَبٍ لِلْهُبُوطِ عَلَيْهِ!',
+        hintPlanet: 'الْأَسْهُمُ / WASD لِلْجَرْيِ • مِسَافَةٌ لِلْقَفْزِ • اقْتَرِبْ مِنَ الْفَانُوسِ لِلْقِرَاءَةِ!',
+        noVR: 'لَمْ يُعْثَرْ عَلَى نَظَّارَةِ VR — اسْتَمْتِعْ بِالتَّجْرِبَةِ ثُلَاثِيَّةِ الْأَبْعَادِ!',
+        noAR: 'وُضْعُ AR غَيْرُ مَدْعُومٍ عَلَى هَذَا الْجِهَازِ.',
+        pageLabel: (n) => `الصَّفْحَةُ ${n}`,
+        glbLoaded: 'تَمَّ تَحْمِيلُ remi_fox.glb!'
+      }
+    };
+
+    const PLANETS_DEF = [
+      { id: 'story_01', emoji: '🥐', name: { fr: 'Boulangerie', en: 'Bakery', ar: 'الْمَخْبَزُ' }, color: 0xD96B27, accent: 0xF7C948, radius: 3.1, orbitR: 11.5, speed: 0.16, angle: 0.2, theme: 'bakery' },
+      { id: 'story_02', emoji: '🫧', name: { fr: 'Bulles', en: 'Bubbles', ar: 'الْفُقَّاعَاتُ' }, color: 0x9B86B8, accent: 0xB8E4FA, radius: 3.2, orbitR: 18.0, speed: 0.12, angle: 1.5, theme: 'bubbles' },
+      { id: 'story_03', emoji: '🍓', name: { fr: 'Parc Monceau', en: 'Parc Monceau', ar: 'الْحَدِيقَةُ' }, color: 0x5B9A68, accent: 0xE6534B, radius: 3.4, orbitR: 25.0, speed: 0.095, angle: 2.8, theme: 'park' },
+      { id: 'story_04', emoji: '🎩', name: { fr: 'Pont des Arts', en: 'Pont des Arts', ar: 'الْجِسْرُ' }, color: 0xE6534B, accent: 0xF7C948, radius: 3.0, orbitR: 32.0, speed: 0.08, angle: 4.1, theme: 'hat' },
+      { id: 'story_05', emoji: '🌙', name: { fr: 'Toits Étoilés', en: 'Starry Roofs', ar: 'الْأَسْطُحُ' }, color: 0x3B7A8C, accent: 0xF7C948, radius: 3.3, orbitR: 39.5, speed: 0.065, angle: 5.2, theme: 'night' },
+      { id: 'story_07', emoji: '☁️', name: { fr: 'Nuages de Gigi', en: "Gigi's Clouds", ar: 'سُحُبُ جِيجِي' }, color: 0xF7C948, accent: 0xFAF6EE, radius: 3.2, orbitR: 47.0, speed: 0.052, angle: 0.9, theme: 'clouds' }
+    ];
+
+    // --- Toast & Audio ---
+    const toastEl = document.getElementById('toast');
+    let toastTimer = null;
+    function toast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2800);
+    }
+    let audioCtx = null;
+    function chime(freq = 660, dur = 0.22) {
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+        o.type = 'triangle';
+        o.frequency.setValueAtTime(freq, audioCtx.currentTime);
+        o.frequency.exponentialRampToValueAtTime(freq * 1.4, audioCtx.currentTime + dur);
+        g.gain.setValueAtTime(0.08, audioCtx.currentTime);
+        g.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + dur);
+        o.connect(g); g.connect(audioCtx.destination);
+        o.start(); o.stop(audioCtx.currentTime + dur);
+      } catch (_) {}
+    }
+
+    // --- Load Live Story Manifests ---
+    const storyCache = {};
+    async function loadStory(storyId) {
+      if (storyCache[storyId]) return storyCache[storyId];
+      try {
+        const res = await fetch(`../../data/stories/${storyId}.json`);
+        if (res.ok) {
+          storyCache[storyId] = await res.json();
+          return storyCache[storyId];
+        }
+      } catch (_) {}
+      return null;
+    }
+
+    // --- Three.js Renderer & Scene ---
+    const canvas = document.getElementById('scene');
+    const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+    renderer.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.xr.enabled = true;
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x14172B);
+    scene.fog = new THREE.FogExp2(0x14172B, 0.0065);
+
+    const camera = new THREE.PerspectiveCamera(58, window.innerWidth / window.innerHeight, 0.1, 260);
+    camera.position.set(0, 28, 56);
+
+    const controls = new OrbitControls(camera, canvas);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.06;
+    controls.maxDistance = 95;
+    controls.minDistance = 6;
+
+    // Warm storybook lighting
+    const hemi = new THREE.HemisphereLight(0xFFF6E8, 0x3B4670, 1.05);
+    scene.add(hemi);
+    const sunLight = new THREE.PointLight(0xFFE19E, 3.2, 160, 0.6);
+    sunLight.position.set(0, 0, 0);
+    scene.add(sunLight);
+    const dirLight = new THREE.DirectionalLight(0xFAF6EE, 0.9);
+    dirLight.position.set(22, 36, 18);
+    scene.add(dirLight);
+
+    // Starfield
+    const starGeo = new THREE.BufferGeometry();
+    const starPos = new Float32Array(1200 * 3);
+    for (let i = 0; i < 1200; i++) {
+      const r = 70 + Math.random() * 110;
+      const th = Math.random() * Math.PI * 2;
+      const ph = Math.acos(2 * Math.random() - 1);
+      starPos[i * 3] = r * Math.sin(ph) * Math.cos(th);
+      starPos[i * 3 + 1] = r * Math.cos(ph);
+      starPos[i * 3 + 2] = r * Math.sin(ph) * Math.sin(th);
+    }
+    starGeo.setAttribute('position', new THREE.BufferAttribute(starPos, 3));
+    const stars = new THREE.Points(starGeo, new THREE.PointsMaterial({ color: 0xFAF6EE, size: 0.42, transparent: true, opacity: 0.85 }));
+    scene.add(stars);
+
+    // Central Golden Sun + Mini Eiffel Spire
+    const sunGroup = new THREE.Group();
+    const sunCore = new THREE.Mesh(
+      new THREE.SphereGeometry(4.2, 32, 24),
+      new THREE.MeshStandardMaterial({ color: 0xF7C948, emissive: 0xD96B27, emissiveIntensity: 0.85, roughness: 0.35 })
+    );
+    sunGroup.add(sunCore);
+    const spire = new THREE.Mesh(
+      new THREE.ConeGeometry(0.9, 5.2, 4),
+      new THREE.MeshStandardMaterial({ color: 0xFAF6EE, emissive: 0xF7C948, emissiveIntensity: 0.4 })
+    );
+    spire.position.y = 5.4;
+    sunGroup.add(spire);
+    scene.add(sunGroup);
+
+    // --- Procedural Articulated Rémi Fox (exact locked palette) ---
+    function buildProceduralRemi() {
+      const g = new THREE.Group();
+      const mFur = new THREE.MeshStandardMaterial({ color: 0xD96B27, roughness: 0.72 });
+      const mCoat = new THREE.MeshStandardMaterial({ color: 0x6E352C, roughness: 0.82 });
+      const mTie = new THREE.MeshStandardMaterial({ color: 0x3B7A8C, roughness: 0.5 });
+      const mCream = new THREE.MeshStandardMaterial({ color: 0xFAF6EE, roughness: 0.8 });
+      const mInk = new THREE.MeshStandardMaterial({ color: 0x2E2925, roughness: 0.35 });
+
+      const body = new THREE.Mesh(new THREE.SphereGeometry(0.36, 18, 14), mCoat);
+      body.scale.set(1.0, 1.15, 0.88); body.position.y = 0.58; g.add(body);
+      const belly = new THREE.Mesh(new THREE.SphereGeometry(0.22, 14, 12), mCream);
+      belly.scale.set(1, 1.2, 0.6); belly.position.set(0, 0.56, 0.22); g.add(belly);
+      const tie = new THREE.Mesh(new THREE.BoxGeometry(0.24, 0.1, 0.08), mTie);
+      tie.position.set(0, 0.85, 0.28); g.add(tie);
+
+      const head = new THREE.Mesh(new THREE.SphereGeometry(0.36, 20, 16), mFur);
+      head.scale.set(1.12, 0.92, 0.98); head.position.y = 1.15; g.add(head);
+      const snout = new THREE.Mesh(new THREE.SphereGeometry(0.15, 14, 10), mCream);
+      snout.position.set(0, 1.07, 0.30); g.add(snout);
+      const nose = new THREE.Mesh(new THREE.SphereGeometry(0.055, 10, 8), mInk);
+      nose.position.set(0, 1.09, 0.44); g.add(nose);
+      for (const sx of [-0.14, 0.14]) {
+        const eye = new THREE.Mesh(new THREE.SphereGeometry(0.05, 10, 8), mInk);
+        eye.position.set(sx, 1.20, 0.31); g.add(eye);
+        const ear = new THREE.Mesh(new THREE.ConeGeometry(0.12, 0.32, 12), mFur);
+        ear.position.set(sx * 1.85, 1.48, 0); ear.rotation.z = sx > 0 ? -0.25 : 0.25; g.add(ear);
+      }
+
+      const tail = new THREE.Group();
+      tail.position.set(0, 0.48, -0.28);
+      const tMain = new THREE.Mesh(new THREE.SphereGeometry(0.18, 14, 10), mFur);
+      tMain.scale.set(0.9, 1.0, 1.7); tMain.position.z = -0.22; tail.add(tMain);
+      const tTip = new THREE.Mesh(new THREE.SphereGeometry(0.12, 12, 10), mCream);
+      tTip.position.z = -0.46; tail.add(tTip);
+      g.add(tail);
+
+      const legL = new THREE.Mesh(new THREE.CapsuleGeometry(0.08, 0.16, 6, 10), mInk);
+      legL.position.set(-0.15, 0.18, 0); g.add(legL);
+      const legR = legL.clone(); legR.position.x = 0.15; g.add(legR);
+
+      g.userData = { tail, legL, legR, body };
+      return g;
+    }
+
+    const remiHolder = new THREE.Group();
+    let remiModel = buildProceduralRemi();
+    remiHolder.add(remiModel);
+    remiHolder.visible = false;
+    scene.add(remiHolder);
+
+    // Automatically upgrade to local Blender .glb if present!
+    new GLTFLoader().load('../assets/models/remi_fox.glb', (gltf) => {
+      remiHolder.remove(remiModel);
+      remiModel = gltf.scene;
+      remiModel.scale.setScalar(0.85);
+      remiHolder.add(remiModel);
+      toast(I18N[lang].glbLoaded);
+    }, undefined, () => { /* Procedural Rémi fallback active */ });
+
+    // --- Build All 6 Story Planets + Live Orbiting Props ---
+    const planets = [];
+    const clickableMeshes = [];
+
+    for (const def of PLANETS_DEF) {
+      // Orbit ring
+      const ringGeo = new THREE.RingGeometry(def.orbitR - 0.08, def.orbitR + 0.08, 96);
+      ringGeo.rotateX(-Math.PI / 2);
+      const ring = new THREE.Mesh(ringGeo, new THREE.MeshBasicMaterial({ color: def.accent, transparent: true, opacity: 0.22, side: THREE.DoubleSide }));
+      scene.add(ring);
+
+      const pGroup = new THREE.Group();
+      const sphere = new THREE.Mesh(
+        new THREE.SphereGeometry(def.radius, 36, 28),
+        new THREE.MeshStandardMaterial({ color: def.color, roughness: 0.82, metalness: 0.04 })
+      );
+      sphere.userData = { planetId: def.id };
+      pGroup.add(sphere);
+      clickableMeshes.push(sphere);
+
+      // Theme props so you can SEE what's happening on each planet from space!
+      const orbitProps = new THREE.Group();
+      pGroup.add(orbitProps);
+      if (def.theme === 'bubbles') {
+        for (let i = 0; i < 8; i++) {
+          const b = new THREE.Mesh(
+            new THREE.SphereGeometry(0.42 + (i % 3) * 0.14, 18, 14),
+            new THREE.MeshPhysicalMaterial({ color: 0xD8F0FF, transparent: true, opacity: 0.65, roughness: 0.05 })
+          );
+          const a = (i / 8) * Math.PI * 2;
+          b.position.set(Math.cos(a) * (def.radius + 1.15), Math.sin(i * 1.4) * 1.2, Math.sin(a) * (def.radius + 1.15));
+          orbitProps.add(b);
+        }
+      } else if (def.theme === 'park') {
+        for (let i = 0; i < 5; i++) {
+          const tree = new THREE.Group();
+          const a = (i / 5) * Math.PI * 2;
+          const dir = new THREE.Vector3(Math.cos(a), 0.35 * (i % 2 === 0 ? 1 : -1), Math.sin(a)).normalize();
+          const trunk = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.14, 0.8, 8), new THREE.MeshStandardMaterial({ color: 0x6E352C }));
+          trunk.position.y = 0.4;
+          const crown = new THREE.Mesh(new THREE.SphereGeometry(0.52, 12, 10), new THREE.MeshStandardMaterial({ color: 0x7BA08C }));
+          crown.position.y = 1.0;
+          tree.add(trunk, crown);
+          tree.position.copy(dir).multiplyScalar(def.radius - 0.05);
+          tree.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir);
+          pGroup.add(tree);
+        }
+      } else if (def.theme === 'clouds') {
+        for (let i = 0; i < 7; i++) {
+          const a = (i / 7) * Math.PI * 2;
+          const cl = new THREE.Mesh(new THREE.SphereGeometry(0.7, 14, 10), new THREE.MeshStandardMaterial({ color: 0xFAF6EE, roughness: 0.95 }));
+          cl.scale.set(1.5, 0.7, 1.0);
+          cl.position.set(Math.cos(a) * (def.radius + 1.2), Math.sin(i * 2) * 0.6, Math.sin(a) * (def.radius + 1.2));
+          orbitProps.add(cl);
+        }
+        const balloon = new THREE.Mesh(new THREE.SphereGeometry(0.45, 16, 12), new THREE.MeshStandardMaterial({ color: 0xE6534B }));
+        balloon.position.set(0, def.radius + 1.6, 0);
+        orbitProps.add(balloon);
+      } else {
+        for (let i = 0; i < 6; i++) {
+          const a = (i / 6) * Math.PI * 2;
+          const gem = new THREE.Mesh(
+            new THREE.OctahedronGeometry(0.32),
+            new THREE.MeshStandardMaterial({ color: def.accent, emissive: def.accent, emissiveIntensity: 0.45 })
+          );
+          gem.position.set(Math.cos(a) * (def.radius + 1.1), Math.sin(i * 1.9) * 0.9, Math.sin(a) * (def.radius + 1.1));
+          orbitProps.add(gem);
+        }
+      }
+
+      // 4 Glowing Story-Beat Lantern Beacons anchored on the sphere surface
+      const beacons = [];
+      const bDirs = [
+        new THREE.Vector3(0, 0.85, 0.52).normalize(),
+        new THREE.Vector3(0.9, 0.25, 0.35).normalize(),
+        new THREE.Vector3(0, -0.25, -0.96).normalize(),
+        new THREE.Vector3(-0.9, 0.35, -0.25).normalize()
+      ];
+      bDirs.forEach((dir, bi) => {
+        const lantern = new THREE.Mesh(
+          new THREE.OctahedronGeometry(0.36),
+          new THREE.MeshStandardMaterial({ color: 0xF7C948, emissive: 0xD96B27, emissiveIntensity: 0.9 })
+        );
+        lantern.position.copy(dir).multiplyScalar(def.radius + 0.45);
+        lantern.userData = { planetId: def.id, spreadIndex: bi * 2 };
+        pGroup.add(lantern);
+        beacons.push({ mesh: lantern, dir, spreadNum: bi * 2 + 1, collected: false });
+      });
+
+      scene.add(pGroup);
+      planets.push({ def, group: pGroup, sphere, orbitProps, beacons, angle: def.angle });
+    }
+
+    // --- Build Bottom Planet Dock ---
+    const dock = document.getElementById('planetDock');
+    function renderDock() {
+      dock.innerHTML = '';
+      for (const p of planets) {
+        const btn = document.createElement('button');
+        btn.className = 'planet-btn' + (activePlanet === p ? ' active' : '');
+        btn.textContent = `${p.def.emoji} ${p.def.name[lang]}`;
+        btn.addEventListener('click', () => enterPlanet(p));
+        dock.appendChild(btn);
+      }
+    }
+
+    // --- Game State ---
+    let activePlanet = null;
+    let remiNormal = new THREE.Vector3(0, 1, 0);
+    let remiForward = new THREE.Vector3(0, 0, 1);
+    let remiJumpH = 0, remiVelH = 0, walkPhase = 0;
+    let starsCollected = 0;
+    let modalOpen = false;
+    let activeStoryData = null;
+    let activeSpreadIdx = 0;
+
+    function enterPlanet(p) {
+      activePlanet = p;
+      remiNormal.set(0, 1, 0);
+      remiForward.set(0, 0, 1);
+      remiJumpH = 0; remiVelH = 0;
+      remiHolder.visible = true;
+      document.getElementById('touchPad').classList.add('show');
+      document.getElementById('hintText').textContent = I18N[lang].hintPlanet;
+      renderDock();
+      chime(523, 0.25);
+      loadStory(p.def.id);
+    }
+
+    function exitToGalaxy() {
+      activePlanet = null;
+      remiHolder.visible = false;
+      document.getElementById('touchPad').classList.remove('show');
+      document.getElementById('hintText').textContent = I18N[lang].hintGalaxy;
+      controls.target.set(0, 0, 0);
+      renderDock();
+      chime(392, 0.2);
+    }
+
+    document.getElementById('galaxyBtn').addEventListener('click', exitToGalaxy);
+
+    // --- Click any planet in 3D ---
+    const raycaster = new THREE.Raycaster();
+    const pointer = new THREE.Vector2();
+    let downX = 0, downY = 0;
+    canvas.addEventListener('pointerdown', (e) => { downX = e.clientX; downY = e.clientY; });
+    canvas.addEventListener('pointerup', (e) => {
+      if (Math.hypot(e.clientX - downX, e.clientY - downY) > 6 || activePlanet || modalOpen) return;
+      pointer.x = (e.clientX / window.innerWidth) * 2 - 1;
+      pointer.y = -(e.clientY / window.innerHeight) * 2 + 1;
+      raycaster.setFromCamera(pointer, camera);
+      const hits = raycaster.intersectObjects(clickableMeshes);
+      if (hits.length > 0) {
+        const pid = hits[0].object.userData.planetId;
+        const found = planets.find(pl => pl.def.id === pid);
+        if (found) enterPlanet(found);
+      }
+    });
+
+    // --- Keyboard + Touch Input ---
+    const keys = {};
+    window.addEventListener('keydown', e => {
+      keys[e.code] = true;
+      if (e.code === 'KeyM') exitToGalaxy();
+      if (e.code === 'Space' && activePlanet && !modalOpen && remiJumpH <= 0.01) {
+        remiVelH = 6.2; chime(440, 0.14);
+      }
+    });
+    window.addEventListener('keyup', e => { keys[e.code] = false; });
+
+    function bindTouchBtn(id, code) {
+      const el = document.getElementById(id);
+      el.addEventListener('pointerdown', e => { e.preventDefault(); keys[code] = true; if (code === 'Space' && activePlanet && remiJumpH <= 0.01) { remiVelH = 6.2; chime(440, 0.14); } });
+      el.addEventListener('pointerup', () => { keys[code] = false; });
+      el.addEventListener('pointercancel', () => { keys[code] = false; });
+    }
+    bindTouchBtn('tUp', 'ArrowUp'); bindTouchBtn('tDown', 'ArrowDown');
+    bindTouchBtn('tLeft', 'ArrowLeft'); bindTouchBtn('tRight', 'ArrowRight');
+    bindTouchBtn('tJump', 'Space');
+
+    // --- Story Spread Modal ---
+    function showSpreadModal(story, spreadIdx) {
+      modalOpen = true;
+      activeStoryData = story;
+      activeSpreadIdx = spreadIdx;
+      const sp = story.spreads[spreadIdx] || story.spreads[0];
+      const loc = sp.localization[lang] || sp.localization.fr;
+      const langMeta = story.supported_languages.find(l => l.code === lang) || story.supported_languages[0];
+      const img = sp.preview_art ? `../../${sp.preview_art.primary}` : (sp.storyboard_portrait ? `../../${sp.storyboard_portrait}` : `../../${story.cover_image}`);
+      document.getElementById('modalImg').src = img;
+      document.getElementById('modalMeta').textContent = `${I18N[lang].pageLabel(sp.spread_number)}`;
+      document.getElementById('modalTitle').textContent = langMeta.title;
+      document.getElementById('modalText').textContent = loc.text;
+      document.getElementById('storyModal').classList.add('show');
+    }
+    document.getElementById('modalClose').addEventListener('click', () => {
+      document.getElementById('storyModal').classList.remove('show');
+      modalOpen = false;
+    });
+    document.getElementById('modalNextSpread').addEventListener('click', () => {
+      if (!activeStoryData) return;
+      const next = (activeSpreadIdx + 1) % activeStoryData.spreads.length;
+      showSpreadModal(activeStoryData, next);
+      chime(659, 0.16);
+    });
+
+    // --- WebXR VR / AR Launchers ---
+    async function launchXR(mode) {
+      if (!navigator.xr) { toast(mode === 'immersive-vr' ? I18N[lang].noVR : I18N[lang].noAR); return; }
+      const supported = await navigator.xr.isSessionSupported(mode).catch(() => false);
+      if (!supported) { toast(mode === 'immersive-vr' ? I18N[lang].noVR : I18N[lang].noAR); return; }
+      const session = await navigator.xr.requestSession(mode, mode === 'immersive-ar' ? { optionalFeatures: ['hit-test', 'local-floor'] } : { optionalFeatures: ['local-floor'] });
+      if (mode === 'immersive-ar') { scene.background = null; scene.fog = null; }
+      renderer.xr.setSession(session);
+      session.addEventListener('end', () => {
+        scene.background = new THREE.Color(0x14172B);
+        scene.fog = new THREE.FogExp2(0x14172B, 0.0065);
+      });
+    }
+    document.getElementById('vrBtn').addEventListener('click', () => launchXR('immersive-vr'));
+    document.getElementById('arBtn').addEventListener('click', () => launchXR('immersive-ar'));
+
+    // --- Language Switch ---
+    function applyLang() {
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.getElementById('langBtn').textContent = lang === 'ar' ? 'عربي' : lang.toUpperCase();
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const k = el.getAttribute('data-i18n');
+        if (I18N[lang][k]) el.textContent = I18N[lang][k];
+      });
+      document.getElementById('hintText').textContent = activePlanet ? I18N[lang].hintPlanet : I18N[lang].hintGalaxy;
+      renderDock();
+    }
+    document.getElementById('langBtn').addEventListener('click', () => {
+      lang = LANGS[(LANGS.indexOf(lang) + 1) % LANGS.length];
+      applyLang();
+    });
+
+    window.addEventListener('resize', () => {
+      camera.aspect = window.innerWidth / window.innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+
+    // --- Main Animation Loop ---
+    const clock = new THREE.Clock();
+    const tmpRight = new THREE.Vector3();
+    const tmpMove = new THREE.Vector3();
+    const tmpMat = new THREE.Matrix4();
+    const tmpQuat = new THREE.Quaternion();
+    const camGoal = new THREE.Vector3();
+    const worldBeacon = new THREE.Vector3();
+
+    renderer.setAnimationLoop(() => {
+      const dt = Math.min(0.05, clock.getDelta());
+      const t = clock.elapsedTime;
+
+      sunGroup.rotation.y += dt * 0.2;
+
+      // Orbit all 6 story planets smoothly
+      for (const p of planets) {
+        if (activePlanet !== p) p.angle += p.def.speed * dt;
+        p.group.position.set(
+          Math.cos(p.angle) * p.def.orbitR,
+          Math.sin(t * 0.6 + p.def.angle) * 0.9,
+          Math.sin(p.angle) * p.def.orbitR
+        );
+        p.orbitProps.rotation.y += dt * 0.55;
+        p.beacons.forEach((b, i) => {
+          b.mesh.rotation.y += dt * 1.8;
+          b.mesh.scale.setScalar(b.collected ? 0.65 : (0.95 + Math.sin(t * 3.5 + i) * 0.14));
+        });
+      }
+
+      if (activePlanet && !renderer.xr.isPresenting) {
+        const pPos = activePlanet.group.position;
+        const R = activePlanet.def.radius;
+
+        // Spherical tangent movement
+        let inpF = (keys.ArrowUp || keys.KeyW ? 1 : 0) - (keys.ArrowDown || keys.KeyS ? 1 : 0);
+        let inpS = (keys.ArrowRight || keys.KeyD ? 1 : 0) - (keys.ArrowLeft || keys.KeyA ? 1 : 0);
+        if (modalOpen) { inpF = 0; inpS = 0; }
+
+        tmpRight.crossVectors(remiForward, remiNormal).normalize();
+        tmpMove.set(0, 0, 0).addScaledVector(remiForward, inpF).addScaledVector(tmpRight, inpS);
+
+        if (tmpMove.lengthSq() > 0.001) {
+          tmpMove.normalize();
+          remiForward.lerp(tmpMove, Math.min(1, dt * 8)).normalize();
+          const ang = (2.7 / R) * dt;
+          remiNormal.addScaledVector(tmpMove, ang).normalize();
+          // Re-orthogonalize forward tangent
+          remiForward.addScaledVector(remiNormal, -remiForward.dot(remiNormal)).normalize();
+          walkPhase += dt * 11;
+        }
+
+        // Radial jump physics
+        remiJumpH += remiVelH * dt;
+        remiVelH -= 16.5 * dt;
+        if (remiJumpH < 0) { remiJumpH = 0; remiVelH = 0; }
+
+        // Place & orient Rémi upright on sphere
+        remiHolder.position.copy(pPos).addScaledVector(remiNormal, R + remiJumpH);
+        tmpRight.crossVectors(remiNormal, remiForward).normalize();
+        tmpMat.makeBasis(tmpRight, remiNormal, remiForward);
+        tmpQuat.setFromRotationMatrix(tmpMat);
+        remiHolder.quaternion.slerp(tmpQuat, Math.min(1, dt * 16));
+
+        // Procedural walk/tail animation
+        if (remiModel.userData && remiModel.userData.tail) {
+          const swing = tmpMove.lengthSq() > 0.001 ? Math.sin(walkPhase) * 0.5 : 0;
+          remiModel.userData.legL.rotation.x = swing;
+          remiModel.userData.legR.rotation.x = -swing;
+          remiModel.userData.tail.rotation.y = Math.sin(t * 5) * 0.3;
+        }
+
+        // Check story beacon proximity
+        if (!modalOpen) {
+          for (const b of activePlanet.beacons) {
+            if (b.collected) continue;
+            b.mesh.getWorldPosition(worldBeacon);
+            if (remiHolder.position.distanceTo(worldBeacon) < 1.25) {
+              b.collected = true;
+              b.mesh.material.color.setHex(0x5B9A68);
+              b.mesh.material.emissive.setHex(0x5B9A68);
+              starsCollected++;
+              document.getElementById('starsPill').textContent = `⭐ ${starsCollected}`;
+              chime(784, 0.28);
+              loadStory(activePlanet.def.id).then(st => {
+                if (st) showSpreadModal(st, Math.min(b.spreadNum - 1, st.spreads.length - 1));
+              });
+            }
+          }
+        }
+
+        // Third-person planet camera
+        camGoal.copy(remiHolder.position)
+          .addScaledVector(remiNormal, 5.2)
+          .addScaledVector(remiForward, -8.4);
+        camera.position.lerp(camGoal, Math.min(1, dt * 4.5));
+        controls.target.lerp(remiHolder.position, Math.min(1, dt * 6));
+        controls.update();
+      } else {
+        controls.update();
+      }
+
+      renderer.render(scene, camera);
+    });
+
+    applyLang();
+  </script>
+</body>
+</html>
