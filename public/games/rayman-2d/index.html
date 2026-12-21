@@ -808,6 +808,14 @@
       ctx.restore();
     }
 
+    // Preload real watercolor story backdrops
+    const BACKDROP_IDS = ['story_01', 'story_02', 'story_04', 'story_03', 'story_05', 'story_07'];
+    const backdropImgs = BACKDROP_IDS.map((sid) => {
+      const im = new Image();
+      im.src = `../assets/backdrops/act_${sid}.jpg`;
+      return im;
+    });
+
     function draw() {
       // Sky watercolor wash
       const sky = ctx.createLinearGradient(0, 0, 0, H);
@@ -817,8 +825,21 @@
       ctx.fillStyle = sky;
       ctx.fillRect(0, 0, W, H);
 
+      // Real illustrated watercolor backdrop with soft parallax
+      const bg = backdropImgs[actIdx];
+      if (bg && bg.complete && bg.naturalWidth > 0) {
+        ctx.save();
+        ctx.globalAlpha = actIdx === 4 ? 0.34 : 0.48;
+        const scale = Math.max(W / bg.naturalWidth, H / bg.naturalHeight) * 1.12;
+        const bw = bg.naturalWidth * scale;
+        const bh = bg.naturalHeight * scale;
+        const ox = -((camX * 0.04) % Math.max(1, bw - W));
+        ctx.drawImage(bg, ox, (H - bh) * 0.5, bw, bh);
+        ctx.restore();
+      }
+
       // Soft drifting clouds
-      ctx.fillStyle = 'rgba(255, 253, 248, 0.68)';
+      ctx.fillStyle = 'rgba(255, 253, 248, 0.58)';
       for (let i = 0; i < 6; i++) {
         const cx = ((i * 340 - camX * 0.12 + time * 8) % (W + 420)) - 180;
         const cy = 90 + (i % 3) * 58;
@@ -938,6 +959,26 @@
       }
       ctx.globalAlpha = 1;
 
+      ctx.restore();
+
+      // Soft warm picture-book vignette
+      const vig = ctx.createRadialGradient(W * 0.5, H * 0.5, Math.min(W, H) * 0.35, W * 0.5, H * 0.5, Math.max(W, H) * 0.72);
+      vig.addColorStop(0, 'rgba(46, 41, 37, 0)');
+      vig.addColorStop(1, 'rgba(46, 41, 37, 0.24)');
+      ctx.fillStyle = vig;
+      ctx.fillRect(0, 0, W, H);
+
+      // Sleek Act progress bar
+      const prog = Math.max(0, Math.min(1, player.x / Math.max(1, level.goal.x)));
+      const barW = Math.min(260, W * 0.42);
+      const barX = (W - barW) * 0.5;
+      const barY = 14;
+      ctx.save();
+      ctx.fillStyle = 'rgba(250, 246, 238, 0.78)';
+      ctx.strokeStyle = 'rgba(46, 41, 37, 0.22)'; ctx.lineWidth = 1.5;
+      ctx.beginPath(); ctx.roundRect(barX, barY, barW, 8, 99); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = level.accent;
+      ctx.beginPath(); ctx.roundRect(barX + 1, barY + 1, Math.max(8, (barW - 2) * prog), 6, 99); ctx.fill();
       ctx.restore();
     }
 
