@@ -61,5 +61,102 @@
       }
     }
   },
-  "upcoming": []
+  "upcoming": [
+    {
+      "id": "origine_01",
+      "volume": 8,
+      "ornament": "🦊",
+      "cover": "assets/cast/remi.jpg",
+      "titles": {
+        "fr": "Origine : Rémi et son Petit Manteau",
+        "en": "Origin: Rémi and His Little Coat",
+        "ar": "الْبِدَايَةُ: رِيمِي وَمِعْطَفُهُ الصَّغِيرُ"
+      },
+      "theme": {
+        "fr": "Le renard curieux, son flair parisien et son nœud papillon bleu sarcelle.",
+        "en": "The curious Parisian fox, his keen nose, and his teal bow tie.",
+        "ar": "الثَّعْلَبُ الْفُضُولِيُّ، وَحَاسَّةُ شَمِّهِ، وَرَبْطَةُ عُنُقِهِ الزَّرْقَاءُ."
+      }
+    },
+    {
+      "id": "origine_02",
+      "volume": 9,
+      "ornament": "🐼",
+      "cover": "assets/cast/bao.jpg",
+      "titles": {
+        "fr": "Origine : Bao et le Croissant Tout Chaud",
+        "en": "Origin: Bao and the Warm Croissant",
+        "ar": "الْبِدَايَةُ: بَاوْ وَالْكُرُوَاسَانُ الدَّافِئُ"
+      },
+      "theme": {
+        "fr": "Le panda gourmand devant la boulangerie Le Petit Délice.",
+        "en": "The sweet-toothed panda outside Le Petit Délice bakery.",
+        "ar": "الْبَانْدَا الْمُحِبُّ لِلطَّعَامِ أَمَامَ مَخْبَزِ لُو بِيتِي دِيلِيسْ."
+      }
+    },
+    {
+      "id": "origine_03",
+      "volume": 10,
+      "ornament": "🐊",
+      "cover": "assets/cast/coco.jpg",
+      "titles": {
+        "fr": "Origine : Coco et la Grande Flaque",
+        "en": "Origin: Coco and the Big Puddle",
+        "ar": "الْبِدَايَةُ: كُوكُو وَالْبِرْكَةُ الْكَبِيرَةُ"
+      },
+      "theme": {
+        "fr": "Le crocodile joyeux qui adore l’eau et son écharpe moutarde.",
+        "en": "The cheerful crocodile who loves splashing in his mustard scarf.",
+        "ar": "التِّمْسَاحُ الْمَرِحُ الَّذِي يُحِبُّ الْمَاءَ وَوِشَاحَهُ الْخَرْدَلِيَّ."
+      }
+    },
+    {
+      "id": "origine_04",
+      "volume": 11,
+      "ornament": "🦛",
+      "cover": "assets/cast/hippo_bop.jpg",
+      "titles": {
+        "fr": "Origine : Hippo-Bop et les Bulles Douces",
+        "en": "Origin: Hippo-Bop and the Soft Bubbles",
+        "ar": "الْبِدَايَةُ: هِيبُو بُوبْ وَالْفُقَّاعَاتُ النَّاعِمَةُ"
+      },
+      "theme": {
+        "fr": "L’hippopotame calme, son béret gris-bleu et son rituel du bain.",
+        "en": "The gentle hippo, his slate-blue beret, and his cozy bath ritual.",
+        "ar": "فَرَسُ النَّهْرِ الْهَادِئُ، وَقُبَّعَتُهُ الرَّمَادِيَّةُ، وَطَقْسُ حَمَّامِهِ اللَّطِيفُ."
+      }
+    },
+    {
+      "id": "origine_05",
+      "volume": 12,
+      "ornament": "🐦‍⬛",
+      "cover": "assets/turnarounds/pipo_magpie_turnaround_sheet.jpg",
+      "titles": {
+        "fr": "Origine : Pipo et le Bouton Qui Brille",
+        "en": "Origin: Pipo and the Shiny Button",
+        "ar": "الْبِدَايَةُ: بِيبُو وَالزِّرُّ اللَّامِعُ"
+      },
+      "theme": {
+        "fr": "La pie farceuse qui collectionne les trésors brillants sur les toits.",
+        "en": "The playful magpie collecting shiny treasures across Paris rooftops.",
+        "ar": "الْعَقْعَقُ الْمَرِحُ الَّذِي يَجْمَعُ الْكُنُوزَ اللَّامِعَةَ فَوْقَ الْأَسْطُحِ."
+      }
+    },
+    {
+      "id": "origine_06",
+      "volume": 13,
+      "ornament": "🕊️",
+      "cover": "assets/turnarounds/gaston_pigeon_turnaround_sheet.jpg",
+      "titles": {
+        "fr": "Origine : Gaston et le Banc du Parc",
+        "en": "Origin: Gaston and the Park Bench",
+        "ar": "الْبِدَايَةُ: غَاسْتُونُ وَمَقْعَدُ الْحَدِيقَةِ"
+      },
+      "theme": {
+        "fr": "Le pigeon pressé qui veille sur le Parc Monceau en roucoulant.",
+        "en": "The bustling pigeon watching over Parc Monceau with cheerful coos.",
+        "ar": "الْحَمَامَةُ النَّشِيطَةُ الَّتِي تَحْرُسُ حَدِيقَةَ مُونْسُو بِهَدِيلِهَا اللَّطِيفِ."
+      }
+    }
+  ]
 }

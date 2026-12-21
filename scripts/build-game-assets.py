@@ -209,7 +209,7 @@ def main():
             "story_07",
             (198, 152, 74), (247, 201, 72), (250, 242, 214), (252, 250, 244), 707, "swirls",
             (168, 218, 244), (248, 244, 234), (212, 232, 244), (255, 242, 192),
-            ASSETS / "turnarounds" / "gigi_giraffe_turnaround_sheet.jpg",
+            ASSETS / "story_07" / "spread_01.jpg",
         ),
     ]
 
