@@ -53,10 +53,7 @@
       "ornament": "☁️",
       "fit": "cover",
       "fallback_portraits": {
-        "6": "assets/turnarounds/gigi_giraffe_turnaround_sheet.jpg",
-        "7": "assets/cast/remi.jpg",
-        "8": "assets/cast/gigi.jpg",
-        "9": "assets/turnarounds/gigi_giraffe_turnaround_sheet.jpg",
+        "9": "assets/cast/gigi.jpg",
         "10": "assets/covers/story_05_cover.jpg"
       }
     }

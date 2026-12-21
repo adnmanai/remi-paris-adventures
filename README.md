@@ -14,18 +14,20 @@ Trilingual (FR LTR, EN LTR, vocalized Arabic RTL with Tashkeel) interactive digi
   - **Vol. 3 — `story_03`:** *Le Pique-Nique Farfelu de Bao* — **10/10** spreads illustrated
   - **Vol. 4 — `story_04`:** *Le Chapeau Volant de Gaston* — **10/10** spreads illustrated
   - **Vol. 5 — `story_05`:** *Bonne Nuit sur les Toits de Paris* — **10/10** spreads illustrated
-  - **Vol. 7 — `story_07`:** *Gigi Touche les Nuages* — **5/10** spreads illustrated (`spread_06`–`10` pending)
+  - **Vol. 7 — `story_07`:** *Gigi Touche les Nuages* — **8/10** spreads illustrated (`spread_09`–`10` pending)
 - **Upcoming / Scripted:** 6 origin scripts (`stories/origines/`) and editorial catalogue (`stories/catalogue/`).
-- **Art Queue:** 5 pending spreads in `stories/art_queue.json`.
+- **Art Queue:** 2 pending spreads in `stories/art_queue.json` (`story_07_spread_09`, `story_07_spread_10`).
 
 ## Interactive Games (2D & 3D VR/AR)
 - **Arcade Hub:** `./games/` ([public/games/index.html](public/games/index.html))
-- **Game 1 — 2D Rayman / Prince of Persia Platformer:** `./games/rayman-2d/` (**6 playable story acts** covering Stories 01–05 & 07, wall-jump, tail-glide, air dash, bouncy awnings/bubbles, touch + keyboard, FR/EN/AR RTL)
-- **Game 2 — 3D Spherical-Planet VR/AR World (Super Mario Galaxy style):** `./games/planets-3d/` (all 6 live story planets orbiting with floating 3D trilingual labels, true radial gravity, story-beat beacons opening real book spreads, WebXR VR/AR support, auto-loads `remi_fox.glb`)
+- **Game 1 — 2D Rayman / Prince of Persia Platformer:** `./games/rayman-2d/` (**6 playable story acts** covering Stories 01–05 & 07, virtual-resolution dynamic camera with look-ahead & platform-locked vertical deadzone, hand-painted Haussmann rooftops, custom illustrated collectibles, cheering companion friends, FR/EN/AR RTL)
+- **Game 2 — 3D Spherical-Planet VR/AR World (Super Mario Galaxy style):** `./games/planets-3d/` (all 6 story planets with 2K seamless painterly terrains, true Super Mario Galaxy parallel-transported spherical chase camera with 360° orbit & 3 presets, Star-Spin double jump, WebXR VR/AR support, animated Blender cast `.glb` models & 3D Parisian landmarks)
 - **Master Plan:** `docs/GAMES_MASTER_PLAN.md`
-- **Blender → glTF 2.0 Binary (`.glb`) Pipeline:**
+- **Blender 4.x → glTF 2.0 Binary (`.glb`) Pipeline:**
   ```bash
   blender --background --python blender/build_remi_assets.py
+  blender --background --python blender/build_cast_glbs.py
+  blender --background --python blender/build_paris_landmarks.py
   ```
 
 ## Collection Model

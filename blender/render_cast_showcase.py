@@ -93,6 +93,33 @@ for fname, loc, sc, rot_z in CAST_LAYOUT:
         r.scale = (sc, sc, sc)
         r.rotation_euler = (0, 0, rot_z)
 
+# Also import our new 3D Parisian Storybook Landmarks behind the cast!
+landmarks_path = os.path.join(MODELS_DIR, "paris_landmarks.glb")
+if os.path.exists(landmarks_path):
+    before = set(scene.collection.objects)
+    bpy.ops.import_scene.gltf(filepath=landmarks_path)
+    after = set(scene.collection.objects) - before
+    PROP_POS = {
+        "Prop_Boulangerie": (-3.6, 2.5, 0.0, 0.85, 0.25),
+        "Prop_Tree":        (-1.6, 2.3, 0.0, 0.95, 0.0),
+        "Prop_Streetlamp":  (-0.6, 1.9, 0.0, 0.90, 0.0),
+        "Prop_StoryPortal": ( 0.7, 2.0, 0.0, 0.85, -0.15),
+        "Prop_Star":        ( 0.0, -0.9, 0.02, 0.55, 0.0),
+        "Prop_Bathtub":     ( 2.1, 2.2, 0.0, 0.80, -0.2),
+        "Prop_Haussmann":   ( 3.9, 2.6, 0.0, 0.85, -0.25),
+    }
+    for o in after:
+        for key, (px, py, pz, psc, pr) in PROP_POS.items():
+            if o.name.startswith(key):
+                o.location = (px, py, pz)
+                o.scale = (psc, psc, psc)
+                o.rotation_euler = (0, 0, pr)
+                break
+        else:
+            if o.parent is None:
+                o.hide_render = True
+                o.hide_viewport = True
+
 # Camera helper
 cam_data = bpy.data.cameras.new("StudioCam")
 cam_data.lens = 42
@@ -107,8 +134,10 @@ def aim_camera(pos, target):
     cam_obj.rotation_euler = direction.to_track_quat("-Z", "Y").to_euler()
 
 # Save ready-to-open .blend file for the user's local Blender!
-aim_camera((0.0, -10.8, 2.35), (0.0, 0.1, 1.05))
+aim_camera((0.0, -10.8, 2.55), (0.0, 0.4, 1.10))
 bpy.ops.wm.save_as_mainfile(filepath=OUT_BLEND)
+if os.path.exists(OUT_BLEND + "1"):
+    os.remove(OUT_BLEND + "1")
 print(f"[OK] Saved {OUT_BLEND}")
 
 # Render 1: Full 7-Hero Cast Lineup

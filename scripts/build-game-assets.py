@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """
-High-craft procedural + curated watercolor asset generator for:
-  - Seamless painterly 3D spherical planet textures (1024x512, zero stretched faces)
+High-craft 2K procedural + watercolor asset generator for:
+  - Crisp 2048x1024 seamless spherical painterly planet terrain textures
+    with Parisian cobblestone paths, Seine river ribbons, flowerbeds & cloud bands
+    (using NumPy 3D spherical vector math — zero stretched faces, zero UV seams!)
     -> public/games/assets/textures/planet_<story_id>.jpg
-  - Soft-focus atmospheric 2D parallax matte-painting backdrops (1280x720)
+  - Soft-focus atmospheric 2D parallax matte-painting backdrops (1440x810)
     -> public/games/assets/backdrops/act_<story_id>.jpg
   - Crisp color-graded Arcade showcase cards (1280x800)
     -> public/games/assets/cards/<story_id>_card.jpg
@@ -14,6 +16,7 @@ Usage:
 import math
 import random
 from pathlib import Path
+import numpy as np
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageOps
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -39,125 +42,134 @@ def lerp_rgb(c1, c2, t):
     )
 
 
-def build_painterly_planet_texture(c_base, c_mid, c_hi, c_pole, seed, out_path, mode="hills"):
+def build_painterly_planet_texture(c_base, c_mid, c_hi, c_path, c_pole, seed, out_path, mode="cobble"):
     """
-    Generates a truly seamless 1024x512 equirectangular painterly watercolor terrain
-    texture using spherical-coordinate trigonometry so poles & seams NEVER pinch or tear.
+    Generates a crisp 2048x1024 equirectangular storybook planet terrain texture
+    using vectorized 3D unit-sphere coordinates (sx, sy, sz) so poles & wrap-around
+    seams are 100% seamless while providing rich ground detail under Rémi's feet!
     """
-    w, h = 1024, 512
+    w, h = 2048, 1024
     rng = random.Random(seed)
-    # Random harmonic phases for organic brush-painted continents / cloud bands
-    phases = [rng.uniform(0, math.tau) for _ in range(8)]
-    im = Image.new("RGB", (w, h), c_base)
-    px = im.load()
+    ph = [rng.uniform(0, math.tau) for _ in range(10)]
 
-    for y in range(h):
-        lat = (y / (h - 1) - 0.5) * math.pi  # -pi/2 .. pi/2
-        clat = math.cos(lat)
-        slat = math.sin(lat)
-        pole_t = abs(slat) ** 2.6
+    lat = np.linspace(-math.pi / 2, math.pi / 2, h, dtype=np.float32)[:, None]
+    lon = np.linspace(0.0, math.tau, w, endpoint=False, dtype=np.float32)[None, :]
 
-        for x in range(w):
-            lon = (x / w) * math.tau
-            sx = clat * math.cos(lon)
-            sz = clat * math.sin(lon)
-            sy = slat
+    clat = np.cos(lat)
+    sy = np.broadcast_to(np.sin(lat), (h, w))
+    sx = clat * np.cos(lon)
+    sz = clat * np.sin(lon)
 
-            # 3D seamless spherical noise (no UV seam anywhere!)
-            n1 = math.sin(sx * 3.1 + phases[0]) * math.cos(sz * 2.9 + phases[1]) * math.cos(sy * 2.4 + phases[2])
-            n2 = math.sin((sx + sz) * 5.2 + phases[3]) * math.cos((sy - sz) * 4.8 + phases[4]) * 0.5
-            n3 = math.cos(sx * 9.5 + phases[5]) * math.sin(sy * 8.8 + phases[6]) * 0.22
-            val = (n1 + n2 + n3) * 0.5 + 0.5
+    # Multi-octave seamless 3D watercolor terrain noise
+    n1 = np.sin(sx * 3.2 + ph[0]) * np.cos(sz * 3.0 + ph[1]) * np.cos(sy * 2.6 + ph[2])
+    n2 = np.sin((sx + sz) * 6.4 + ph[3]) * np.cos((sy - sz) * 5.8 + ph[4]) * 0.5
+    n3 = np.cos(sx * 13.0 + ph[5]) * np.sin(sy * 12.0 + sz * 9.0 + ph[6]) * 0.25
+    n4 = np.sin(sx * 28.0 + sz * 24.0 + ph[7]) * np.cos(sy * 26.0 + ph[8]) * 0.12
+    val = np.clip((n1 + n2 + n3 + n4) * 0.45 + 0.5, 0.0, 1.0)
 
-            if mode == "swirls":
-                val = 0.5 + 0.5 * math.sin(sy * 9.0 + n1 * 2.6 + phases[7])
-            elif mode == "cobble":
-                val = 0.5 + 0.5 * (n1 * 0.75 + math.sin(sx * 14.0) * math.sin(sz * 14.0) * 0.25)
+    if mode == "swirls":
+        val = 0.5 + 0.5 * np.sin(sy * 8.5 + n1 * 2.8 + n2 * 1.4 + ph[9])
+    elif mode == "cobble":
+        # Subtle Parisian cobblestone cellular pattern in 3D space
+        stones = np.abs(np.sin(sx * 38.0 + n2 * 2.0) * np.sin(sz * 38.0 + n1 * 2.0) * np.cos(sy * 34.0))
+        val = np.clip(val * 0.78 + stones * 0.28, 0.0, 1.0)
+    elif mode == "hills":
+        meadow = np.sin(sx * 18.0 + ph[8]) * np.cos(sz * 18.0 + ph[9]) * 0.12
+        val = np.clip(val + meadow, 0.0, 1.0)
 
-            if val < 0.48:
-                col = lerp_rgb(c_base, c_mid, val / 0.48)
-            else:
-                col = lerp_rgb(c_mid, c_hi, (val - 0.48) / 0.52)
+    c_base_a = np.array(c_base, dtype=np.float32)
+    c_mid_a = np.array(c_mid, dtype=np.float32)
+    c_hi_a = np.array(c_hi, dtype=np.float32)
+    c_path_a = np.array(c_path, dtype=np.float32)
+    c_pole_a = np.array(c_pole, dtype=np.float32)
 
-            # Blend softly toward polar snow/cream/sky tint
-            col = lerp_rgb(col, c_pole, pole_t * 0.78)
-            px[x, y] = col
+    t1 = np.clip(val / 0.5, 0.0, 1.0)[..., None]
+    t2 = np.clip((val - 0.5) / 0.5, 0.0, 1.0)[..., None]
+    rgb = np.where(val[..., None] < 0.5, c_base_a + (c_mid_a - c_base_a) * t1, c_mid_a + (c_hi_a - c_mid_a) * t2)
 
-    # Subtle watercolor brush softening + delicate paper grain speckles
-    im = im.filter(ImageFilter.GaussianBlur(radius=1.2))
+    # Winding Great-Circle Storybook Path / Seine River Ribbon around the planet!
+    path_wave = sy - 0.24 * np.sin(lon * 2.0 + ph[0]) - 0.12 * np.cos(lon * 3.0 + ph[3])
+    path_mask = np.exp(-((path_wave / 0.095) ** 2))[..., None]
+    border_mask = np.clip(np.exp(-((path_wave / 0.125) ** 2)) - np.exp(-((path_wave / 0.095) ** 2)), 0.0, 1.0)[..., None]
+    rgb = rgb * (1.0 - border_mask * 0.35) + c_pole_a * (border_mask * 0.35)
+    rgb = rgb * (1.0 - path_mask * 0.86) + c_path_a * (path_mask * 0.86)
+
+    # Secondary crossing garden promenade path
+    cross_wave = sx * math.cos(ph[2]) + sz * math.sin(ph[2]) - 0.16 * np.sin(sy * 4.0)
+    cross_mask = (np.exp(-((cross_wave / 0.075) ** 2)) * (1.0 - np.abs(sy) ** 2))[..., None]
+    rgb = rgb * (1.0 - cross_mask * 0.72) + c_path_a * (cross_mask * 0.72)
+
+    # Gentle polar crown tint (soft pastel plaza at north & south poles)
+    pole_t = (np.abs(sy) ** 3.6)[..., None] * 0.55
+    rgb = rgb * (1.0 - pole_t) + c_pole_a * pole_t
+
+    # Fine cold-press watercolor paper grain
+    grain = np.random.default_rng(seed).normal(0.0, 4.2, size=(h, w, 1)).astype(np.float32)
+    rgb = np.clip(rgb + grain, 0, 255).astype(np.uint8)
+
+    im = Image.fromarray(rgb, mode="RGB")
     draw = ImageDraw.Draw(im, "RGBA")
-    for _ in range(900):
+    # Hand-dabbed watercolor blossoms / stars / foam flecks away from poles
+    for _ in range(1400):
+        ry = rng.randint(int(h * 0.12), int(h * 0.88))
         rx = rng.randint(0, w - 1)
-        ry = rng.randint(0, h - 1)
-        rr = rng.randint(3, 18)
-        alpha = rng.randint(8, 22)
-        c = c_hi if rng.random() > 0.45 else c_pole
-        draw.ellipse((rx - rr, ry - rr // 2, rx + rr, ry + rr // 2), fill=(*c, alpha))
+        rr = rng.randint(2, 9)
+        alpha = rng.randint(18, 52)
+        c = c_hi if rng.random() > 0.4 else c_pole
+        if rx > r_safe(rr, w):
+            continue
+        draw.ellipse((rx - rr, ry - max(1, rr // 2), rx + rr, ry + max(1, rr // 2)), fill=(*c, alpha))
 
-    im = im.filter(ImageFilter.GaussianBlur(radius=0.8))
-    im.save(out_path, format="JPEG", quality=92, optimize=True, progressive=True)
-    print(f"[TEX] {out_path.relative_to(ROOT)} ({out_path.stat().st_size // 1024} KB)")
+    im.save(out_path, format="JPEG", quality=93, optimize=True, progressive=True)
+    print(f"[TEX 2K] {out_path.relative_to(ROOT)} ({out_path.stat().st_size // 1024} KB)")
+
+
+def r_safe(rr, w):
+    return w - rr - 2
 
 
 def build_atmospheric_backdrop(c_top, c_mid, c_bot, glow_rgb, seed, out_path, src_hint=None):
-    """
-    Creates a studio-grade 1280x720 atmospheric matte-painting backdrop with
-    soft watercolor washes, distant rolling Parisian horizon, and optional dreamy
-    low-opacity motif tint — zero sharp overlaps behind foreground Rayman gameplay.
-    """
-    w, h = 1280, 720
-    im = Image.new("RGB", (w, h), c_mid)
-    px = im.load()
-    for y in range(h):
-        t = y / (h - 1)
-        if t < 0.55:
-            col = lerp_rgb(c_top, c_mid, t / 0.55)
-        else:
-            col = lerp_rgb(c_mid, c_bot, (t - 0.55) / 0.45)
-        for x in range(w):
-            px[x, y] = col
+    w, h = 1440, 810
+    y_t = np.linspace(0.0, 1.0, h, dtype=np.float32)[:, None, None]
+    c_top_a = np.array(c_top, dtype=np.float32)
+    c_mid_a = np.array(c_mid, dtype=np.float32)
+    c_bot_a = np.array(c_bot, dtype=np.float32)
 
-    # Soft radial golden/pastel sun bloom
+    t1 = np.clip(y_t / 0.55, 0.0, 1.0)
+    t2 = np.clip((y_t - 0.55) / 0.45, 0.0, 1.0)
+    grad = np.where(y_t < 0.55, c_top_a + (c_mid_a - c_top_a) * t1, c_mid_a + (c_bot_a - c_mid_a) * t2)
+    grad = np.broadcast_to(grad, (h, w, 3)).copy()
+    im = Image.fromarray(np.clip(grad, 0, 255).astype(np.uint8), mode="RGB")
+
     bloom = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     bd = ImageDraw.Draw(bloom)
-    bx, by = int(w * 0.72), int(h * 0.28)
-    for r in range(280, 20, -24):
-        alpha = int(14 * (1 - r / 300) ** 1.3)
+    bx, by = int(w * 0.74), int(h * 0.26)
+    for r in range(340, 20, -24):
+        alpha = int(16 * (1 - r / 360) ** 1.3)
         bd.ellipse((bx - r, by - r, bx + r, by + r), fill=(*glow_rgb, alpha))
     im = Image.alpha_composite(im.convert("RGBA"), bloom)
 
-    # Blend subtle dreamy texture wash from the story's real hero illustration if present
     if src_hint and src_hint.exists():
         art = Image.open(src_hint).convert("RGB")
         art = ImageOps.fit(art, (w, h), method=Image.Resampling.LANCZOS)
-        art = art.filter(ImageFilter.GaussianBlur(radius=18))
-        art = ImageEnhance.Color(art).enhance(0.65)
-        im = Image.blend(im.convert("RGB"), art, alpha=0.14).convert("RGBA")
+        art = art.filter(ImageFilter.GaussianBlur(radius=20))
+        art = ImageEnhance.Color(art).enhance(0.70)
+        im = Image.blend(im.convert("RGB"), art, alpha=0.15).convert("RGBA")
 
-    # Distant watercolor cloud puffs
     rng = random.Random(seed)
     clouds = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     cd = ImageDraw.Draw(clouds)
-    for _ in range(14):
+    for _ in range(16):
         cx = rng.randint(-60, w + 60)
-        cy = rng.randint(int(h * 0.12), int(h * 0.62))
-        rw = rng.randint(90, 210)
-        rh = rng.randint(36, 78)
-        cd.ellipse((cx - rw, cy - rh, cx + rw, cy + rh), fill=(250, 246, 238, rng.randint(24, 52)))
-    clouds = clouds.filter(ImageFilter.GaussianBlur(radius=12))
+        cy = rng.randint(int(h * 0.10), int(h * 0.58))
+        rw = rng.randint(100, 240)
+        rh = rng.randint(38, 86)
+        cd.ellipse((cx - rw, cy - rh, cx + rw, cy + rh), fill=(250, 246, 238, rng.randint(28, 58)))
+    clouds = clouds.filter(ImageFilter.GaussianBlur(radius=14))
     im = Image.alpha_composite(im, clouds).convert("RGB")
 
-    # Delicate watercolor paper texture grain
-    draw = ImageDraw.Draw(im, "RGBA")
-    for _ in range(2400):
-        rx = rng.randint(0, w - 1)
-        ry = rng.randint(0, h - 1)
-        a = rng.randint(4, 12)
-        c = (250, 246, 238, a) if rng.random() > 0.5 else (46, 41, 37, a // 2)
-        draw.point((rx, ry), fill=c)
-
-    im.save(out_path, format="JPEG", quality=90, optimize=True, progressive=True)
-    print(f"[BG ] {out_path.relative_to(ROOT)} ({out_path.stat().st_size // 1024} KB)")
+    im.save(out_path, format="JPEG", quality=91, optimize=True, progressive=True)
+    print(f"[BG    ] {out_path.relative_to(ROOT)} ({out_path.stat().st_size // 1024} KB)")
 
 
 def build_showcase_card(src: Path, out_path: Path):
@@ -169,56 +181,56 @@ def build_showcase_card(src: Path, out_path: Path):
     im = ImageEnhance.Contrast(im).enhance(1.06)
     im = ImageEnhance.Sharpness(im).enhance(1.08)
     im.save(out_path, format="JPEG", quality=92, optimize=True, progressive=True)
-    print(f"[CRD] {out_path.relative_to(ROOT)} ({out_path.stat().st_size // 1024} KB)")
+    print(f"[CRD   ] {out_path.relative_to(ROOT)} ({out_path.stat().st_size // 1024} KB)")
 
 
 def main():
     planet_specs = [
-        # (story_id, base, mid, hi, pole, seed, mode, sky_top, sky_mid, sky_bot, glow, card_src)
+        # (story_id, base, mid, hi, path_ribbon, pole, seed, mode, sky_top, sky_mid, sky_bot, glow, card_src)
         (
             "story_01",
-            (184, 98, 54), (217, 134, 72), (247, 201, 122), (250, 240, 224), 101, "cobble",
+            (176, 118, 76), (214, 156, 102), (244, 206, 138), (235, 222, 202), (248, 238, 220), 101, "cobble",
             (242, 202, 178), (250, 238, 220), (228, 192, 168), (255, 228, 160),
             ASSETS / "story_01" / "spread_07.jpg",
         ),
         (
             "story_02",
-            (116, 102, 152), (155, 134, 184), (192, 224, 244), (244, 246, 252), 202, "swirls",
+            (108, 126, 174), (155, 140, 192), (196, 232, 250), (124, 196, 232), (242, 248, 255), 202, "swirls",
             (196, 188, 224), (234, 230, 244), (178, 204, 226), (225, 242, 255),
             ASSETS / "story_02" / "spread_08.jpg",
         ),
         (
             "story_03",
-            (72, 128, 86), (91, 154, 104), (156, 198, 132), (242, 246, 228), 303, "hills",
+            (74, 138, 88), (104, 172, 112), (168, 212, 140), (238, 216, 176), (236, 244, 218), 303, "hills",
             (194, 224, 196), (244, 246, 232), (192, 218, 184), (255, 240, 184),
             ASSETS / "story_03" / "spread_08.jpg",
         ),
         (
             "story_04",
-            (168, 84, 72), (214, 132, 92), (247, 201, 104), (248, 238, 222), 404, "cobble",
+            (172, 124, 98), (212, 164, 126), (244, 212, 158), (88, 156, 184), (246, 236, 218), 404, "cobble",
             (172, 198, 220), (242, 220, 188), (224, 176, 140), (255, 222, 148),
             ASSETS / "story_04" / "spread_03.jpg",
         ),
         (
             "story_05",
-            (36, 56, 84), (59, 122, 140), (140, 168, 198), (236, 232, 218), 505, "swirls",
+            (46, 68, 98), (74, 112, 138), (132, 164, 192), (196, 178, 132), (218, 224, 236), 505, "cobble",
             (30, 40, 78), (58, 78, 124), (108, 92, 142), (247, 212, 122),
             ASSETS / "story_05" / "spread_01.jpg",
         ),
         (
             "story_07",
-            (198, 152, 74), (247, 201, 72), (250, 242, 214), (252, 250, 244), 707, "swirls",
+            (212, 174, 96), (247, 210, 108), (252, 244, 220), (255, 252, 246), (254, 252, 248), 707, "swirls",
             (168, 218, 244), (248, 244, 234), (212, 232, 244), (255, 242, 192),
             ASSETS / "story_07" / "spread_01.jpg",
         ),
     ]
 
-    for sid, cb, cm, ch, cp, seed, mode, st, sm, sb, glow, csrc in planet_specs:
-        build_painterly_planet_texture(cb, cm, ch, cp, seed, OUT_TEX / f"planet_{sid}.jpg", mode=mode)
+    for sid, cb, cm, ch, cpath, cp, seed, mode, st, sm, sb, glow, csrc in planet_specs:
+        build_painterly_planet_texture(cb, cm, ch, cpath, cp, seed, OUT_TEX / f"planet_{sid}.jpg", mode=mode)
         build_atmospheric_backdrop(st, sm, sb, glow, seed + 50, OUT_BG / f"act_{sid}.jpg", src_hint=csrc)
         build_showcase_card(csrc, OUT_CARDS / f"{sid}_card.jpg")
 
-    print("All high-craft painterly game assets built successfully!")
+    print("All 2K painterly planet terrains, backdrops & cards built successfully!")
 
 
 if __name__ == "__main__":

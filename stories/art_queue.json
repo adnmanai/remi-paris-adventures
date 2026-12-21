@@ -633,8 +633,8 @@
       "prompt": "Panoramic pastel-blue Parisian sky with distant gentle swallows; Gigi reaching joyfully upward to gently boop a big fluffy soft cloud with the tip of her nose.",
       "generated_path": "assets/generated/story_07_spread_06.jpg",
       "output_path": "public/assets/story_07/spread_06.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_07_spread_07",
@@ -648,8 +648,8 @@
       "prompt": "Gentle high-angle view looking down toward a sunlit Parc Monceau gravel path with benches and green lawns; Gigi leaning down warmly smiling at little red fox Rémi (#D96B27, burgundy coat #6E352C, teal bow tie #3B7A8C) waving hello from below.",
       "generated_path": "assets/generated/story_07_spread_07.jpg",
       "output_path": "public/assets/story_07/spread_07.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_07_spread_08",
@@ -663,8 +663,8 @@
       "prompt": "Warm sunlit Parc Monceau lawn bordered by flowering shrubs; tall gentle giraffe Gigi bending down tenderly to give little red fox Rémi a cozy cheek-to-cheek hug while Rémi happily holds his returned red balloon.",
       "generated_path": "assets/generated/story_07_spread_08.jpg",
       "output_path": "public/assets/story_07/spread_08.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_07_spread_09",
