@@ -47,17 +47,12 @@
     },
     "story_07": {
       "volume": 7,
-      "cover": "assets/cast/gigi.jpg",
+      "cover": "assets/story_07/spread_01.jpg",
       "spine": "#8C6239",
       "accent": "#F7C948",
       "ornament": "☁️",
       "fit": "cover",
       "fallback_portraits": {
-        "1": "assets/cast/gigi.jpg",
-        "2": "assets/turnarounds/gigi_giraffe_turnaround_sheet.jpg",
-        "3": "assets/cast/gigi.jpg",
-        "4": "assets/turnarounds/gigi_giraffe_turnaround_sheet.jpg",
-        "5": "assets/cast/gigi.jpg",
         "6": "assets/turnarounds/gigi_giraffe_turnaround_sheet.jpg",
         "7": "assets/cast/remi.jpg",
         "8": "assets/cast/gigi.jpg",

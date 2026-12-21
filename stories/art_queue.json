@@ -563,8 +563,8 @@
       "prompt": "Sunlit cobblestone Parisian street with cream Haussmann buildings and zinc rooftops; gentle tall giraffe Gigi (#F7C948, brown spots #8C6239, centered coral-red bow tie #E6534B) joyfully stretching her long neck high toward a soft white summer cloud.",
       "generated_path": "assets/generated/story_07_spread_01.jpg",
       "output_path": "public/assets/story_07/spread_01.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_07_spread_02",
@@ -577,8 +577,8 @@
       "prompt": "Row of Parisian Haussmann zinc rooftops and dormer windows against a clear pastel-blue sky; Gigi the gentle giraffe looking up with wide delighted eyes and a sweet smile at a fluffy pearl-white cloud just within reach.",
       "generated_path": "assets/generated/story_07_spread_02.jpg",
       "output_path": "public/assets/story_07/spread_02.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_07_spread_03",
@@ -591,8 +591,8 @@
       "prompt": "Cream stone Parisian facade with ornate wrought-iron balcony overflowing with bright red geraniums; Gigi playfully tilting her head close to sniff a cheerful red flower leaning over the railing.",
       "generated_path": "assets/generated/story_07_spread_03.jpg",
       "output_path": "public/assets/story_07/spread_03.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_07_spread_04",
@@ -605,8 +605,8 @@
       "prompt": "Lush green chestnut tree canopy inside Parc Monceau with golden park railings softly in the background; Gigi stretching upward gently catching the string of a bright red balloon caught in the high branches.",
       "generated_path": "assets/generated/story_07_spread_04.jpg",
       "output_path": "public/assets/story_07/spread_04.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_07_spread_05",
@@ -619,8 +619,8 @@
       "prompt": "Sun-dappled green-and-gold tree canopy; expressive close-up of Gigi the giraffe wrinkling her snout in a happy giggle with eyes squeezed shut as a bright green chestnut leaf lands right on the tip of her nose.",
       "generated_path": "assets/generated/story_07_spread_05.jpg",
       "output_path": "public/assets/story_07/spread_05.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_07_spread_06",

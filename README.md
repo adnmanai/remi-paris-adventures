@@ -14,9 +14,9 @@ Trilingual (FR LTR, EN LTR, vocalized Arabic RTL with Tashkeel) interactive digi
   - **Vol. 3 — `story_03`:** *Le Pique-Nique Farfelu de Bao* — **10/10** spreads illustrated
   - **Vol. 4 — `story_04`:** *Le Chapeau Volant de Gaston* — **10/10** spreads illustrated
   - **Vol. 5 — `story_05`:** *Bonne Nuit sur les Toits de Paris* — **10/10** spreads illustrated
-  - **Vol. 7 — `story_07`:** *Gigi Touche les Nuages* — manifest live (`spread_01`–`10` queued)
+  - **Vol. 7 — `story_07`:** *Gigi Touche les Nuages* — **5/10** spreads illustrated (`spread_06`–`10` pending)
 - **Upcoming / Scripted:** 6 origin scripts (`stories/origines/`) and editorial catalogue (`stories/catalogue/`).
-- **Art Queue:** 10 pending spreads in `stories/art_queue.json`.
+- **Art Queue:** 5 pending spreads in `stories/art_queue.json`.
 
 ## Interactive Games (2D & 3D VR/AR)
 - **Arcade Hub:** `./games/` ([public/games/index.html](public/games/index.html))
