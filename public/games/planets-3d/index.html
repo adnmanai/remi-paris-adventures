@@ -438,11 +438,31 @@
     remiHolder.visible = false;
     scene.add(remiHolder);
 
+    let glbMixer = null;
+    const glbActions = {};
+    let activeGlbAction = null;
+    let celebrateTimer = 0;
+
+    function playGlbAction(name) {
+      const next = glbActions[name];
+      if (!next || next === activeGlbAction) return;
+      if (activeGlbAction) activeGlbAction.fadeOut(0.18);
+      next.reset().fadeIn(0.18).play();
+      activeGlbAction = next;
+    }
+
     new GLTFLoader().load('../assets/models/remi_fox.glb', (gltf) => {
       remiHolder.remove(remiModel);
       remiModel = gltf.scene;
       remiModel.scale.setScalar(1.0);
       remiHolder.add(remiModel);
+      if (gltf.animations && gltf.animations.length > 0) {
+        glbMixer = new THREE.AnimationMixer(remiModel);
+        gltf.animations.forEach((clip) => {
+          glbActions[clip.name] = glbMixer.clipAction(clip);
+        });
+        playGlbAction('idle');
+      }
       toast(I18N[lang].glbLoaded);
     }, undefined, () => {});
 
@@ -801,6 +821,7 @@
       s.collected = true;
       s.mesh.visible = false;
       starsCollected++;
+      celebrateTimer = 1.6;
       spawnBurst(s.mesh.position, 0xF7C948, 16);
       chime(880, 0.2);
       toast(I18N[lang].starGot);
@@ -816,6 +837,7 @@
         b.beam.material.color.setHex(0x5B9A68);
         b.beam.material.opacity = 0.08;
         starsCollected++;
+        celebrateTimer = 1.8;
         spawnBurst(b.group.position.clone().multiplyScalar(1.06), 0xF7C948, 18);
         updateProgressHUD();
       }
@@ -999,7 +1021,13 @@
           tmpQuat.setFromRotationMatrix(tmpMat);
           remiHolder.quaternion.slerp(tmpQuat, Math.min(1, dt * 16));
 
-          if (remiModel.userData && remiModel.userData.tail) {
+          if (glbMixer) {
+            celebrateTimer = Math.max(0, celebrateTimer - dt);
+            if (celebrateTimer > 0) playGlbAction('tail_wag_bounce');
+            else if (tmpMove.lengthSq() > 0.001) playGlbAction('walk');
+            else playGlbAction('idle');
+            glbMixer.update(dt);
+          } else if (remiModel.userData && remiModel.userData.tail) {
             const swing = tmpMove.lengthSq() > 0.001 ? Math.sin(walkPhase) * 0.55 : 0;
             remiModel.userData.legL.rotation.x = swing;
             remiModel.userData.legR.rotation.x = -swing;
