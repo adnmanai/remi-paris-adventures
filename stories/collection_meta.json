@@ -35,19 +35,7 @@
       "spine": "#E6534B",
       "accent": "#E6534B",
       "ornament": "🎩",
-      "fit": "cover",
-      "fallback_portraits": {
-        "1": "assets/covers/story_04_cover.jpg",
-        "2": "assets/turnarounds/gaston_pigeon_turnaround_sheet.jpg",
-        "3": "assets/cast/remi.jpg",
-        "4": "assets/cast/coco.jpg",
-        "5": "assets/turnarounds/coco_crocodile_turnaround_sheet.jpg",
-        "6": "assets/cast/bao.jpg",
-        "7": "assets/turnarounds/pipo_magpie_turnaround_sheet.jpg",
-        "8": "assets/covers/story_04_cover.jpg",
-        "9": "assets/cast/hippo_bop.jpg",
-        "10": "assets/covers/story_05_cover.jpg"
-      }
+      "fit": "cover"
     },
     "story_05": {
       "volume": 5,

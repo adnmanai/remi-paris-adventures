@@ -260,8 +260,8 @@
       "prompt": "Pont des Arts footbridge over the Seine with soft autumn leaves swirling in the breeze; Rémi the red fox (#D96B27, burgundy coat #6E352C, teal bow tie #3B7A8C) holding his coat while Gaston the round grey-blue pigeon (#8A9BA8, red collar #E6534B) sits ruffled on the railing.",
       "generated_path": "assets/generated/story_04_spread_01.jpg",
       "output_path": "public/assets/story_04/spread_01.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_04_spread_02",
@@ -275,8 +275,8 @@
       "prompt": "Soft pastel blue Parisian sky above zinc rooftops and brick chimneys; Gaston the pigeon with wings raised in gentle surprise watching his cozy yellow-mustard hat spiral upward among fluffy clouds.",
       "generated_path": "assets/generated/story_04_spread_02.jpg",
       "output_path": "public/assets/story_04/spread_02.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_04_spread_03",
@@ -290,8 +290,8 @@
       "prompt": "Cobblestone Seine quay beside green bouquiniste bookstalls and a classic Parisian lamppost; Rémi the red fox running joyfully with paws stretched up trying to catch the fluttering yellow hat just out of reach.",
       "generated_path": "assets/generated/story_04_spread_03.jpg",
       "output_path": "public/assets/story_04/spread_03.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_04_spread_04",
@@ -305,8 +305,8 @@
       "prompt": "Green riverside park bench along the Seine; gentle green crocodile Coco (#5B9A68, mustard scarf #F7C948) sitting calmly crossing his eyes playfully as Gaston's yellow hat balances right on the tip of his snout.",
       "generated_path": "assets/generated/story_04_spread_04.jpg",
       "output_path": "public/assets/story_04/spread_04.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_04_spread_05",
@@ -321,8 +321,8 @@
       "prompt": "Sunlit open Seine riverbank; Coco leaning back mid-giggle after a comical little sneeze puff sends the yellow hat popping back up into the air while Rémi and Gaston look up laughing.",
       "generated_path": "assets/generated/story_04_spread_05.jpg",
       "output_path": "public/assets/story_04/spread_05.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_04_spread_06",
@@ -336,8 +336,8 @@
       "prompt": "Parc Monceau lawn with flower beds and classical colonnade behind; chubby panda Bao (sage vest #7BA08C) sitting playfully on a wrought-iron bench with Gaston's yellow hat tilted jauntily over one ear.",
       "generated_path": "assets/generated/story_04_spread_06.jpg",
       "output_path": "public/assets/story_04/spread_06.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_04_spread_07",
@@ -351,8 +351,8 @@
       "prompt": "Sunlit blue sky peeking through leafy chestnut tree branches in Paris; Pipo the black-and-white magpie swooping gracefully mid-air catching the yellow hat neatly by its brim in her beak.",
       "generated_path": "assets/generated/story_04_spread_07.jpg",
       "output_path": "public/assets/story_04/spread_07.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_04_spread_08",
@@ -367,8 +367,8 @@
       "prompt": "Golden-lit Parc Monceau gravel path lined with roses; Pipo gently placing the yellow hat straight back onto proud smiling Gaston's head while Rémi, Bao, and Coco clap joyfully around them.",
       "generated_path": "assets/generated/story_04_spread_08.jpg",
       "output_path": "public/assets/story_04/spread_08.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_04_spread_09",
@@ -383,8 +383,8 @@
       "prompt": "Warm sunlit Parisian park bandstand; symmetric joyful group portrait of Hippo-Bop smiling warmly in his slate-blue beret (#6C849A) surrounded by Gaston in his yellow hat, Rémi, Coco, Bao, and Pipo with floating pastel confetti.",
       "generated_path": "assets/generated/story_04_spread_09.jpg",
       "output_path": "public/assets/story_04/spread_09.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_04_spread_10",
@@ -399,8 +399,8 @@
       "prompt": "Calm Parisian twilight blue sky with crescent moon and soft gold stars; Gaston curled cozily asleep in a balcony nest tucked against his yellow hat while Rémi dozes gently behind a glowing windowpane.",
       "generated_path": "assets/generated/story_04_spread_10.jpg",
       "output_path": "public/assets/story_04/spread_10.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_05_spread_01",
