@@ -54,27 +54,27 @@
         "9": "assets/story_01/spread_10.jpg",
         "10": "assets/story_02/spread_10.jpg"
       }
-    }
-  },
-  "upcoming": [
-    {
-      "story_id": "story_07",
+    },
+    "story_07": {
       "volume": 7,
-      "status": "scripted",
       "cover": "assets/cast/gigi.jpg",
-      "spine_color": "#8C6239",
+      "spine": "#8C6239",
       "accent": "#F7C948",
       "ornament": "☁️",
-      "titles": {
-        "fr": "Gigi Touche les Nuages",
-        "en": "Gigi Touches the Clouds",
-        "ar": "جِيجِي تَلْمِسُ السَّحَابَ"
-      },
-      "theme": {
-        "fr": "Toits haussmanniens & arbres du Parc Monceau",
-        "en": "Haussmann rooftops & Parc Monceau treetops",
-        "ar": "أَسْطُحُ بَارِيسَ وَأَشْجَارُ حَدِيقَةِ مُونْسُو"
+      "fit": "cover",
+      "fallback_portraits": {
+        "1": "assets/cast/gigi.jpg",
+        "2": "assets/turnarounds/gigi_giraffe_turnaround_sheet.jpg",
+        "3": "assets/cast/gigi.jpg",
+        "4": "assets/turnarounds/gigi_giraffe_turnaround_sheet.jpg",
+        "5": "assets/cast/gigi.jpg",
+        "6": "assets/turnarounds/gigi_giraffe_turnaround_sheet.jpg",
+        "7": "assets/cast/remi.jpg",
+        "8": "assets/cast/gigi.jpg",
+        "9": "assets/turnarounds/gigi_giraffe_turnaround_sheet.jpg",
+        "10": "assets/covers/story_05_cover.jpg"
       }
     }
-  ]
+  },
+  "upcoming": []
 }

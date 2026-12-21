@@ -551,6 +551,149 @@
       "output_path": "public/assets/story_05/spread_10.jpg",
       "status": "pending",
       "engine_used": null
+    },
+    {
+      "id": "story_07_spread_01",
+      "story_id": "story_07",
+      "spread_number": 1,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/turnarounds/gigi_giraffe_turnaround_sheet.jpg"
+      ],
+      "prompt": "Sunlit cobblestone Parisian street with cream Haussmann buildings and zinc rooftops; gentle tall giraffe Gigi (#F7C948, brown spots #8C6239, centered coral-red bow tie #E6534B) joyfully stretching her long neck high toward a soft white summer cloud.",
+      "generated_path": "assets/generated/story_07_spread_01.jpg",
+      "output_path": "public/assets/story_07/spread_01.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_07_spread_02",
+      "story_id": "story_07",
+      "spread_number": 2,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/turnarounds/gigi_giraffe_turnaround_sheet.jpg"
+      ],
+      "prompt": "Row of Parisian Haussmann zinc rooftops and dormer windows against a clear pastel-blue sky; Gigi the gentle giraffe looking up with wide delighted eyes and a sweet smile at a fluffy pearl-white cloud just within reach.",
+      "generated_path": "assets/generated/story_07_spread_02.jpg",
+      "output_path": "public/assets/story_07/spread_02.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_07_spread_03",
+      "story_id": "story_07",
+      "spread_number": 3,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/turnarounds/gigi_giraffe_turnaround_sheet.jpg"
+      ],
+      "prompt": "Cream stone Parisian facade with ornate wrought-iron balcony overflowing with bright red geraniums; Gigi playfully tilting her head close to sniff a cheerful red flower leaning over the railing.",
+      "generated_path": "assets/generated/story_07_spread_03.jpg",
+      "output_path": "public/assets/story_07/spread_03.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_07_spread_04",
+      "story_id": "story_07",
+      "spread_number": 4,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/turnarounds/gigi_giraffe_turnaround_sheet.jpg"
+      ],
+      "prompt": "Lush green chestnut tree canopy inside Parc Monceau with golden park railings softly in the background; Gigi stretching upward gently catching the string of a bright red balloon caught in the high branches.",
+      "generated_path": "assets/generated/story_07_spread_04.jpg",
+      "output_path": "public/assets/story_07/spread_04.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_07_spread_05",
+      "story_id": "story_07",
+      "spread_number": 5,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/turnarounds/gigi_giraffe_turnaround_sheet.jpg"
+      ],
+      "prompt": "Sun-dappled green-and-gold tree canopy; expressive close-up of Gigi the giraffe wrinkling her snout in a happy giggle with eyes squeezed shut as a bright green chestnut leaf lands right on the tip of her nose.",
+      "generated_path": "assets/generated/story_07_spread_05.jpg",
+      "output_path": "public/assets/story_07/spread_05.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_07_spread_06",
+      "story_id": "story_07",
+      "spread_number": 6,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/turnarounds/gigi_giraffe_turnaround_sheet.jpg"
+      ],
+      "prompt": "Panoramic pastel-blue Parisian sky with distant gentle swallows; Gigi reaching joyfully upward to gently boop a big fluffy soft cloud with the tip of her nose.",
+      "generated_path": "assets/generated/story_07_spread_06.jpg",
+      "output_path": "public/assets/story_07/spread_06.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_07_spread_07",
+      "story_id": "story_07",
+      "spread_number": 7,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/turnarounds/gigi_giraffe_turnaround_sheet.jpg",
+        "assets/remi_fox_turnaround_sheet.jpg"
+      ],
+      "prompt": "Gentle high-angle view looking down toward a sunlit Parc Monceau gravel path with benches and green lawns; Gigi leaning down warmly smiling at little red fox Rémi (#D96B27, burgundy coat #6E352C, teal bow tie #3B7A8C) waving hello from below.",
+      "generated_path": "assets/generated/story_07_spread_07.jpg",
+      "output_path": "public/assets/story_07/spread_07.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_07_spread_08",
+      "story_id": "story_07",
+      "spread_number": 8,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/turnarounds/gigi_giraffe_turnaround_sheet.jpg",
+        "assets/remi_fox_turnaround_sheet.jpg"
+      ],
+      "prompt": "Warm sunlit Parc Monceau lawn bordered by flowering shrubs; tall gentle giraffe Gigi bending down tenderly to give little red fox Rémi a cozy cheek-to-cheek hug while Rémi happily holds his returned red balloon.",
+      "generated_path": "assets/generated/story_07_spread_08.jpg",
+      "output_path": "public/assets/story_07/spread_08.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_07_spread_09",
+      "story_id": "story_07",
+      "spread_number": 9,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/turnarounds/gigi_giraffe_turnaround_sheet.jpg"
+      ],
+      "prompt": "Symmetric radiant front-facing portrait of proud smiling Gigi standing in a manicured Parisian park garden with a soft fountain behind; her centered coral-red bow tie (#E6534B) glowing with gentle golden sunbeams.",
+      "generated_path": "assets/generated/story_07_spread_09.jpg",
+      "output_path": "public/assets/story_07/spread_09.jpg",
+      "status": "pending",
+      "engine_used": null
+    },
+    {
+      "id": "story_07_spread_10",
+      "story_id": "story_07",
+      "spread_number": 10,
+      "aspect_ratio": "1:1",
+      "refs": [
+        "assets/turnarounds/gigi_giraffe_turnaround_sheet.jpg",
+        "assets/generated/story_01_spread_10.jpg"
+      ],
+      "prompt": "Soft lilac-purple Parisian twilight sky dotted with twinkling stars and a warm glowing crescent moon; Gigi sitting peacefully curled up asleep beneath a grand old park tree beside sleepy fluffy clouds.",
+      "generated_path": "assets/generated/story_07_spread_10.jpg",
+      "output_path": "public/assets/story_07/spread_10.jpg",
+      "status": "pending",
+      "engine_used": null
     }
   ]
 }

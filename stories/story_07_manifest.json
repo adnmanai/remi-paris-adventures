@@ -1,0 +1,2053 @@
+{
+  "schema_version": "1.0.0",
+  "series_id": "remi_paris_adventures_0_3",
+  "story_id": "story_07",
+  "age_range": "0-3",
+  "trim_size_inches": {
+    "width": 8.5,
+    "height": 8.5,
+    "bleed": 0.125
+  },
+  "pod_page_count": 24,
+  "default_language": "fr",
+  "supported_languages": [
+    {
+      "code": "fr",
+      "direction": "ltr",
+      "font_family": "Fredoka",
+      "isbn_print": "978-2-02-154807-5",
+      "title": "Gigi Touche les Nuages"
+    },
+    {
+      "code": "en",
+      "direction": "ltr",
+      "font_family": "Fredoka",
+      "isbn_print": "978-2-02-154808-2",
+      "title": "Gigi Touches the Clouds"
+    },
+    {
+      "code": "ar",
+      "direction": "rtl",
+      "vocalized_tashkeel": true,
+      "font_family": "Readex Pro",
+      "isbn_print": "978-2-02-154809-9",
+      "title": "جِيجِي تَلْمِسُ السَّحَابَ"
+    }
+  ],
+  "spreads": [
+    {
+      "spread_number": 1,
+      "pod_pages_ltr": [
+        2,
+        3
+      ],
+      "pod_pages_rtl": [
+        23,
+        22
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Cobblestone street perspective and Gigi's upward stretch flip right-to-left.",
+      "layers": {
+        "background": "assets/story_07/spread_01/bg_layer.png",
+        "character": {
+          "file": "assets/story_07/spread_01/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "neck_stretch_peek",
+            "sfx": "assets/sfx/gigi_giggle.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_summer_cloud",
+          "file": "assets/story_07/spread_01/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "float_drift",
+            "sfx": "assets/sfx/wind_soft.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Bonjour Paris ! Gigi s'étire très haut !",
+          "audio_file": "assets/story_07/audio/fr/spread_01.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Bonjour",
+              "start": 0,
+              "end": 635
+            },
+            {
+              "word": "Paris",
+              "start": 695,
+              "end": 1200
+            },
+            {
+              "word": "!",
+              "start": 1260,
+              "end": 1640
+            },
+            {
+              "word": "Gigi",
+              "start": 1700,
+              "end": 2140
+            },
+            {
+              "word": "s'étire",
+              "start": 2200,
+              "end": 2835
+            },
+            {
+              "word": "très",
+              "start": 2895,
+              "end": 3335
+            },
+            {
+              "word": "haut",
+              "start": 3395,
+              "end": 3835
+            },
+            {
+              "word": "!",
+              "start": 3895,
+              "end": 4275
+            }
+          ]
+        },
+        "en": {
+          "text": "Good morning, Paris! Gigi stretches up so high!",
+          "audio_file": "assets/story_07/audio/en/spread_01.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Good",
+              "start": 0,
+              "end": 440
+            },
+            {
+              "word": "morning,",
+              "start": 500,
+              "end": 1200
+            },
+            {
+              "word": "Paris!",
+              "start": 1260,
+              "end": 1950
+            },
+            {
+              "word": "Gigi",
+              "start": 2010,
+              "end": 2450
+            },
+            {
+              "word": "stretches",
+              "start": 2510,
+              "end": 3230
+            },
+            {
+              "word": "up",
+              "start": 3290,
+              "end": 3600
+            },
+            {
+              "word": "so",
+              "start": 3660,
+              "end": 3970
+            },
+            {
+              "word": "high!",
+              "start": 4030,
+              "end": 4655
+            }
+          ]
+        },
+        "ar": {
+          "text": "صَبَاحُ الْخَيْرِ يَا بَارِيسُ! جِيجِي تَمْتَدُّ عَالِيًا جِدًّا!",
+          "audio_file": "assets/story_07/audio/ar/spread_01.mp3",
+          "word_timings_ms": [
+            {
+              "word": "صَبَاحُ",
+              "start": 0,
+              "end": 635
+            },
+            {
+              "word": "الْخَيْرِ",
+              "start": 695,
+              "end": 1415
+            },
+            {
+              "word": "يَا",
+              "start": 1475,
+              "end": 1850
+            },
+            {
+              "word": "بَارِيسُ!",
+              "start": 1910,
+              "end": 2750
+            },
+            {
+              "word": "جِيجِي",
+              "start": 2810,
+              "end": 3380
+            },
+            {
+              "word": "تَمْتَدُّ",
+              "start": 3440,
+              "end": 4160
+            },
+            {
+              "word": "عَالِيًا",
+              "start": 4220,
+              "end": 4920
+            },
+            {
+              "word": "جِدًّا!",
+              "start": 4980,
+              "end": 5735
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 2,
+      "pod_pages_ltr": [
+        4,
+        5
+      ],
+      "pod_pages_rtl": [
+        21,
+        20
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Haussmann rooftop skyline and fluffy cloud flip cleanly right-to-left.",
+      "layers": {
+        "background": "assets/story_07/spread_02/bg_layer.png",
+        "character": {
+          "file": "assets/story_07/spread_02/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "neck_stretch_peek",
+            "sfx": "assets/sfx/gigi_giggle.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_fluffy_cloud",
+          "file": "assets/story_07/spread_02/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "float_bounce",
+            "sfx": "assets/sfx/chime_soft.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Oh ! Tout en haut, elle voit un nuage tout blanc.",
+          "audio_file": "assets/story_07/audio/fr/spread_02.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Oh",
+              "start": 0,
+              "end": 310
+            },
+            {
+              "word": "!",
+              "start": 370,
+              "end": 750
+            },
+            {
+              "word": "Tout",
+              "start": 810,
+              "end": 1250
+            },
+            {
+              "word": "en",
+              "start": 1310,
+              "end": 1620
+            },
+            {
+              "word": "haut,",
+              "start": 1680,
+              "end": 2185
+            },
+            {
+              "word": "elle",
+              "start": 2245,
+              "end": 2685
+            },
+            {
+              "word": "voit",
+              "start": 2745,
+              "end": 3185
+            },
+            {
+              "word": "un",
+              "start": 3245,
+              "end": 3555
+            },
+            {
+              "word": "nuage",
+              "start": 3615,
+              "end": 4120
+            },
+            {
+              "word": "tout",
+              "start": 4180,
+              "end": 4620
+            },
+            {
+              "word": "blanc.",
+              "start": 4680,
+              "end": 5370
+            }
+          ]
+        },
+        "en": {
+          "text": "Oh! Way up high, she sees a fluffy white cloud.",
+          "audio_file": "assets/story_07/audio/en/spread_02.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Oh!",
+              "start": 0,
+              "end": 495
+            },
+            {
+              "word": "Way",
+              "start": 555,
+              "end": 930
+            },
+            {
+              "word": "up",
+              "start": 990,
+              "end": 1300
+            },
+            {
+              "word": "high,",
+              "start": 1360,
+              "end": 1865
+            },
+            {
+              "word": "she",
+              "start": 1925,
+              "end": 2300
+            },
+            {
+              "word": "sees",
+              "start": 2360,
+              "end": 2800
+            },
+            {
+              "word": "a",
+              "start": 2860,
+              "end": 3120
+            },
+            {
+              "word": "fluffy",
+              "start": 3180,
+              "end": 3750
+            },
+            {
+              "word": "white",
+              "start": 3810,
+              "end": 4315
+            },
+            {
+              "word": "cloud.",
+              "start": 4375,
+              "end": 5065
+            }
+          ]
+        },
+        "ar": {
+          "text": "أُوهْ! فِي الْأَعْلَى، تَرَى سَحَابَةً بَيْضَاءَ نَاعِمَةً.",
+          "audio_file": "assets/story_07/audio/ar/spread_02.mp3",
+          "word_timings_ms": [
+            {
+              "word": "أُوهْ!",
+              "start": 0,
+              "end": 690
+            },
+            {
+              "word": "فِي",
+              "start": 750,
+              "end": 1125
+            },
+            {
+              "word": "الْأَعْلَى،",
+              "start": 1185,
+              "end": 1905
+            },
+            {
+              "word": "تَرَى",
+              "start": 1965,
+              "end": 2470
+            },
+            {
+              "word": "سَحَابَةً",
+              "start": 2530,
+              "end": 3250
+            },
+            {
+              "word": "بَيْضَاءَ",
+              "start": 3310,
+              "end": 4030
+            },
+            {
+              "word": "نَاعِمَةً.",
+              "start": 4090,
+              "end": 4930
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 3,
+      "pod_pages_ltr": [
+        6,
+        7
+      ],
+      "pod_pages_rtl": [
+        19,
+        18
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Wrought-iron Parisian balcony and geranium box flip right-to-left.",
+      "layers": {
+        "background": "assets/story_07/spread_03/bg_layer.png",
+        "character": {
+          "file": "assets/story_07/spread_03/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "neck_stretch_peek",
+            "sfx": "assets/sfx/gigi_giggle.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_red_geranium",
+          "file": "assets/story_07/spread_03/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "sway_bounce",
+            "sfx": "assets/sfx/petal_rustle.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Coucou le balcon ! Une fleur rouge s'est penchée.",
+          "audio_file": "assets/story_07/audio/fr/spread_03.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Coucou",
+              "start": 0,
+              "end": 570
+            },
+            {
+              "word": "le",
+              "start": 630,
+              "end": 940
+            },
+            {
+              "word": "balcon",
+              "start": 1000,
+              "end": 1570
+            },
+            {
+              "word": "!",
+              "start": 1630,
+              "end": 2010
+            },
+            {
+              "word": "Une",
+              "start": 2070,
+              "end": 2445
+            },
+            {
+              "word": "fleur",
+              "start": 2505,
+              "end": 3010
+            },
+            {
+              "word": "rouge",
+              "start": 3070,
+              "end": 3575
+            },
+            {
+              "word": "s'est",
+              "start": 3635,
+              "end": 4140
+            },
+            {
+              "word": "penchée.",
+              "start": 4200,
+              "end": 5020
+            }
+          ]
+        },
+        "en": {
+          "text": "Peekaboo, balcony! A little red flower leans down.",
+          "audio_file": "assets/story_07/audio/en/spread_03.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Peekaboo,",
+              "start": 0,
+              "end": 720
+            },
+            {
+              "word": "balcony!",
+              "start": 780,
+              "end": 1600
+            },
+            {
+              "word": "A",
+              "start": 1660,
+              "end": 1920
+            },
+            {
+              "word": "little",
+              "start": 1980,
+              "end": 2550
+            },
+            {
+              "word": "red",
+              "start": 2610,
+              "end": 2985
+            },
+            {
+              "word": "flower",
+              "start": 3045,
+              "end": 3615
+            },
+            {
+              "word": "leans",
+              "start": 3675,
+              "end": 4180
+            },
+            {
+              "word": "down.",
+              "start": 4240,
+              "end": 4865
+            }
+          ]
+        },
+        "ar": {
+          "text": "كُوكُو يَا شُرْفَةُ! زَهْرَةٌ حَمْرَاءُ تَمِيلُ.",
+          "audio_file": "assets/story_07/audio/ar/spread_03.mp3",
+          "word_timings_ms": [
+            {
+              "word": "كُوكُو",
+              "start": 0,
+              "end": 570
+            },
+            {
+              "word": "يَا",
+              "start": 630,
+              "end": 1005
+            },
+            {
+              "word": "شُرْفَةُ!",
+              "start": 1065,
+              "end": 1905
+            },
+            {
+              "word": "زَهْرَةٌ",
+              "start": 1965,
+              "end": 2665
+            },
+            {
+              "word": "حَمْرَاءُ",
+              "start": 2725,
+              "end": 3445
+            },
+            {
+              "word": "تَمِيلُ.",
+              "start": 3505,
+              "end": 4325
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 4,
+      "pod_pages_ltr": [
+        8,
+        9
+      ],
+      "pod_pages_rtl": [
+        17,
+        16
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Chestnut tree canopy and red balloon flip cleanly right-to-left.",
+      "layers": {
+        "background": "assets/story_07/spread_04/bg_layer.png",
+        "character": {
+          "file": "assets/story_07/spread_04/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "neck_stretch_peek",
+            "sfx": "assets/sfx/gigi_giggle.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_red_balloon",
+          "file": "assets/story_07/spread_04/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "float_bob",
+            "sfx": "assets/sfx/balloon_squeak.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Hop ! Gigi attrape un ballon tout en haut de l'arbre.",
+          "audio_file": "assets/story_07/audio/fr/spread_04.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Hop",
+              "start": 0,
+              "end": 375
+            },
+            {
+              "word": "!",
+              "start": 435,
+              "end": 815
+            },
+            {
+              "word": "Gigi",
+              "start": 875,
+              "end": 1315
+            },
+            {
+              "word": "attrape",
+              "start": 1375,
+              "end": 2010
+            },
+            {
+              "word": "un",
+              "start": 2070,
+              "end": 2380
+            },
+            {
+              "word": "ballon",
+              "start": 2440,
+              "end": 3010
+            },
+            {
+              "word": "tout",
+              "start": 3070,
+              "end": 3510
+            },
+            {
+              "word": "en",
+              "start": 3570,
+              "end": 3880
+            },
+            {
+              "word": "haut",
+              "start": 3940,
+              "end": 4380
+            },
+            {
+              "word": "de",
+              "start": 4440,
+              "end": 4750
+            },
+            {
+              "word": "l'arbre.",
+              "start": 4810,
+              "end": 5630
+            }
+          ]
+        },
+        "en": {
+          "text": "Hop! Gigi reaches a balloon high up in the tree.",
+          "audio_file": "assets/story_07/audio/en/spread_04.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Hop!",
+              "start": 0,
+              "end": 560
+            },
+            {
+              "word": "Gigi",
+              "start": 620,
+              "end": 1060
+            },
+            {
+              "word": "reaches",
+              "start": 1120,
+              "end": 1755
+            },
+            {
+              "word": "a",
+              "start": 1815,
+              "end": 2075
+            },
+            {
+              "word": "balloon",
+              "start": 2135,
+              "end": 2770
+            },
+            {
+              "word": "high",
+              "start": 2830,
+              "end": 3270
+            },
+            {
+              "word": "up",
+              "start": 3330,
+              "end": 3640
+            },
+            {
+              "word": "in",
+              "start": 3700,
+              "end": 4010
+            },
+            {
+              "word": "the",
+              "start": 4070,
+              "end": 4445
+            },
+            {
+              "word": "tree.",
+              "start": 4505,
+              "end": 5130
+            }
+          ]
+        },
+        "ar": {
+          "text": "هُوبْ! جِيجِي تَلْتَقِطُ بَالُونًا عَالِيًا فِي الشَّجَرَةِ.",
+          "audio_file": "assets/story_07/audio/ar/spread_04.mp3",
+          "word_timings_ms": [
+            {
+              "word": "هُوبْ!",
+              "start": 0,
+              "end": 690
+            },
+            {
+              "word": "جِيجِي",
+              "start": 750,
+              "end": 1320
+            },
+            {
+              "word": "تَلْتَقِطُ",
+              "start": 1380,
+              "end": 2100
+            },
+            {
+              "word": "بَالُونًا",
+              "start": 2160,
+              "end": 2880
+            },
+            {
+              "word": "عَالِيًا",
+              "start": 2940,
+              "end": 3640
+            },
+            {
+              "word": "فِي",
+              "start": 3700,
+              "end": 4075
+            },
+            {
+              "word": "الشَّجَرَةِ.",
+              "start": 4135,
+              "end": 4975
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 5,
+      "pod_pages_ltr": [
+        10,
+        11
+      ],
+      "pod_pages_rtl": [
+        15,
+        14
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Close-up of Gigi laughing with the leaf flips cleanly right-to-left.",
+      "layers": {
+        "background": "assets/story_07/spread_05/bg_layer.png",
+        "character": {
+          "file": "assets/story_07/spread_05/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "head_bob",
+            "sfx": "assets/sfx/gigi_giggle.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_tickle_leaf",
+          "file": "assets/story_07/spread_05/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "flutter_tickle",
+            "sfx": "assets/sfx/giggle_pop.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Chatouille ! Une feuille verte sur son nez !",
+          "audio_file": "assets/story_07/audio/fr/spread_05.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Chatouille",
+              "start": 0,
+              "end": 720
+            },
+            {
+              "word": "!",
+              "start": 780,
+              "end": 1160
+            },
+            {
+              "word": "Une",
+              "start": 1220,
+              "end": 1595
+            },
+            {
+              "word": "feuille",
+              "start": 1655,
+              "end": 2290
+            },
+            {
+              "word": "verte",
+              "start": 2350,
+              "end": 2855
+            },
+            {
+              "word": "sur",
+              "start": 2915,
+              "end": 3290
+            },
+            {
+              "word": "son",
+              "start": 3350,
+              "end": 3725
+            },
+            {
+              "word": "nez",
+              "start": 3785,
+              "end": 4160
+            },
+            {
+              "word": "!",
+              "start": 4220,
+              "end": 4600
+            }
+          ]
+        },
+        "en": {
+          "text": "Tickle! A green leaf lands right on her nose!",
+          "audio_file": "assets/story_07/audio/en/spread_05.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Tickle!",
+              "start": 0,
+              "end": 755
+            },
+            {
+              "word": "A",
+              "start": 815,
+              "end": 1075
+            },
+            {
+              "word": "green",
+              "start": 1135,
+              "end": 1640
+            },
+            {
+              "word": "leaf",
+              "start": 1700,
+              "end": 2140
+            },
+            {
+              "word": "lands",
+              "start": 2200,
+              "end": 2705
+            },
+            {
+              "word": "right",
+              "start": 2765,
+              "end": 3270
+            },
+            {
+              "word": "on",
+              "start": 3330,
+              "end": 3640
+            },
+            {
+              "word": "her",
+              "start": 3700,
+              "end": 4075
+            },
+            {
+              "word": "nose!",
+              "start": 4135,
+              "end": 4760
+            }
+          ]
+        },
+        "ar": {
+          "text": "دَغْدَغَةٌ! وَرَقَةٌ خَضْرَاءُ عَلَى أَنْفِهَا!",
+          "audio_file": "assets/story_07/audio/ar/spread_05.mp3",
+          "word_timings_ms": [
+            {
+              "word": "دَغْدَغَةٌ!",
+              "start": 0,
+              "end": 840
+            },
+            {
+              "word": "وَرَقَةٌ",
+              "start": 900,
+              "end": 1600
+            },
+            {
+              "word": "خَضْرَاءُ",
+              "start": 1660,
+              "end": 2380
+            },
+            {
+              "word": "عَلَى",
+              "start": 2440,
+              "end": 2945
+            },
+            {
+              "word": "أَنْفِهَا!",
+              "start": 3005,
+              "end": 3845
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 6,
+      "pod_pages_ltr": [
+        12,
+        13
+      ],
+      "pod_pages_rtl": [
+        13,
+        12
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Panoramic sky scene flips gently right-to-left.",
+      "layers": {
+        "background": "assets/story_07/spread_06/bg_layer.png",
+        "character": {
+          "file": "assets/story_07/spread_06/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "neck_stretch_peek",
+            "sfx": "assets/sfx/gigi_giggle.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_soft_cloud",
+          "file": "assets/story_07/spread_06/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "poof_glow",
+            "sfx": "assets/sfx/chime_soft.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Touc-touc ! Gigi touche le nuage tout doux !",
+          "audio_file": "assets/story_07/audio/fr/spread_06.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Touc-touc",
+              "start": 0,
+              "end": 720
+            },
+            {
+              "word": "!",
+              "start": 780,
+              "end": 1160
+            },
+            {
+              "word": "Gigi",
+              "start": 1220,
+              "end": 1660
+            },
+            {
+              "word": "touche",
+              "start": 1720,
+              "end": 2290
+            },
+            {
+              "word": "le",
+              "start": 2350,
+              "end": 2660
+            },
+            {
+              "word": "nuage",
+              "start": 2720,
+              "end": 3225
+            },
+            {
+              "word": "tout",
+              "start": 3285,
+              "end": 3725
+            },
+            {
+              "word": "doux",
+              "start": 3785,
+              "end": 4225
+            },
+            {
+              "word": "!",
+              "start": 4285,
+              "end": 4665
+            }
+          ]
+        },
+        "en": {
+          "text": "Boop-boop! Gigi gently touches the soft cloud!",
+          "audio_file": "assets/story_07/audio/en/spread_06.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Boop-boop!",
+              "start": 0,
+              "end": 840
+            },
+            {
+              "word": "Gigi",
+              "start": 900,
+              "end": 1340
+            },
+            {
+              "word": "gently",
+              "start": 1400,
+              "end": 1970
+            },
+            {
+              "word": "touches",
+              "start": 2030,
+              "end": 2665
+            },
+            {
+              "word": "the",
+              "start": 2725,
+              "end": 3100
+            },
+            {
+              "word": "soft",
+              "start": 3160,
+              "end": 3600
+            },
+            {
+              "word": "cloud!",
+              "start": 3660,
+              "end": 4350
+            }
+          ]
+        },
+        "ar": {
+          "text": "تُوكْ-تُوكْ! جِيجِي تَلْمِسُ السَّحَابَةَ النَّاعِمَةَ!",
+          "audio_file": "assets/story_07/audio/ar/spread_06.mp3",
+          "word_timings_ms": [
+            {
+              "word": "تُوكْ-تُوكْ!",
+              "start": 0,
+              "end": 840
+            },
+            {
+              "word": "جِيجِي",
+              "start": 900,
+              "end": 1470
+            },
+            {
+              "word": "تَلْمِسُ",
+              "start": 1530,
+              "end": 2230
+            },
+            {
+              "word": "السَّحَابَةَ",
+              "start": 2290,
+              "end": 3010
+            },
+            {
+              "word": "النَّاعِمَةَ!",
+              "start": 3070,
+              "end": 3910
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 7,
+      "pod_pages_ltr": [
+        14,
+        15
+      ],
+      "pod_pages_rtl": [
+        11,
+        10
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "High-angle park pathway with Rémi waving flips right-to-left.",
+      "layers": {
+        "background": "assets/story_07/spread_07/bg_layer.png",
+        "character": {
+          "file": "assets/story_07/spread_07/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "tail_wag_bounce",
+            "sfx": "assets/sfx/remi_giggle.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_remi_wave",
+          "file": "assets/story_07/spread_07/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "wave_bounce",
+            "sfx": "assets/sfx/friends_laugh.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Regarde en bas ! Rémi lui fait coucou !",
+          "audio_file": "assets/story_07/audio/fr/spread_07.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Regarde",
+              "start": 0,
+              "end": 635
+            },
+            {
+              "word": "en",
+              "start": 695,
+              "end": 1005
+            },
+            {
+              "word": "bas",
+              "start": 1065,
+              "end": 1440
+            },
+            {
+              "word": "!",
+              "start": 1500,
+              "end": 1880
+            },
+            {
+              "word": "Rémi",
+              "start": 1940,
+              "end": 2380
+            },
+            {
+              "word": "lui",
+              "start": 2440,
+              "end": 2815
+            },
+            {
+              "word": "fait",
+              "start": 2875,
+              "end": 3315
+            },
+            {
+              "word": "coucou",
+              "start": 3375,
+              "end": 3945
+            },
+            {
+              "word": "!",
+              "start": 4005,
+              "end": 4385
+            }
+          ]
+        },
+        "en": {
+          "text": "Look down below! Rémi waves hello!",
+          "audio_file": "assets/story_07/audio/en/spread_07.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Look",
+              "start": 0,
+              "end": 440
+            },
+            {
+              "word": "down",
+              "start": 500,
+              "end": 940
+            },
+            {
+              "word": "below!",
+              "start": 1000,
+              "end": 1690
+            },
+            {
+              "word": "Rémi",
+              "start": 1750,
+              "end": 2190
+            },
+            {
+              "word": "waves",
+              "start": 2250,
+              "end": 2755
+            },
+            {
+              "word": "hello!",
+              "start": 2815,
+              "end": 3505
+            }
+          ]
+        },
+        "ar": {
+          "text": "اُنْظُرِي إِلَى الْأَسْفَلِ! رِيمِي يُلَوِّحُ لَهَا!",
+          "audio_file": "assets/story_07/audio/ar/spread_07.mp3",
+          "word_timings_ms": [
+            {
+              "word": "اُنْظُرِي",
+              "start": 0,
+              "end": 720
+            },
+            {
+              "word": "إِلَى",
+              "start": 780,
+              "end": 1285
+            },
+            {
+              "word": "الْأَسْفَلِ!",
+              "start": 1345,
+              "end": 2185
+            },
+            {
+              "word": "رِيمِي",
+              "start": 2245,
+              "end": 2815
+            },
+            {
+              "word": "يُلَوِّحُ",
+              "start": 2875,
+              "end": 3595
+            },
+            {
+              "word": "لَهَا!",
+              "start": 3655,
+              "end": 4345
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 8,
+      "pod_pages_ltr": [
+        16,
+        17
+      ],
+      "pod_pages_rtl": [
+        9,
+        8
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Warm hug between Gigi and Rémi flips cleanly right-to-left.",
+      "layers": {
+        "background": "assets/story_07/spread_08/bg_layer.png",
+        "character": {
+          "file": "assets/story_07/spread_08/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "gentle_breathe",
+            "sfx": "assets/sfx/gigi_giggle.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_returned_balloon",
+          "file": "assets/story_07/spread_08/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "float_bob",
+            "sfx": "assets/sfx/heart_chime.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Merci Gigi ! Tu es la plus grande des amies.",
+          "audio_file": "assets/story_07/audio/fr/spread_08.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Merci",
+              "start": 0,
+              "end": 505
+            },
+            {
+              "word": "Gigi",
+              "start": 565,
+              "end": 1005
+            },
+            {
+              "word": "!",
+              "start": 1065,
+              "end": 1445
+            },
+            {
+              "word": "Tu",
+              "start": 1505,
+              "end": 1815
+            },
+            {
+              "word": "es",
+              "start": 1875,
+              "end": 2185
+            },
+            {
+              "word": "la",
+              "start": 2245,
+              "end": 2555
+            },
+            {
+              "word": "plus",
+              "start": 2615,
+              "end": 3055
+            },
+            {
+              "word": "grande",
+              "start": 3115,
+              "end": 3685
+            },
+            {
+              "word": "des",
+              "start": 3745,
+              "end": 4120
+            },
+            {
+              "word": "amies.",
+              "start": 4180,
+              "end": 4870
+            }
+          ]
+        },
+        "en": {
+          "text": "Thank you, Gigi! You are the tallest friend of all.",
+          "audio_file": "assets/story_07/audio/en/spread_08.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Thank",
+              "start": 0,
+              "end": 505
+            },
+            {
+              "word": "you,",
+              "start": 565,
+              "end": 1005
+            },
+            {
+              "word": "Gigi!",
+              "start": 1065,
+              "end": 1690
+            },
+            {
+              "word": "You",
+              "start": 1750,
+              "end": 2125
+            },
+            {
+              "word": "are",
+              "start": 2185,
+              "end": 2560
+            },
+            {
+              "word": "the",
+              "start": 2620,
+              "end": 2995
+            },
+            {
+              "word": "tallest",
+              "start": 3055,
+              "end": 3690
+            },
+            {
+              "word": "friend",
+              "start": 3750,
+              "end": 4320
+            },
+            {
+              "word": "of",
+              "start": 4380,
+              "end": 4690
+            },
+            {
+              "word": "all.",
+              "start": 4750,
+              "end": 5310
+            }
+          ]
+        },
+        "ar": {
+          "text": "شُكْرًا يَا جِيجِي! أَنْتِ أَطْوَلُ الْأَصْدِقَاءِ.",
+          "audio_file": "assets/story_07/audio/ar/spread_08.mp3",
+          "word_timings_ms": [
+            {
+              "word": "شُكْرًا",
+              "start": 0,
+              "end": 635
+            },
+            {
+              "word": "يَا",
+              "start": 695,
+              "end": 1070
+            },
+            {
+              "word": "جِيجِي!",
+              "start": 1130,
+              "end": 1885
+            },
+            {
+              "word": "أَنْتِ",
+              "start": 1945,
+              "end": 2515
+            },
+            {
+              "word": "أَطْوَلُ",
+              "start": 2575,
+              "end": 3275
+            },
+            {
+              "word": "الْأَصْدِقَاءِ.",
+              "start": 3335,
+              "end": 4175
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 9,
+      "pod_pages_ltr": [
+        18,
+        19
+      ],
+      "pod_pages_rtl": [
+        7,
+        6
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Symmetric front-facing portrait of Gigi and her coral-red bow.",
+      "layers": {
+        "background": "assets/story_07/spread_09/bg_layer.png",
+        "character": {
+          "file": "assets/story_07/spread_09/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "head_bob",
+            "sfx": "assets/sfx/gigi_giggle.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_coral_bow",
+          "file": "assets/story_07/spread_09/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "sparkle_float",
+            "sfx": "assets/sfx/chime_soft.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Hihi ! Son nœud rouge brille au soleil.",
+          "audio_file": "assets/story_07/audio/fr/spread_09.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Hihi",
+              "start": 0,
+              "end": 440
+            },
+            {
+              "word": "!",
+              "start": 500,
+              "end": 880
+            },
+            {
+              "word": "Son",
+              "start": 940,
+              "end": 1315
+            },
+            {
+              "word": "nœud",
+              "start": 1375,
+              "end": 1815
+            },
+            {
+              "word": "rouge",
+              "start": 1875,
+              "end": 2380
+            },
+            {
+              "word": "brille",
+              "start": 2440,
+              "end": 3010
+            },
+            {
+              "word": "au",
+              "start": 3070,
+              "end": 3380
+            },
+            {
+              "word": "soleil.",
+              "start": 3440,
+              "end": 4195
+            }
+          ]
+        },
+        "en": {
+          "text": "Hee-hee! Her red bow shines in the sun.",
+          "audio_file": "assets/story_07/audio/en/spread_09.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Hee-hee!",
+              "start": 0,
+              "end": 820
+            },
+            {
+              "word": "Her",
+              "start": 880,
+              "end": 1255
+            },
+            {
+              "word": "red",
+              "start": 1315,
+              "end": 1690
+            },
+            {
+              "word": "bow",
+              "start": 1750,
+              "end": 2125
+            },
+            {
+              "word": "shines",
+              "start": 2185,
+              "end": 2755
+            },
+            {
+              "word": "in",
+              "start": 2815,
+              "end": 3125
+            },
+            {
+              "word": "the",
+              "start": 3185,
+              "end": 3560
+            },
+            {
+              "word": "sun.",
+              "start": 3620,
+              "end": 4180
+            }
+          ]
+        },
+        "ar": {
+          "text": "هِي-هِي! عُقْدَتُهَا الْحَمْرَاءُ تَلْمَعُ فِي الشَّمْسِ.",
+          "audio_file": "assets/story_07/audio/ar/spread_09.mp3",
+          "word_timings_ms": [
+            {
+              "word": "هِي-هِي!",
+              "start": 0,
+              "end": 820
+            },
+            {
+              "word": "عُقْدَتُهَا",
+              "start": 880,
+              "end": 1600
+            },
+            {
+              "word": "الْحَمْرَاءُ",
+              "start": 1660,
+              "end": 2380
+            },
+            {
+              "word": "تَلْمَعُ",
+              "start": 2440,
+              "end": 3140
+            },
+            {
+              "word": "فِي",
+              "start": 3200,
+              "end": 3575
+            },
+            {
+              "word": "الشَّمْسِ.",
+              "start": 3635,
+              "end": 4475
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 10,
+      "pod_pages_ltr": [
+        20,
+        21
+      ],
+      "pod_pages_rtl": [
+        5,
+        4
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Twilight sleeping Gigi curled under a park tree flips gently right-to-left.",
+      "layers": {
+        "background": "assets/story_07/spread_10/bg_layer.png",
+        "character": {
+          "file": "assets/story_07/spread_10/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "gentle_breathe",
+            "sfx": "assets/sfx/lullaby_chime.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_crescent_moon",
+          "file": "assets/story_07/spread_10/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "soft_glow",
+            "sfx": "assets/sfx/night_cricket.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Chut... Les nuages dorment. Bonne nuit Gigi.",
+          "audio_file": "assets/story_07/audio/fr/spread_10.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Chut...",
+              "start": 0,
+              "end": 755
+            },
+            {
+              "word": "Les",
+              "start": 815,
+              "end": 1190
+            },
+            {
+              "word": "nuages",
+              "start": 1250,
+              "end": 1820
+            },
+            {
+              "word": "dorment.",
+              "start": 1880,
+              "end": 2700
+            },
+            {
+              "word": "Bonne",
+              "start": 2760,
+              "end": 3265
+            },
+            {
+              "word": "nuit",
+              "start": 3325,
+              "end": 3765
+            },
+            {
+              "word": "Gigi.",
+              "start": 3825,
+              "end": 4450
+            }
+          ]
+        },
+        "en": {
+          "text": "Shh... The clouds are sleeping. Good night, Gigi.",
+          "audio_file": "assets/story_07/audio/en/spread_10.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Shh...",
+              "start": 0,
+              "end": 690
+            },
+            {
+              "word": "The",
+              "start": 750,
+              "end": 1125
+            },
+            {
+              "word": "clouds",
+              "start": 1185,
+              "end": 1755
+            },
+            {
+              "word": "are",
+              "start": 1815,
+              "end": 2190
+            },
+            {
+              "word": "sleeping.",
+              "start": 2250,
+              "end": 3090
+            },
+            {
+              "word": "Good",
+              "start": 3150,
+              "end": 3590
+            },
+            {
+              "word": "night,",
+              "start": 3650,
+              "end": 4220
+            },
+            {
+              "word": "Gigi.",
+              "start": 4280,
+              "end": 4905
+            }
+          ]
+        },
+        "ar": {
+          "text": "هُشْ... السُّحُبُ تَنَامُ. طَابَتْ لَيْلَتُكِ يَا جِيجِي.",
+          "audio_file": "assets/story_07/audio/ar/spread_10.mp3",
+          "word_timings_ms": [
+            {
+              "word": "هُشْ...",
+              "start": 0,
+              "end": 755
+            },
+            {
+              "word": "السُّحُبُ",
+              "start": 815,
+              "end": 1535
+            },
+            {
+              "word": "تَنَامُ.",
+              "start": 1595,
+              "end": 2415
+            },
+            {
+              "word": "طَابَتْ",
+              "start": 2475,
+              "end": 3110
+            },
+            {
+              "word": "لَيْلَتُكِ",
+              "start": 3170,
+              "end": 3890
+            },
+            {
+              "word": "يَا",
+              "start": 3950,
+              "end": 4325
+            },
+            {
+              "word": "جِيجِي.",
+              "start": 4385,
+              "end": 5140
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spread_number": 11,
+      "pod_pages_ltr": [
+        22,
+        23
+      ],
+      "pod_pages_rtl": [
+        3,
+        2
+      ],
+      "rtl_mirror_safe": true,
+      "rtl_notes": "Modular 2x2 grid reads right-to-left in Arabic.",
+      "layers": {
+        "background": "assets/story_07/spread_11/bg_layer.png",
+        "character": {
+          "file": "assets/story_07/spread_11/hero_pose.png",
+          "anchor": {
+            "x": 0.36,
+            "y": 0.62
+          },
+          "tap_interaction": {
+            "animation": "head_bob",
+            "sfx": "assets/sfx/chime_soft.mp3"
+          }
+        },
+        "interactive_prop": {
+          "id": "prop_find_grid",
+          "file": "assets/story_07/spread_11/prop.png",
+          "anchor": {
+            "x": 0.7,
+            "y": 0.56
+          },
+          "tap_interaction": {
+            "animation": "pop_pulse",
+            "sfx": "assets/sfx/pop_soft.mp3"
+          }
+        }
+      },
+      "localization": {
+        "fr": {
+          "text": "Cherche et montre : le nuage, le nœud rouge, la fleur et la feuille !",
+          "audio_file": "assets/story_07/audio/fr/spread_11.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Cherche",
+              "start": 0,
+              "end": 635
+            },
+            {
+              "word": "et",
+              "start": 695,
+              "end": 1005
+            },
+            {
+              "word": "montre",
+              "start": 1065,
+              "end": 1635
+            },
+            {
+              "word": ":",
+              "start": 1695,
+              "end": 2075
+            },
+            {
+              "word": "le",
+              "start": 2135,
+              "end": 2445
+            },
+            {
+              "word": "nuage,",
+              "start": 2505,
+              "end": 3075
+            },
+            {
+              "word": "le",
+              "start": 3135,
+              "end": 3445
+            },
+            {
+              "word": "nœud",
+              "start": 3505,
+              "end": 3945
+            },
+            {
+              "word": "rouge,",
+              "start": 4005,
+              "end": 4575
+            },
+            {
+              "word": "la",
+              "start": 4635,
+              "end": 4945
+            },
+            {
+              "word": "fleur",
+              "start": 5005,
+              "end": 5510
+            },
+            {
+              "word": "et",
+              "start": 5570,
+              "end": 5880
+            },
+            {
+              "word": "la",
+              "start": 5940,
+              "end": 6250
+            },
+            {
+              "word": "feuille",
+              "start": 6310,
+              "end": 6945
+            },
+            {
+              "word": "!",
+              "start": 7005,
+              "end": 7385
+            }
+          ]
+        },
+        "en": {
+          "text": "Look and find: the cloud, the red bow, the flower, and the leaf!",
+          "audio_file": "assets/story_07/audio/en/spread_11.mp3",
+          "word_timings_ms": [
+            {
+              "word": "Look",
+              "start": 0,
+              "end": 440
+            },
+            {
+              "word": "and",
+              "start": 500,
+              "end": 875
+            },
+            {
+              "word": "find:",
+              "start": 935,
+              "end": 1560
+            },
+            {
+              "word": "the",
+              "start": 1620,
+              "end": 1995
+            },
+            {
+              "word": "cloud,",
+              "start": 2055,
+              "end": 2625
+            },
+            {
+              "word": "the",
+              "start": 2685,
+              "end": 3060
+            },
+            {
+              "word": "red",
+              "start": 3120,
+              "end": 3495
+            },
+            {
+              "word": "bow,",
+              "start": 3555,
+              "end": 3995
+            },
+            {
+              "word": "the",
+              "start": 4055,
+              "end": 4430
+            },
+            {
+              "word": "flower,",
+              "start": 4490,
+              "end": 5125
+            },
+            {
+              "word": "and",
+              "start": 5185,
+              "end": 5560
+            },
+            {
+              "word": "the",
+              "start": 5620,
+              "end": 5995
+            },
+            {
+              "word": "leaf!",
+              "start": 6055,
+              "end": 6680
+            }
+          ]
+        },
+        "ar": {
+          "text": "ابْحَثْ وَأَشِرْ: السَّحَابَةُ، الْعُقْدَةُ الْحَمْرَاءُ، الزَّهْرَةُ وَالْوَرَقَةُ!",
+          "audio_file": "assets/story_07/audio/ar/spread_11.mp3",
+          "word_timings_ms": [
+            {
+              "word": "ابْحَثْ",
+              "start": 0,
+              "end": 635
+            },
+            {
+              "word": "وَأَشِرْ:",
+              "start": 695,
+              "end": 1535
+            },
+            {
+              "word": "السَّحَابَةُ،",
+              "start": 1595,
+              "end": 2315
+            },
+            {
+              "word": "الْعُقْدَةُ",
+              "start": 2375,
+              "end": 3095
+            },
+            {
+              "word": "الْحَمْرَاءُ،",
+              "start": 3155,
+              "end": 3875
+            },
+            {
+              "word": "الزَّهْرَةُ",
+              "start": 3935,
+              "end": 4655
+            },
+            {
+              "word": "وَالْوَرَقَةُ!",
+              "start": 4715,
+              "end": 5555
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

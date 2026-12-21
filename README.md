@@ -14,8 +14,9 @@ Trilingual (FR LTR, EN LTR, vocalized Arabic RTL with Tashkeel) interactive digi
   - **Vol. 3 — `story_03`:** *Le Pique-Nique Farfelu de Bao* — **10/10** spreads illustrated
   - **Vol. 4 — `story_04`:** *Le Chapeau Volant de Gaston* — **10/10** spreads illustrated
   - **Vol. 5 — `story_05`:** *Bonne Nuit sur les Toits de Paris* — **2/10** spreads illustrated (`spread_03`–`10` pending)
-- **Upcoming / Scripted:** `story_07` (*Gigi Touche les Nuages*), plus 6 origin scripts (`stories/origines/`) and editorial catalogue (`stories/catalogue/`).
-- **Art Queue:** 8 pending spreads in `stories/art_queue.json`.
+  - **Vol. 7 — `story_07`:** *Gigi Touche les Nuages* — manifest live (`spread_01`–`10` queued)
+- **Upcoming / Scripted:** 6 origin scripts (`stories/origines/`) and editorial catalogue (`stories/catalogue/`).
+- **Art Queue:** 18 pending spreads in `stories/art_queue.json`.
 
 ## Collection Model
 Stories are published continuously as **Albums / Volumes** (`stories/story_XX_manifest.json`). Adding a new manifest and its spread art under `public/assets/story_XX/spread_NN.jpg` automatically registers it on the bookshelf, reader, and static Pages build via `lib/collection.js`.
