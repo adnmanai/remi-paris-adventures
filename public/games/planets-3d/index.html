@@ -558,7 +558,68 @@
 
     let heroBeacons = [];
     let heroStars = [];
+    let heroFriends = [];
     let clickableHero = [];
+
+    const gltfLoader = new GLTFLoader();
+    const FRIEND_VOICES = {
+      bao_panda: { pitch: 1.12, rate: 0.92, fr: 'Miam ! Bienvenue à la boulangerie !', en: 'Yum! Welcome to the bakery!', ar: 'يَمْ! مَرْحَبًا بِكَ فِي الْمَخْبَزِ!' },
+      coco_croc: { pitch: 0.84, rate: 0.92, fr: 'Plouf ! On joue ensemble ?', en: 'Splash! Shall we play together?', ar: 'طَشْ! هَلْ نَلْعَبُ مَعًا؟' },
+      hippo_bop: { pitch: 0.78, rate: 0.86, fr: 'Bloup ! Regarde mes grosses bulles !', en: 'Bloop! Look at my giant bubbles!', ar: 'بْلُوبْ! اُنْظُرْ إِلَى فُقَّاعَاتِي!' },
+      gaston_pigeon: { pitch: 1.46, rate: 1.12, fr: 'Roucoucou ! Tu as vu mon chapeau ?', en: 'Coo-coo! Have you seen my hat?', ar: 'كُوكُو! هَلْ رَأَيْتَ قُبَّعَتِي؟' },
+      pipo_magpie: { pitch: 1.58, rate: 1.15, fr: 'Tchip-tchip ! Un trésor qui brille !', en: 'Chirp-chirp! A shiny treasure!', ar: 'تْشِيبْ! كَنْزٌ لَامِعٌ!' },
+      gigi_giraffe: { pitch: 1.24, rate: 0.94, fr: 'Hihi ! Je peux toucher les nuages !', en: 'Hee-hee! I can touch the clouds!', ar: 'هِي-هِي! أَسْتَطِيعُ لَمْسَ السَّحَابِ!' }
+    };
+
+    const PLANET_FRIENDS = {
+      story_01: [
+        { file: 'bao_panda', dir: new THREE.Vector3(-0.34, 0.88, 0.34), scale: 0.92 },
+        { file: 'pipo_magpie', dir: new THREE.Vector3(0.42, 0.84, 0.34), scale: 0.85 }
+      ],
+      story_02: [
+        { file: 'hippo_bop', dir: new THREE.Vector3(-0.36, 0.88, 0.32), scale: 0.98 },
+        { file: 'coco_croc', dir: new THREE.Vector3(0.38, 0.86, 0.34), scale: 0.90 }
+      ],
+      story_03: [
+        { file: 'bao_panda', dir: new THREE.Vector3(-0.32, 0.89, 0.32), scale: 0.92 },
+        { file: 'coco_croc', dir: new THREE.Vector3(0.36, 0.87, 0.33), scale: 0.90 }
+      ],
+      story_04: [
+        { file: 'gaston_pigeon', dir: new THREE.Vector3(-0.32, 0.89, 0.32), scale: 0.95 },
+        { file: 'pipo_magpie', dir: new THREE.Vector3(0.36, 0.87, 0.33), scale: 0.88 }
+      ],
+      story_05: [
+        { file: 'gaston_pigeon', dir: new THREE.Vector3(-0.35, 0.88, 0.32), scale: 0.92 },
+        { file: 'hippo_bop', dir: new THREE.Vector3(0.35, 0.88, 0.32), scale: 0.95 }
+      ],
+      story_07: [
+        { file: 'gigi_giraffe', dir: new THREE.Vector3(0.0, 0.90, 0.44), scale: 1.05 }
+      ]
+    };
+
+    function greetFriend(frObj) {
+      if (!frObj) return;
+      const v = FRIEND_VOICES[frObj.file];
+      if (!v) return;
+      frObj.bounceTimer = 2.0;
+      if (frObj.actions.happy_bounce) {
+        if (frObj.actions.idle) frObj.actions.idle.fadeOut(0.15);
+        frObj.actions.happy_bounce.reset().fadeIn(0.15).play();
+      }
+      spawnBurst(frObj.holder.position.clone().multiplyScalar(1.06), 0xF7C948, 16);
+      chime(720, 0.2);
+      const line = v[lang] || v.fr;
+      toast(`💬 ${line}`);
+      if ('speechSynthesis' in window) {
+        try {
+          const u = new SpeechSynthesisUtterance(line);
+          u.lang = lang === 'fr' ? 'fr-FR' : lang === 'ar' ? 'ar-SA' : 'en-US';
+          u.pitch = v.pitch; u.rate = v.rate;
+          window.speechSynthesis.cancel();
+          window.speechSynthesis.speak(u);
+        } catch (_) {}
+      }
+    }
 
     function clearGroup(grp) {
       while (grp.children.length > 0) {
@@ -578,12 +639,40 @@
       clearGroup(heroOrbitGroup);
       heroBeacons = [];
       heroStars = [];
+      heroFriends = [];
       clickableHero = [];
 
       const def = p.def;
       heroSphere.material.map = p.tex;
       heroSphere.material.needsUpdate = true;
       heroAtmo.material.color.setHex(def.accent);
+
+      // Spawn the real Blender 3D friends for this story planet!
+      const friendSpecs = PLANET_FRIENDS[def.id] || [];
+      friendSpecs.forEach((spec, fi) => {
+        const holder = new THREE.Group();
+        placeOnHero(holder, spec.dir, 0);
+        heroPropsGroup.add(holder);
+        const fEntry = { file: spec.file, holder, mixer: null, actions: {}, bounceTimer: 0, cooldown: 0 };
+        heroFriends.push(fEntry);
+        gltfLoader.load(`../assets/models/${spec.file}.glb`, (gltf) => {
+          if (!activePlanet || activePlanet.def.id !== def.id) return;
+          const m = gltf.scene;
+          m.scale.setScalar(spec.scale);
+          m.traverse((child) => {
+            if (child.isMesh) {
+              child.userData = { type: 'friend', index: fi };
+              clickableHero.push(child);
+            }
+          });
+          holder.add(m);
+          if (gltf.animations && gltf.animations.length > 0) {
+            fEntry.mixer = new THREE.AnimationMixer(m);
+            gltf.animations.forEach((clip) => { fEntry.actions[clip.name] = fEntry.mixer.clipAction(clip); });
+            if (fEntry.actions.idle) fEntry.actions.idle.play();
+          }
+        }, undefined, () => {});
+      });
 
       // Dynamic storybook sky per planet
       scene.background = new THREE.Color(def.skyBg);
@@ -812,6 +901,7 @@
           const ud = hits[0].object.userData;
           if (ud.type === 'beacon') openBeacon(heroBeacons[ud.index]);
           if (ud.type === 'star') collectStar(heroStars[ud.index]);
+          if (ud.type === 'friend') greetFriend(heroFriends[ud.index]);
         }
       }
     });
@@ -992,6 +1082,21 @@
         });
         heroStars.forEach((s, i) => {
           if (!s.collected) s.mesh.rotation.y += dt * 2.2 + i * 0.001;
+        });
+        heroFriends.forEach((fr) => {
+          if (fr.cooldown > 0) fr.cooldown -= dt;
+          if (fr.bounceTimer > 0) {
+            fr.bounceTimer -= dt;
+            if (fr.bounceTimer <= 0 && fr.actions.idle) {
+              if (fr.actions.happy_bounce) fr.actions.happy_bounce.fadeOut(0.2);
+              fr.actions.idle.reset().fadeIn(0.2).play();
+            }
+          }
+          if (fr.mixer) fr.mixer.update(dt);
+          if (!modalOpen && fr.cooldown <= 0 && remiHolder.position.distanceTo(fr.holder.position) < 1.65) {
+            fr.cooldown = 4.5;
+            greetFriend(fr);
+          }
         });
 
         if (!renderer.xr.isPresenting) {
