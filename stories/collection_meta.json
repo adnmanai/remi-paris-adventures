@@ -45,8 +45,6 @@
       "ornament": "🌙",
       "fit": "cover",
       "fallback_portraits": {
-        "1": "assets/covers/story_05_cover.jpg",
-        "2": "assets/story_01/spread_01.jpg",
         "3": "assets/cast/bao.jpg",
         "4": "assets/cast/coco.jpg",
         "5": "assets/story_02/spread_10.jpg",

@@ -414,8 +414,8 @@
       "prompt": "Soft rose-to-navy Parisian dusk with distant Eiffel Tower silhouette; Rémi the red fox in cozy star-patterned pajamas leaning on the railing of his zinc attic window watching warm streetlamps twinkle on below.",
       "generated_path": "assets/generated/story_05_spread_01.jpg",
       "output_path": "public/assets/story_05/spread_01.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_05_spread_02",
@@ -429,8 +429,8 @@
       "prompt": "Quiet Haussmann stone street at twilight; cozy Le Petit Délice bakery facade with curtains drawn, warm amber wrought-iron lantern glowing, and a tiny curled-up tabby cat sleeping peacefully on the welcome mat.",
       "generated_path": "assets/generated/story_05_spread_02.jpg",
       "output_path": "public/assets/story_05/spread_02.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_05_spread_03",
