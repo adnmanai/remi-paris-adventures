@@ -444,8 +444,8 @@
       "prompt": "Calm sage-green Parisian bedroom with faint stenciled stars on the wall; chubby panda Bao tucked snugly up to his chin under a quilted sage blanket with eyes peacefully closed beside a glowing round moon nightlight.",
       "generated_path": "assets/generated/story_05_spread_03.jpg",
       "output_path": "public/assets/story_05/spread_03.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_05_spread_04",
@@ -459,8 +459,8 @@
       "prompt": "Indigo twilight along the quiet Seine riverbank with soft water reflections; gentle green crocodile Coco wrapped cozily in a soft mustard-yellow blanket resting peacefully beside closed water lilies.",
       "generated_path": "assets/generated/story_05_spread_04.jpg",
       "output_path": "public/assets/story_05/spread_04.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_05_spread_05",
@@ -474,8 +474,8 @@
       "prompt": "Soft lavender-toned cozy room next to a small wooden tub; lilac Hippo-Bop wearing a slate-blue nightcap sitting on a plush cushion giving a sweet sleepy yawn as one single iridescent soap bubble floats gently upward.",
       "generated_path": "assets/generated/story_05_spread_05.jpg",
       "output_path": "public/assets/story_05/spread_05.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_05_spread_06",
@@ -489,8 +489,8 @@
       "prompt": "Slate-blue Parisian zinc rooftops and terracotta chimneys under a velvety starry night sky; Pipo the magpie and Gaston the pigeon snuggled wing-to-wing asleep inside a twig nest glowing softly with tiny fireflies.",
       "generated_path": "assets/generated/story_05_spread_06.jpg",
       "output_path": "public/assets/story_05/spread_06.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_05_spread_07",
@@ -504,8 +504,8 @@
       "prompt": "Deep peaceful night sky with puffy stylized clouds and a huge gentle smiling full moon; from a wrought-iron Parisian balcony in the foreground, little Rémi waves goodnight up toward the moon.",
       "generated_path": "assets/generated/story_05_spread_07.jpg",
       "output_path": "public/assets/story_05/spread_07.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_05_spread_08",
@@ -519,8 +519,8 @@
       "prompt": "Warm cozy Parisian bedtime nook with subtle feather-pattern wallpaper; Rémi snuggled deep under a burgundy-and-teal quilt hugging a tiny plush fox doudou against his chest.",
       "generated_path": "assets/generated/story_05_spread_08.jpg",
       "output_path": "public/assets/story_05/spread_08.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_05_spread_09",
@@ -534,8 +534,8 @@
       "prompt": "Symmetric panoramic view over quiet Parisian domes, Mansard zinc roofs, and glowing attic windows under an arch of fluffy clouds and twinkling soft golden stars, strictly no people.",
       "generated_path": "assets/generated/story_05_spread_09.jpg",
       "output_path": "public/assets/story_05/spread_09.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_05_spread_10",
@@ -549,8 +549,8 @@
       "prompt": "Intimate softly lit close-up of a light-oak headboard; little Rémi sleeping peacefully in profile with a serene gentle smile beside a tiny mushroom nightlight fading into a soft warm glow.",
       "generated_path": "assets/generated/story_05_spread_10.jpg",
       "output_path": "public/assets/story_05/spread_10.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_07_spread_01",

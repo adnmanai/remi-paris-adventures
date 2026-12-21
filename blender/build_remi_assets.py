@@ -108,8 +108,8 @@ def build_remi_fox():
     b_body = add_bone("Body", (0, 0, 0.45), (0, 0, 1.05), root_bone)
     b_head = add_bone("Head", (0, 0, 1.05), (0, 0, 1.65), b_body)
     b_tail = add_bone("Tail", (0, 0.28, 0.52), (0, 0.95, 0.88), b_body)
-    b_leg_l = add_bone("LegL", (-0.18, 0, 0.42), (-0.18, 0, 0.02), root_bone)
-    b_leg_r = add_bone("LegR", (0.18, 0, 0.42), (0.18, 0, 0.02), root_bone)
+    b_leg_l = add_bone("LegL", (-0.18, 0, 0.02), (-0.18, 0, 0.42), root_bone)
+    b_leg_r = add_bone("LegR", (0.18, 0, 0.02), (0.18, 0, 0.42), root_bone)
     bpy.ops.object.mode_set(mode="OBJECT")
 
     def parent_to_bone(obj, bone_name):

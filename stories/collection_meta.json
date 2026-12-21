@@ -43,17 +43,7 @@
       "spine": "#3B7A8C",
       "accent": "#3B7A8C",
       "ornament": "🌙",
-      "fit": "cover",
-      "fallback_portraits": {
-        "3": "assets/cast/bao.jpg",
-        "4": "assets/cast/coco.jpg",
-        "5": "assets/story_02/spread_10.jpg",
-        "6": "assets/turnarounds/gaston_pigeon_turnaround_sheet.jpg",
-        "7": "assets/covers/story_05_cover.jpg",
-        "8": "assets/cast/remi.jpg",
-        "9": "assets/story_01/spread_10.jpg",
-        "10": "assets/story_02/spread_10.jpg"
-      }
+      "fit": "cover"
     },
     "story_07": {
       "volume": 7,

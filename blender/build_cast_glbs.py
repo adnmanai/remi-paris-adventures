@@ -211,7 +211,9 @@ def build_bao(attach):
     m_vest = mat("BaoVest", P["bao_vest"], 0.82)
 
     attach(sphere("Body", (0, 0, 0.68), (0.48, 0.42, 0.48), m_white), "Body")
-    attach(sphere("Vest", (0, 0.02, 0.72), (0.50, 0.40, 0.34), m_vest), "Body")
+    attach(sphere("VestBack", (0, 0.06, 0.72), (0.49, 0.38, 0.36), m_vest), "Body")
+    attach(sphere("VestL", (-0.28, -0.18, 0.72), (0.24, 0.24, 0.34), m_vest), "Body")
+    attach(sphere("VestR", (0.28, -0.18, 0.72), (0.24, 0.24, 0.34), m_vest), "Body")
     for sx in (-0.38, 0.38):
         attach(sphere(f"Arm{sx}", (sx, -0.04, 0.72), (0.14, 0.14, 0.24), m_ink), "Body")
     for sx in (-0.22, 0.22):
