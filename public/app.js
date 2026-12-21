@@ -293,6 +293,50 @@ function applyLanguage(lang) {
   }
 }
 
+function isCompactOrTouch() {
+  return (
+    state.device === 'phone' ||
+    state.device === 'ipad' ||
+    window.innerWidth <= 1024 ||
+    window.matchMedia('(hover: none) and (pointer: coarse)').matches
+  );
+}
+
+function enterNativeFullscreen() {
+  try {
+    const el = document.documentElement;
+    if (document.fullscreenElement || document.webkitFullscreenElement) return;
+    if (el.requestFullscreen) el.requestFullscreen().catch(() => {});
+    else if (el.webkitRequestFullscreen) el.webkitRequestFullscreen();
+  } catch (_) {}
+}
+
+function exitNativeFullscreen() {
+  try {
+    if (document.fullscreenElement && document.exitFullscreen) {
+      document.exitFullscreen().catch(() => {});
+    } else if (document.webkitFullscreenElement && document.webkitExitFullscreen) {
+      document.webkitExitFullscreen();
+    }
+  } catch (_) {}
+}
+
+function syncFullscreenButton() {
+  const btn = document.getElementById('fullscreenToggleBtn');
+  if (!btn) return;
+  const active = document.body.classList.contains('reader-fullscreen');
+  btn.classList.toggle('active', active);
+  btn.setAttribute('aria-pressed', String(active));
+  btn.textContent = active ? '⤡' : '⛶';
+}
+
+function toggleReaderFullscreen() {
+  const active = document.body.classList.toggle('reader-fullscreen');
+  if (active) enterNativeFullscreen();
+  else exitNativeFullscreen();
+  syncFullscreenButton();
+}
+
 function switchView(viewName) {
   state.view = viewName;
   stopReadAlong();
@@ -301,6 +345,15 @@ function switchView(viewName) {
   document.querySelectorAll('.tab-btn').forEach((btn) => {
     btn.classList.toggle('active', btn.dataset.view === viewName);
   });
+
+  if (viewName === 'reader' && isCompactOrTouch()) {
+    document.body.classList.add('reader-fullscreen');
+    enterNativeFullscreen();
+  } else if (viewName !== 'reader') {
+    document.body.classList.remove('reader-fullscreen');
+    exitNativeFullscreen();
+  }
+  syncFullscreenButton();
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
@@ -616,18 +669,145 @@ function renderLookFind(storyId) {
     state.foundSet.size === items.length ? t.lfDone : `${state.foundSet.size} / ${items.length}`;
 }
 
+const CHARACTER_VOICES = {
+  remi: {
+    pitch: 1.32, rate: 1.04, sfx: [523, 659, 784],
+    lines: {
+      fr: 'Coucou ! C’est moi Rémi, prêt pour l’aventure !',
+      en: 'Hi there! I’m Rémi, ready for an adventure!',
+      ar: 'مَرْحَبًا! أَنَا رِيمِي، مُسْتَعِدٌّ لِلْمُغَامَرَةِ!'
+    }
+  },
+  coco: {
+    pitch: 0.84, rate: 0.92, sfx: [240, 320, 440],
+    lines: {
+      fr: 'Plouf ! Moi c’est Coco, j’adore les éclaboussures !',
+      en: 'Splash! I’m Coco, I love big puddles!',
+      ar: 'طَشْ! أَنَا كُوكُو، أُحِبُّ اللَّعِبَ بِالْمَاءِ!'
+    }
+  },
+  hippo_bop: {
+    pitch: 0.78, rate: 0.86, sfx: [180, 260, 520],
+    lines: {
+      fr: 'Bloup ! Hippo-Bop fait de grosses bulles toutes douces…',
+      en: 'Bloop! Hippo-Bop loves blowing giant soft bubbles…',
+      ar: 'بْلُوبْ! هِيبُو بُوبْ يُحِبُّ الْفُقَّاعَاتِ النَّاعِمَةَ…'
+    }
+  },
+  bao: {
+    pitch: 1.12, rate: 0.92, sfx: [392, 440, 523],
+    lines: {
+      fr: 'Miam ! Bao a toujours envie d’un croissant chaud !',
+      en: 'Yum! Bao is always looking for a warm croissant!',
+      ar: 'يَمْ! بَاوْ يُحِبُّ الْكُرُوَاسَانَ الدَّافِئَ!'
+    }
+  },
+  gaston: {
+    pitch: 1.46, rate: 1.12, sfx: [620, 740, 620],
+    lines: {
+      fr: 'Roucoucou ! Où est passé mon joli chapeau ?',
+      en: 'Coo-coo! Where did my cozy hat fly off to?',
+      ar: 'كُوكُو! أَيْنَ طَارَتْ قُبَّعَتِي الْجَمِيلَةُ؟'
+    }
+  },
+  pipo: {
+    pitch: 1.58, rate: 1.15, sfx: [880, 1175, 1318],
+    lines: {
+      fr: 'Tchip-tchip ! J’adore tout ce qui brille sur les toits !',
+      en: 'Chirp-chirp! I love shiny treasures on the rooftops!',
+      ar: 'تْشِيبْ! أُحِبُّ الْأَشْيَاءَ اللَّامِعَةَ فَوْقَ الْأَسْطُحِ!'
+    }
+  },
+  gigi: {
+    pitch: 1.24, rate: 0.94, sfx: [523, 784, 1046],
+    lines: {
+      fr: 'Hihi ! De tout en haut, je peux toucher les nuages !',
+      en: 'Hee-hee! Way up high, I can touch the soft clouds!',
+      ar: 'هِي-هِي! مِنَ الْأَعْلَى أَسْتَطِيعُ لَمْسَ السَّحَابِ!'
+    }
+  }
+};
+
+function detectCharacterId(spread, kind) {
+  const sfx = (spread?.layers?.character?.tap_interaction?.sfx || '').toLowerCase();
+  const txt = `${spread?.localization?.fr?.text || ''} ${spread?.localization?.en?.text || ''}`.toLowerCase();
+  const haystack = kind === 'hero' ? `${sfx} ${txt} ${state.currentStory?.story_id || ''}` : '';
+  if (haystack.includes('gigi') || haystack.includes('story_07')) return 'gigi';
+  if (haystack.includes('gaston') || haystack.includes('story_04')) return 'gaston';
+  if (haystack.includes('pipo')) return 'pipo';
+  if (haystack.includes('hippo') || haystack.includes('story_02')) return 'hippo_bop';
+  if (haystack.includes('coco')) return 'coco';
+  if (haystack.includes('bao') || haystack.includes('story_03')) return 'bao';
+  return 'remi';
+}
+
+function playCharacterSfx(charId) {
+  const ctx = ensureAudio();
+  if (!ctx) return;
+  const profile = CHARACTER_VOICES[charId] || CHARACTER_VOICES.remi;
+  profile.sfx.forEach((freq, idx) => {
+    try {
+      const o = ctx.createOscillator();
+      const g = ctx.createGain();
+      o.type = idx === 1 ? 'triangle' : 'sine';
+      const t0 = ctx.currentTime + idx * 0.085;
+      o.frequency.setValueAtTime(freq, t0);
+      o.frequency.exponentialRampToValueAtTime(freq * 1.18, t0 + 0.14);
+      g.gain.setValueAtTime(0.085, t0);
+      g.gain.exponentialRampToValueAtTime(0.001, t0 + 0.16);
+      o.connect(g);
+      g.connect(ctx.destination);
+      o.start(t0);
+      o.stop(t0 + 0.18);
+    } catch (_) {}
+  });
+}
+
+function speakLine(text, charId = 'remi') {
+  if (!state.soundEnabled || !('speechSynthesis' in window)) return;
+  const profile = CHARACTER_VOICES[charId] || CHARACTER_VOICES.remi;
+  const targetLang = state.lang === 'fr' ? 'fr' : state.lang === 'ar' ? 'ar' : 'en';
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.lang = targetLang === 'fr' ? 'fr-FR' : targetLang === 'ar' ? 'ar-SA' : 'en-US';
+  utter.pitch = profile.pitch;
+  utter.rate = profile.rate;
+  const voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+  const match = voices.find((v) => v.lang && v.lang.toLowerCase().startsWith(targetLang));
+  if (match) utter.voice = match;
+  window.speechSynthesis.cancel();
+  window.speechSynthesis.speak(utter);
+}
+
+function showVoiceToast(text, duration = 2400) {
+  const toast = document.getElementById('tapToast');
+  if (!toast) return;
+  toast.textContent = text;
+  toast.classList.add('visible', 'voice-line');
+  clearTimeout(toast._timer);
+  toast._timer = setTimeout(() => {
+    toast.classList.remove('visible', 'voice-line');
+  }, duration);
+}
+
 function triggerHotspot(kind) {
   if (!state.currentStory || state.pageIdx < 1 || state.pageIdx > state.currentStory.spreads.length) return;
   const spread = state.currentStory.spreads[state.pageIdx - 1];
-  playTone(kind);
-
   const layer = kind === 'hero' ? spread.layers?.character : spread.layers?.interactive_prop;
   const anim = layer?.tap_interaction?.animation || 'bounce';
-  const toast = document.getElementById('tapToast');
-  toast.textContent = `✨ ${anim.replace(/_/g, ' ')}`;
-  toast.classList.add('visible');
-  clearTimeout(toast._timer);
-  toast._timer = setTimeout(() => toast.classList.remove('visible'), 1200);
+
+  if (kind === 'hero') {
+    const charId = detectCharacterId(spread, 'hero');
+    const profile = CHARACTER_VOICES[charId] || CHARACTER_VOICES.remi;
+    playCharacterSfx(charId);
+    const line = profile.lines[state.lang] || profile.lines.fr;
+    speakLine(line, charId);
+    showVoiceToast(`💬 ${line}`, 2600);
+  } else {
+    playTone('prop');
+    const locText = spread.localization?.[state.lang]?.text || '';
+    speakLine(locText, 'remi');
+    showVoiceToast(`✨ ${anim.replace(/_/g, ' ')}`, 1500);
+  }
 
   const artFrame = document.getElementById('artFrame');
   const img = document.getElementById('spreadImage');
@@ -722,10 +902,14 @@ function renderCast() {
       </div>
     `;
     card.addEventListener('click', () => {
-      playTone('hero');
-      card.classList.remove('bouncing');
+      const profile = CHARACTER_VOICES[char.id] || CHARACTER_VOICES.remi;
+      playCharacterSfx(char.id);
+      speakLine(profile.lines[state.lang] || profile.lines.fr, char.id);
+      card.classList.remove('bouncing', 'speaking');
       void card.offsetWidth;
-      card.classList.add('bouncing');
+      card.classList.add('bouncing', 'speaking');
+      clearTimeout(card._spTimer);
+      card._spTimer = setTimeout(() => card.classList.remove('speaking'), 2000);
     });
     grid.appendChild(card);
   });
@@ -856,6 +1040,10 @@ async function init() {
     e.currentTarget.textContent = state.soundEnabled ? '🔊' : '🔇';
     e.currentTarget.setAttribute('aria-pressed', String(state.soundEnabled));
   });
+
+  const fsBtn = document.getElementById('fullscreenToggleBtn');
+  if (fsBtn) fsBtn.addEventListener('click', toggleReaderFullscreen);
+  document.addEventListener('fullscreenchange', syncFullscreenButton);
 
   document.getElementById('hotspotHero').addEventListener('click', () => triggerHotspot('hero'));
   document.getElementById('hotspotProp').addEventListener('click', () => triggerHotspot('prop'));

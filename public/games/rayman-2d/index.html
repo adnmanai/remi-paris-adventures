@@ -825,11 +825,11 @@
       ctx.fillStyle = sky;
       ctx.fillRect(0, 0, W, H);
 
-      // Real illustrated watercolor backdrop with soft parallax
+      // Real illustrated matte-painting backdrop with soft parallax
       const bg = backdropImgs[actIdx];
       if (bg && bg.complete && bg.naturalWidth > 0) {
         ctx.save();
-        ctx.globalAlpha = actIdx === 4 ? 0.34 : 0.48;
+        ctx.globalAlpha = 0.88;
         const scale = Math.max(W / bg.naturalWidth, H / bg.naturalHeight) * 1.12;
         const bw = bg.naturalWidth * scale;
         const bh = bg.naturalHeight * scale;
