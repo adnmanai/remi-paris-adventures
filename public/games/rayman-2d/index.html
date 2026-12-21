@@ -110,6 +110,9 @@
       <button class="pill active" data-act="0" id="actBtn0">I</button>
       <button class="pill" data-act="1" id="actBtn1">II</button>
       <button class="pill" data-act="2" id="actBtn2">III</button>
+      <button class="pill" data-act="3" id="actBtn3">IV</button>
+      <button class="pill" data-act="4" id="actBtn4">V</button>
+      <button class="pill" data-act="5" id="actBtn5">VI</button>
     </div>
     <div class="hud-group">
       <span class="pill gold" id="scorePill">🥐 0 / 0</span>
@@ -160,7 +163,14 @@
         nextAct: 'Acte suivant →',
         win: 'Bravo !',
         winBody: (c, t, n) => `Tu as attrapé ${c}/${t} trésors dans « ${n} » !`,
-        acts: ['Acte I — Le Croissant Volé', 'Acte II — Le Bain Géant', 'Acte III — Le Chapeau Volant']
+        acts: [
+          'Acte I — Le Croissant Volé',
+          'Acte II — Le Bain Géant',
+          'Acte III — Le Chapeau Volant',
+          'Acte IV — Le Pique-Nique de Bao',
+          'Acte V — Bonne Nuit sur les Toits',
+          'Acte VI — Gigi Touche les Nuages'
+        ]
       },
       en: {
         hub: 'Games',
@@ -169,7 +179,14 @@
         nextAct: 'Next Act →',
         win: 'Hooray!',
         winBody: (c, t, n) => `You collected ${c}/${t} treasures in "${n}"!`,
-        acts: ["Act I — The Stolen Croissant", "Act II — The Giant Bath", "Act III — The Flying Hat"]
+        acts: [
+          "Act I — The Stolen Croissant",
+          "Act II — The Giant Bath",
+          "Act III — The Flying Hat",
+          "Act IV — Bao's Silly Picnic",
+          "Act V — Goodnight Rooftops",
+          "Act VI — Gigi Touches the Clouds"
+        ]
       },
       ar: {
         hub: 'الْأَلْعَابُ',
@@ -178,7 +195,14 @@
         nextAct: 'الْمَرْحَلَةُ التَّالِيَةُ ←',
         win: 'أَحْسَنْتَ!',
         winBody: (c, t, n) => `جَمَعْتَ ${c} مِنْ ${t} فِي « ${n} »!`,
-        acts: ['الْفَصْلُ ١ — الْكُرُوَاسَانُ الْمَسْرُوقُ', 'الْفَصْلُ ٢ — الْحَمَّامُ الْعِمْلَاقُ', 'الْفَصْلُ ٣ — الْقُبَّعَةُ الطَّائِرَةُ']
+        acts: [
+          'الْفَصْلُ ١ — الْكُرُوَاسَانُ الْمَسْرُوقُ',
+          'الْفَصْلُ ٢ — الْحَمَّامُ الْعِمْلَاقُ',
+          'الْفَصْلُ ٣ — الْقُبَّعَةُ الطَّائِرَةُ',
+          'الْفَصْلُ ٤ — نُزْهَةُ بَاوْ الْمُضْحِكَةُ',
+          'الْفَصْلُ ٥ — تُصْبِحُونَ عَلَى خَيْرٍ فَوْقَ الْأَسْطُحِ',
+          'الْفَصْلُ ٦ — جِيجِي تَلْمِسُ السَّحَابَ'
+        ]
       }
     };
 
@@ -304,6 +328,90 @@
           { x: 2540, y: 220 }, { x: 2790, y: 190 }, { x: 2890, y: 190 }
         ],
         goal: { x: 3000, y: 180 }
+      },
+      {
+        // Act IV — Story 03: Parc Monceau Picnic
+        skyTop: '#C8E6C9', skyMid: '#F5F7EC', skyBot: '#D9EAD3',
+        roofColor: '#5B9A68', wallColor: '#DCE8D6', accent: '#E6534B',
+        icon: '🍓', winImg: '../../assets/story_03/spread_08.jpg',
+        length: 3000, goalEmoji: '🧺',
+        platforms: [
+          { x: -120, y: 520, w: 460, h: 280, type: 'roof' },
+          { x: 420, y: 460, w: 180, h: 30, type: 'awning', bounce: 1 },
+          { x: 680, y: 390, w: 260, h: 360, type: 'roof' },
+          { x: 1030, y: 430, w: 170, h: 30, type: 'awning', bounce: 1 },
+          { x: 1290, y: 340, w: 280, h: 420, type: 'roof' },
+          { x: 1650, y: 390, w: 180, h: 30, type: 'awning', bounce: 1 },
+          { x: 1920, y: 310, w: 250, h: 440, type: 'roof' },
+          { x: 2260, y: 350, w: 180, h: 30, type: 'awning', bounce: 1 },
+          { x: 2510, y: 260, w: 480, h: 480, type: 'roof' }
+        ],
+        bubbles: [
+          { x: 1620, y: 250, r: 34 }
+        ],
+        items: [
+          { x: 220, y: 465 }, { x: 510, y: 340 }, { x: 760, y: 335 }, { x: 860, y: 335 },
+          { x: 1115, y: 300 }, { x: 1380, y: 285 }, { x: 1490, y: 285 },
+          { x: 1740, y: 255 }, { x: 2045, y: 255 }, { x: 2350, y: 220 },
+          { x: 2620, y: 205 }, { x: 2720, y: 205 }
+        ],
+        goal: { x: 2830, y: 198 }
+      },
+      {
+        // Act V — Story 05: Goodnight Over Parisian Rooftops
+        skyTop: '#232B52', skyMid: '#3B4D7A', skyBot: '#6C5A8E',
+        roofColor: '#3B7A8C', wallColor: '#4A5268', accent: '#F7C948',
+        icon: '⭐', winImg: '../../assets/story_05/spread_01.jpg',
+        length: 3100, goalEmoji: '🌙',
+        platforms: [
+          { x: -120, y: 520, w: 420, h: 280, type: 'roof' },
+          { x: 400, y: 440, w: 160, h: 28, type: 'awning', bounce: 1 },
+          { x: 640, y: 340, w: 68, h: 420, type: 'chimney' },
+          { x: 820, y: 390, w: 240, h: 360, type: 'roof' },
+          { x: 1170, y: 340, w: 160, h: 28, type: 'awning', bounce: 1 },
+          { x: 1440, y: 270, w: 68, h: 480, type: 'chimney' },
+          { x: 1610, y: 410, w: 240, h: 350, type: 'roof' },
+          { x: 1950, y: 350, w: 160, h: 28, type: 'awning', bounce: 1 },
+          { x: 2220, y: 290, w: 240, h: 440, type: 'roof' },
+          { x: 2560, y: 240, w: 490, h: 500, type: 'roof' }
+        ],
+        bubbles: [
+          { x: 1860, y: 270, r: 36 }, { x: 2140, y: 240, r: 34 }
+        ],
+        items: [
+          { x: 210, y: 465 }, { x: 480, y: 320 }, { x: 675, y: 280 },
+          { x: 940, y: 335 }, { x: 1250, y: 225 }, { x: 1475, y: 215 },
+          { x: 1730, y: 355 }, { x: 2030, y: 230 }, { x: 2340, y: 235 },
+          { x: 2660, y: 185 }, { x: 2760, y: 185 }, { x: 2860, y: 185 }
+        ],
+        goal: { x: 2960, y: 178 }
+      },
+      {
+        // Act VI — Story 07: Gigi Touches the Clouds
+        skyTop: '#AEE1F9', skyMid: '#FAF6EE', skyBot: '#D6EEF9',
+        roofColor: '#8C6239', wallColor: '#F3DFBE', accent: '#E6534B',
+        icon: '☁️', winImg: '../../assets/cast/gigi.jpg',
+        length: 3000, goalEmoji: '🎈',
+        platforms: [
+          { x: -120, y: 520, w: 380, h: 280, type: 'roof' },
+          { x: 760, y: 410, w: 210, h: 320, type: 'roof' },
+          { x: 1420, y: 330, w: 210, h: 420, type: 'roof' },
+          { x: 2080, y: 290, w: 220, h: 440, type: 'roof' },
+          { x: 2560, y: 230, w: 460, h: 490, type: 'roof' }
+        ],
+        bubbles: [
+          { x: 380, y: 450, r: 44 }, { x: 520, y: 380, r: 42 }, { x: 660, y: 340, r: 40 },
+          { x: 1090, y: 380, r: 44 }, { x: 1240, y: 310, r: 42 },
+          { x: 1740, y: 350, r: 44 }, { x: 1900, y: 290, r: 42 },
+          { x: 2420, y: 260, r: 44 }
+        ],
+        items: [
+          { x: 190, y: 465 }, { x: 380, y: 340 }, { x: 520, y: 270 }, { x: 660, y: 230 },
+          { x: 865, y: 355 }, { x: 1090, y: 265 }, { x: 1240, y: 200 },
+          { x: 1525, y: 275 }, { x: 1740, y: 235 }, { x: 1900, y: 180 },
+          { x: 2190, y: 235 }, { x: 2420, y: 150 }
+        ],
+        goal: { x: 2820, y: 168 }
       }
     ];
 

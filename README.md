@@ -20,8 +20,8 @@ Trilingual (FR LTR, EN LTR, vocalized Arabic RTL with Tashkeel) interactive digi
 
 ## Interactive Games (2D & 3D VR/AR)
 - **Arcade Hub:** `./games/` ([public/games/index.html](public/games/index.html))
-- **Game 1 — 2D Rayman / Prince of Persia Platformer:** `./games/rayman-2d/` (3 playable story acts, wall-jump, tail-glide, air dash, bouncy awnings/bubbles, touch + keyboard, FR/EN/AR RTL)
-- **Game 2 — 3D Spherical-Planet VR/AR World (Super Mario Galaxy style):** `./games/planets-3d/` (all 6 live story planets orbiting, true radial gravity, story-beat beacons opening real book spreads, WebXR VR/AR support, auto-loads `remi_fox.glb`)
+- **Game 1 — 2D Rayman / Prince of Persia Platformer:** `./games/rayman-2d/` (**6 playable story acts** covering Stories 01–05 & 07, wall-jump, tail-glide, air dash, bouncy awnings/bubbles, touch + keyboard, FR/EN/AR RTL)
+- **Game 2 — 3D Spherical-Planet VR/AR World (Super Mario Galaxy style):** `./games/planets-3d/` (all 6 live story planets orbiting with floating 3D trilingual labels, true radial gravity, story-beat beacons opening real book spreads, WebXR VR/AR support, auto-loads `remi_fox.glb`)
 - **Master Plan:** `docs/GAMES_MASTER_PLAN.md`
 - **Blender → glTF 2.0 Binary (`.glb`) Pipeline:**
   ```bash

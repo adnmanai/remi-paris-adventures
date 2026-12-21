@@ -383,6 +383,25 @@
       toast(I18N[lang].glbLoaded);
     }, undefined, () => { /* Procedural Rémi fallback active */ });
 
+    // --- Floating 3D Planet Label Sprites ---
+    function makeLabelSprite(text) {
+      const c = document.createElement('canvas');
+      c.width = 512; c.height = 112;
+      const g = c.getContext('2d');
+      g.fillStyle = 'rgba(20, 23, 43, 0.78)';
+      g.strokeStyle = 'rgba(250, 246, 238, 0.45)';
+      g.lineWidth = 4;
+      g.beginPath(); g.roundRect(16, 14, 480, 84, 42); g.fill(); g.stroke();
+      g.fillStyle = '#FAF6EE';
+      g.font = '700 40px Fredoka, Readex Pro, system-ui, sans-serif';
+      g.textAlign = 'center'; g.textBaseline = 'middle';
+      g.fillText(text, 256, 57);
+      const tex = new THREE.CanvasTexture(c);
+      const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true, depthTest: false }));
+      sp.scale.set(9.5, 2.08, 1);
+      return sp;
+    }
+
     // --- Build All 6 Story Planets + Live Orbiting Props ---
     const planets = [];
     const clickableMeshes = [];
@@ -402,6 +421,10 @@
       sphere.userData = { planetId: def.id };
       pGroup.add(sphere);
       clickableMeshes.push(sphere);
+
+      const labelSprite = makeLabelSprite(`${def.emoji} ${def.name[lang]}`);
+      labelSprite.position.set(0, def.radius + 2.6, 0);
+      pGroup.add(labelSprite);
 
       // Theme props so you can SEE what's happening on each planet from space!
       const orbitProps = new THREE.Group();
@@ -473,7 +496,7 @@
       });
 
       scene.add(pGroup);
-      planets.push({ def, group: pGroup, sphere, orbitProps, beacons, angle: def.angle });
+      planets.push({ def, group: pGroup, sphere, orbitProps, beacons, labelSprite, angle: def.angle });
     }
 
     // --- Build Bottom Planet Dock ---
@@ -501,6 +524,7 @@
 
     function enterPlanet(p) {
       activePlanet = p;
+      planets.forEach(pl => { if (pl.labelSprite) pl.labelSprite.visible = (pl !== p); });
       remiNormal.set(0, 1, 0);
       remiForward.set(0, 0, 1);
       remiJumpH = 0; remiVelH = 0;
@@ -514,6 +538,7 @@
 
     function exitToGalaxy() {
       activePlanet = null;
+      planets.forEach(pl => { if (pl.labelSprite) pl.labelSprite.visible = true; });
       remiHolder.visible = false;
       document.getElementById('touchPad').classList.remove('show');
       document.getElementById('hintText').textContent = I18N[lang].hintGalaxy;
@@ -615,6 +640,13 @@
         if (I18N[lang][k]) el.textContent = I18N[lang][k];
       });
       document.getElementById('hintText').textContent = activePlanet ? I18N[lang].hintPlanet : I18N[lang].hintGalaxy;
+      for (const p of planets) {
+        if (!p.labelSprite) continue;
+        const fresh = makeLabelSprite(`${p.def.emoji} ${p.def.name[lang]}`);
+        p.labelSprite.material.map.dispose();
+        p.labelSprite.material.map = fresh.material.map;
+        p.labelSprite.material.needsUpdate = true;
+      }
       renderDock();
     }
     document.getElementById('langBtn').addEventListener('click', () => {
