@@ -142,6 +142,7 @@
       <h2 id="winTitle">Bravo !</h2>
       <p id="winText"></p>
       <div class="modal-actions">
+        <a class="btn secondary" href="../../index.html" style="text-decoration:none;">📖 Livre</a>
         <button class="btn secondary" id="replayBtn" data-i18n="replay">Rejouer</button>
         <button class="btn" id="nextBtn" data-i18n="nextAct">Acte suivant →</button>
       </div>
@@ -420,8 +421,9 @@
     let player = null;
     let particles = [];
     let afterimages = [];
+    let popups = [];
     let ambientLeaves = [];
-    let camX = 0, camY = 0;
+    let camX = 0, camY = 0, shakeTime = 0;
     let won = false;
     let time = 0;
     let collectedCount = 0;
@@ -489,7 +491,7 @@
         gliding: false, sx: 1, sy: 1,
         runAnim: 0
       };
-      particles = []; afterimages = [];
+      particles = []; afterimages = []; popups = []; shakeTime = 0;
       ambientLeaves = Array.from({ length: 22 }, () => ({
         x: Math.random() * W, y: Math.random() * H,
         s: 0.5 + Math.random() * 1.1,
@@ -497,7 +499,14 @@
       }));
       won = false; collectedCount = 0; comboIdx = 0;
       document.getElementById('winModal').classList.remove('show');
-      document.querySelectorAll('[data-act]').forEach(b => b.classList.toggle('active', Number(b.dataset.act) === idx));
+      let beaten = {};
+      try { beaten = JSON.parse(localStorage.getItem('remi2d_beaten') || '{}'); } catch (_) {}
+      const labels = ['I', 'II', 'III', 'IV', 'V', 'VI'];
+      document.querySelectorAll('[data-act]').forEach(b => {
+        const ai = Number(b.dataset.act);
+        b.classList.toggle('active', ai === idx);
+        b.textContent = labels[ai] + (beaten[ai] !== undefined ? ' ★' : '');
+      });
       updateHUD();
     }
 
@@ -644,8 +653,9 @@
             p.jumpsLeft = 1;
             pl.squish = 1;
             p.sx = 0.72; p.sy = 1.35;
+            shakeTime = 0.14;
             tone(220, 620, 0.22, 'sine', 0.13);
-            spawnParticles(p.x + p.w / 2, pl.y, '#F7C948', 12, 160);
+            spawnParticles(p.x + p.w / 2, pl.y, '#F7C948', 14, 175);
           }
           continue;
         }
@@ -670,8 +680,25 @@
         if (b.cooldown <= 0 && Math.hypot(dx, dy) < b.r + 24 && p.vy >= -40) {
           p.vy = -720; p.jumpsLeft = 1; b.cooldown = 0.45;
           p.sx = 0.74; p.sy = 1.32;
+          shakeTime = 0.10;
           tone(480, 920, 0.18, 'sine', 0.11);
-          spawnParticles(b.x, by, '#C9E4F6', 14, 150);
+          spawnParticles(b.x, by, '#C9E4F6', 16, 160);
+        }
+      }
+
+      // Rising soft Parisian chimney smoke puffs
+      if (Math.random() < dt * 4.5) {
+        for (const pl of level.platforms) {
+          if (pl.type === 'chimney' && Math.random() < 0.35) {
+            particles.push({
+              x: pl.x + pl.w * 0.5 + (Math.random() - 0.5) * 16,
+              y: pl.y - 6,
+              vx: -14 + Math.random() * 12,
+              vy: -32 - Math.random() * 24,
+              life: 1.35, maxLife: 1.35, r: 9 + Math.random() * 7,
+              color: 'rgba(250, 246, 238, 0.52)', isSmoke: true
+            });
+          }
         }
       }
 
@@ -684,7 +711,8 @@
           const f = PENTATONIC[comboIdx % PENTATONIC.length];
           comboIdx++; comboTimer = 2.0;
           tone(f, f * 1.25, 0.16, 'triangle', 0.1);
-          spawnParticles(it.x, iy, '#F7C948', 10, 140);
+          spawnParticles(it.x, iy, '#F7C948', 12, 150);
+          popups.push({ x: it.x, y: iy - 12, text: '+1', life: 0.75 });
           updateHUD();
         }
       }
@@ -693,6 +721,7 @@
       p.sx += (1 - p.sx) * Math.min(1, dt * 12);
       p.sy += (1 - p.sy) * Math.min(1, dt * 12);
       if (p.onGround && Math.abs(p.vx) > 25) p.runAnim += dt * Math.abs(p.vx) * 0.04;
+      shakeTime = Math.max(0, shakeTime - dt);
 
       // Fall reset
       if (p.y > 880) { loadAct(actIdx); return; }
@@ -701,20 +730,35 @@
       const g = level.goal;
       if (Math.hypot((p.x + p.w / 2) - g.x, (p.y + p.h / 2) - g.y) < 58) {
         won = true;
+        shakeTime = 0.22;
+        try {
+          const beaten = JSON.parse(localStorage.getItem('remi2d_beaten') || '{}');
+          beaten[actIdx] = Math.max(beaten[actIdx] || 0, collectedCount);
+          localStorage.setItem('remi2d_beaten', JSON.stringify(beaten));
+          const btn = document.getElementById(`actBtn${actIdx}`);
+          if (btn && !btn.textContent.includes('★')) btn.textContent += ' ★';
+        } catch (_) {}
         tone(523, 523, 0.12, 'triangle', 0.1);
         setTimeout(() => tone(659, 659, 0.12, 'triangle', 0.1), 100);
         setTimeout(() => tone(784, 1046, 0.28, 'triangle', 0.12), 210);
-        spawnParticles(g.x, g.y, '#F7C948', 28, 220);
+        spawnParticles(g.x, g.y, '#F7C948', 32, 240);
         document.getElementById('winImg').src = level.winImg;
         document.getElementById('winTitle').textContent = I18N[lang].win;
         document.getElementById('winText').textContent = I18N[lang].winBody(collectedCount, level.items.length, I18N[lang].acts[actIdx]);
         document.getElementById('winModal').classList.add('show');
       }
 
-      // Update particles & afterimages
+      // Update particles, popups & afterimages
       particles = particles.filter(pt => {
-        pt.x += pt.vx * dt; pt.y += pt.vy * dt; pt.vy += 260 * dt; pt.life -= dt;
+        pt.x += pt.vx * dt; pt.y += pt.vy * dt;
+        if (!pt.isSmoke) pt.vy += 260 * dt;
+        pt.life -= dt;
         return pt.life > 0;
+      });
+      popups = popups.filter(pop => {
+        pop.y -= 48 * dt;
+        pop.life -= dt;
+        return pop.life > 0;
       });
       afterimages = afterimages.filter(a => { a.life -= dt; return a.life > 0; });
 
@@ -870,7 +914,9 @@
       }
 
       ctx.save();
-      ctx.translate(-camX, -camY);
+      const sxOff = shakeTime > 0 ? (Math.random() - 0.5) * 9 * (shakeTime / 0.2) : 0;
+      const syOff = shakeTime > 0 ? (Math.random() - 0.5) * 9 * (shakeTime / 0.2) : 0;
+      ctx.translate(-camX + sxOff, -camY + syOff);
 
       // Platforms
       for (const pl of level.platforms) {
@@ -955,7 +1001,17 @@
       for (const pt of particles) {
         ctx.globalAlpha = Math.max(0, pt.life / pt.maxLife);
         ctx.fillStyle = pt.color;
-        ctx.beginPath(); ctx.arc(pt.x, pt.y, pt.r, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.arc(pt.x, pt.y, pt.isSmoke ? pt.r * (1.8 - pt.life / pt.maxLife) : pt.r, 0, Math.PI * 2); ctx.fill();
+      }
+      // Floating +1 popups
+      ctx.font = '700 22px Fredoka, system-ui, sans-serif';
+      ctx.textAlign = 'center';
+      for (const pop of popups) {
+        ctx.globalAlpha = Math.max(0, pop.life / 0.75);
+        ctx.fillStyle = '#2E2925';
+        ctx.fillText(pop.text, pop.x + 1, pop.y + 1);
+        ctx.fillStyle = '#F7C948';
+        ctx.fillText(pop.text, pop.x, pop.y);
       }
       ctx.globalAlpha = 1;
 
