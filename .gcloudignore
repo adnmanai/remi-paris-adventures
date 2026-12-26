@@ -4,6 +4,17 @@
 .env.*
 assets/*.jpg
 assets/generated/
+blender/
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/.cache/
+.turbo/
+coverage/
+*.map
+*.d.ts
+*.tsbuildinfo
 README.md
 .github/
 

@@ -51,11 +51,7 @@
       "spine": "#8C6239",
       "accent": "#F7C948",
       "ornament": "☁️",
-      "fit": "cover",
-      "fallback_portraits": {
-        "9": "assets/cast/gigi.jpg",
-        "10": "assets/covers/story_05_cover.jpg"
-      }
+      "fit": "cover"
     }
   },
   "upcoming": [

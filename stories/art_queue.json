@@ -677,8 +677,8 @@
       "prompt": "Symmetric radiant front-facing portrait of proud smiling Gigi standing in a manicured Parisian park garden with a soft fountain behind; her centered coral-red bow tie (#E6534B) glowing with gentle golden sunbeams.",
       "generated_path": "assets/generated/story_07_spread_09.jpg",
       "output_path": "public/assets/story_07/spread_09.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     },
     {
       "id": "story_07_spread_10",
@@ -692,8 +692,8 @@
       "prompt": "Soft lilac-purple Parisian twilight sky dotted with twinkling stars and a warm glowing crescent moon; Gigi sitting peacefully curled up asleep beneath a grand old park tree beside sleepy fluffy clouds.",
       "generated_path": "assets/generated/story_07_spread_10.jpg",
       "output_path": "public/assets/story_07/spread_10.jpg",
-      "status": "pending",
-      "engine_used": null
+      "status": "ready",
+      "engine_used": "nano-banana"
     }
   ]
 }
